@@ -138,32 +138,37 @@ interface SideThreadProps {
 }
 
 export default function SideThread({ thread }: SideThreadProps) {
-  const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: true, margin: "-5% 0px" });
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(sectionRef, { once: true, margin: "-5% 0px" });
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
-  const [canScrollRight, setCanScrollRight] = useState(true);
   const isDragging = useRef(false);
   const startX = useRef(0);
   const startScrollLeft = useRef(0);
+
+  const atEnd = useCallback(() => {
+    const el = scrollRef.current;
+    if (!el) return true;
+    return el.scrollLeft >= el.scrollWidth - el.clientWidth - 4;
+  }, []);
 
   const updateArrows = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
     setCanScrollLeft(el.scrollLeft > 8);
-    setCanScrollRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 8);
   }, []);
 
-  const scroll = (dir: "left" | "right") => {
+  const scrollBack = () => {
     const el = scrollRef.current;
     if (!el) return;
-    el.scrollBy({ left: dir === "right" ? 460 : -460, behavior: "smooth" });
+    el.scrollTo({ left: 0, behavior: "smooth" });
   };
 
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
 
+    // --- Drag to scroll ---
     const onMouseDown = (e: MouseEvent) => {
       isDragging.current = true;
       startX.current = e.clientX;
@@ -171,14 +176,11 @@ export default function SideThread({ thread }: SideThreadProps) {
       el.style.cursor = "grabbing";
       el.style.userSelect = "none";
     };
-
     const onMouseMove = (e: MouseEvent) => {
       if (!isDragging.current) return;
-      const dx = startX.current - e.clientX;
-      el.scrollLeft = startScrollLeft.current + dx;
+      el.scrollLeft = startScrollLeft.current + (startX.current - e.clientX);
       updateArrows();
     };
-
     const onMouseUp = () => {
       if (!isDragging.current) return;
       isDragging.current = false;
@@ -186,14 +188,13 @@ export default function SideThread({ thread }: SideThreadProps) {
       el.style.userSelect = "";
     };
 
+    // --- Touch drag ---
     const onTouchStart = (e: TouchEvent) => {
       startX.current = e.touches[0].clientX;
       startScrollLeft.current = el.scrollLeft;
     };
-
     const onTouchMove = (e: TouchEvent) => {
-      const dx = startX.current - e.touches[0].clientX;
-      el.scrollLeft = startScrollLeft.current + dx;
+      el.scrollLeft = startScrollLeft.current + (startX.current - e.touches[0].clientX);
       updateArrows();
     };
 
@@ -214,9 +215,33 @@ export default function SideThread({ thread }: SideThreadProps) {
     };
   }, [updateArrows]);
 
+  // --- Wheel: convert vertical scroll → horizontal while thread has room ---
+  useEffect(() => {
+    const section = sectionRef.current;
+    const el = scrollRef.current;
+    if (!section || !el) return;
+
+    const onWheel = (e: WheelEvent) => {
+      // Only intercept vertical wheel movement
+      if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+
+      if (!atEnd()) {
+        // Thread still has content to reveal — consume the scroll
+        e.preventDefault();
+        e.stopPropagation();
+        el.scrollLeft += e.deltaY * 1.4;
+        updateArrows();
+      }
+      // If at end, do nothing — let the event propagate so the page scrolls
+    };
+
+    section.addEventListener("wheel", onWheel, { passive: false });
+    return () => section.removeEventListener("wheel", onWheel);
+  }, [atEnd, updateArrows]);
+
   return (
     <motion.div
-      ref={ref}
+      ref={sectionRef}
       id="threads"
       initial={{ opacity: 0 }}
       animate={isInView ? { opacity: 1 } : { opacity: 0 }}
@@ -261,7 +286,6 @@ export default function SideThread({ thread }: SideThreadProps) {
           {thread.description}
         </p>
 
-        {/* Scroll instruction */}
         <p
           className="mt-3"
           style={{
@@ -271,38 +295,23 @@ export default function SideThread({ thread }: SideThreadProps) {
             letterSpacing: "0.08em",
           }}
         >
-          scroll sideways to follow this thread
+          scroll to follow this thread
         </p>
       </div>
 
-      {/* Horizontal scroll area */}
+      {/* Horizontal scroll strip */}
       <div className="relative">
-        {/* Left arrow */}
+        {/* Back arrow — only when scrolled in */}
         {canScrollLeft && (
           <button
             data-testid={`btn-thread-prev-${thread.id}`}
-            onClick={() => scroll("left")}
+            onClick={scrollBack}
             className="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-border bg-background hover:bg-muted transition-colors"
             style={{ borderRadius: "2px" }}
-            aria-label="Scroll left"
+            aria-label="Scroll back to start"
           >
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
               <path d="M9 11L5 7l4-4" stroke="hsl(30 10% 35%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-        )}
-
-        {/* Right arrow */}
-        {canScrollRight && (
-          <button
-            data-testid={`btn-thread-next-${thread.id}`}
-            onClick={() => scroll("right")}
-            className="absolute right-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-border bg-background hover:bg-muted transition-colors"
-            style={{ borderRadius: "2px" }}
-            aria-label="Scroll right"
-          >
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M5 3l4 4-4 4" stroke="hsl(30 10% 35%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
         )}
