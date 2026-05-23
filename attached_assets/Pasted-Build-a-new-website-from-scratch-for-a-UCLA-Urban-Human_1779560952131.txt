@@ -1,0 +1,278 @@
+Build a new website from scratch for a UCLA Urban Humanities scrollytelling project.
+
+PROJECT TITLE:
+Handling the Record
+
+SUBTITLE:
+Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
+
+CORE CONCEPT:
+This website should be a longform scrollytelling experience about our encounter with the archive: how we searched, what we found, what we could not find, and the threads we pulled from one fragment to another.
+
+The website should focus on the experience of archival research itself:
+- entering with curiosity
+- becoming overwhelmed by fragments
+- finding partial clues
+- following one thread
+- encountering gaps and silences
+- returning to documents
+- slowly building a story
+- realizing that the archive preserved some histories while barely holding others
+
+The main vertical scroll should follow Christmas Tree Lane as the central thread:
+the deodar cedars, their planting, the landscape they transformed, and especially the failure of the archive to adequately record the Chinese American laborers and other workers who planted and worked the land.
+
+The trees remain the central historical object, but the deeper subject of the project is archival process, archival absence, and the politics of what gets recorded.
+
+OVERALL INFLUENCE:
+The primary influence is longform editorial scrollytelling similar in spirit to the 1619 Project:
+- serious, literary, public-facing
+- large serif typography
+- strong opening image and text
+- chaptered scroll
+- archival photos and documents
+- sidebars, captions, source notes
+- a central argument revealed gradually
+
+Do not copy any New York Times branding, masthead, layout, or identity.
+Use that editorial seriousness as inspiration only.
+
+WEBSITE STRUCTURE:
+Create one primary long scrolling page.
+
+The main page should scroll vertically.
+At key moments, side threads should open as horizontal scroll modules or horizontal slide galleries embedded within the main page.
+
+This means:
+- the main narrative moves downward
+- side threads move sideways
+- the user feels they are briefly stepping out of the main thread, then returning to it
+
+MAIN THESIS:
+Christmas Tree Lane is usually remembered through the trees, the lights, the tradition, and the spectacle.
+Our project asks what happens when we follow the labor and archival traces beneath that memory.
+The archive preserved the landowners, the foreman, the imagery of the street, and the celebratory tradition.
+It barely preserved the Chinese American workers and other laborers who planted and worked the land.
+
+OPENING HERO:
+Create a full-screen opening section.
+
+Visual:
+A wide, quiet image of open foothill land / ranch land / pasture in Altadena before the trees became a spectacle. Use a placeholder image for now.
+
+Text overlay:
+UHI ALTADENA ARCHIVE
+
+Handling the Record
+
+Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
+
+Intro text:
+We entered the archive through a street lined with surviving deodars. We left with a set of questions about land, labor, memory, and the people the archive barely recorded.
+
+The opening should feel sparse, serious, quiet, and unresolved.
+
+MAIN SCROLL CHAPTERS:
+Create the main vertical narrative with the following sections:
+
+1. ENTRY: A Street We Did Not Know
+Introduce Christmas Tree Lane as the beginning of the project.
+Explain that the research began with the surviving deodar cedars after the Eaton Fire and a curiosity about how this landscape came to be.
+
+2. ENTERING THE ARCHIVE
+Shift from the street to the archive.
+Show the feeling of archival research:
+boxes, folders, notes, labels, digital searches, screenshots, handwriting, dead ends, partial clues.
+This section should communicate overwhelm and curiosity.
+
+3. A TREE FROM THE HIMALAYA
+Introduce Cedrus deodara:
+its Sanskrit name, sacred associations, origin in the western Himalayas, and movement through imperial botanical networks.
+
+4. AN IMAGINED LANDSCAPE
+Explain how John P. Woodbury encountered deodars abroad and imagined them in Altadena.
+Treat this as a story of projection and transplantation.
+
+5. THE SEEDS, 1883
+Explain the USDA seed network and the arrival of seeds in Altadena.
+
+6. THE PLANTING, 1885
+This is the central turning point.
+The seedlings were planted along Santa Rosa Avenue.
+The laborers are described only in a passing phrase as being “of Chinese and Spanish descent.”
+Emphasize that the archive names landowners and the foreman more readily than the workers.
+
+7. WHAT THE ARCHIVE KEEPS
+Show what was easy to find:
+owners, ranches, property maps, family photos, the festive street, dining rooms, booster imagery, real estate dreams.
+
+8. WHAT THE ARCHIVE LOSES
+Show what remains absent or weakly held:
+Chinese American laborers, other workers, wages, daily life, names, photographs, full documentation of those who planted and worked the land.
+
+9. THE SPHINX RANCH JOURNALS
+Introduce the nearby ranch journals as a partial recovery.
+Present manuscript pages and difficult traces of nearby Chinese workers.
+Be clear that these do not definitively identify the deodar planters, but they help contour the absence.
+
+10. THE CLOSEST TRACES
+Present nearby images and documents showing Chinese agricultural labor in the San Gabriel foothills as the closest archival traces found.
+Use careful captions that acknowledge uncertainty.
+
+11. THE TREES REMAIN
+Return to the Eaton Fire and the survival of the deodars.
+Treat the trees as a kind of silent archive: holding labor, land transformation, aspiration, erasure, and memory.
+
+12. OUR ARCHIVE, AND YOURS TO COME
+End with unresolved questions and an invitation for contribution.
+Make clear that this is an unfinished archive.
+
+HORIZONTAL SIDE THREADS:
+Embed side threads within the main scroll as horizontal scrolling modules.
+
+Each side thread should feel like a related set of fragments the user can scroll sideways through before returning to the main narrative.
+
+Create these side-thread modules:
+
+A. LAND AND ITS CLAIMS
+A horizontal thread about Tongva land, colonial claims, ranchos, subdivision, and development.
+Place this around or just before “The Seeds, 1883.”
+
+B. IMAGINED ALTADENAS
+A horizontal thread about fantasy, projection, development imagery, and other imagined versions of Altadena.
+Place this after “An Imagined Landscape.”
+
+C. FIRE, WATER, AND THE NON-HUMAN LANDSCAPE
+A horizontal thread about fire ecology, foothill landscape, non-human survival, and why the deodars may have endured.
+Place this near “The Trees Remain.”
+
+D. THE BLACK COMMUNITY AND THE ARCHIVE’S SILENCE
+A horizontal thread about how archival absence extends beyond the Christmas Tree Lane labor story, especially in relation to Altadena’s Black community.
+Place this after “What the Archive Loses.”
+
+E. POSITIONALITY / OUR EXPERIENCE
+A horizontal thread about us as researchers:
+what it felt like to handle records,
+to search,
+to fail,
+to compare notes,
+to notice gaps,
+to work as students and visitors rather than authoritative narrators.
+Place this in multiple spots, or as one recurring module.
+
+VISUAL STYLE:
+- quiet, editorial, archival
+- off-white or warm white background
+- black or dark charcoal serif typography
+- small muted red labels
+- thin gray rules
+- generous white space
+- large image blocks
+- narrow reading columns
+- subtle captions
+- source-note styling
+- minimal UI
+- no bright colors
+- no heavy cards
+- no app-like dashboard feeling
+
+TYPOGRAPHY:
+Use a refined serif font for titles and body text.
+Use small sans-serif or small-caps text for labels and metadata.
+The type should feel literary, public-facing, and serious.
+
+INTERACTION:
+Use subtle scrollytelling behavior:
+- images fade in
+- text sections pin gently while nearby media changes
+- archival fragments appear gradually
+- key phrases can linger
+- side threads scroll horizontally with drag, wheel, or arrow controls
+- source notes can expand quietly
+- document details can zoom slightly
+
+Avoid flashy parallax, loud motion, or tech-demo effects.
+The experience should feel controlled and thoughtful.
+
+ARCHIVE EXPERIENCE DETAILS:
+Throughout the site, include small cues that communicate archival process, such as:
+- unknown date
+- missing name
+- uncatalogued
+- partial trace
+- possible connection
+- closest image found
+- not definitive
+- archive note
+- field note
+- return later
+
+Make the website feel like an encounter with fragments, not a finished database.
+
+DATA STRUCTURE:
+Create an editable JavaScript or JSON-style data structure for all archival materials.
+
+Each archival item should have fields such as:
+- title
+- author_or_photographer
+- date
+- collection
+- institution
+- image_path
+- document_link
+- section
+- thread
+- caption
+- status
+- uncertainty_note
+
+Use placeholder image folders such as:
+public/images/hero/
+public/images/christmas-tree-lane/
+public/images/archive-process/
+public/images/sphinx-ranch/
+public/images/fair-oaks/
+public/images/land-claims/
+public/images/fire-landscape/
+public/images/black-altadena/
+public/images/imagined-altadenas/
+
+SOURCES / INDEX:
+Create a final section called:
+Sources / Archive Index
+
+List archives and institutions consulted, using placeholder entries and clean formatting.
+
+CONTRIBUTE SECTION:
+Create a final contribution area asking:
+Who planted the deodars?
+What did Thomas Hoag know?
+What records of Chinese American labor in Altadena remain outside institutional archives?
+What photographs, oral histories, documents, or memories still exist in families, garages, community spaces, or local collections?
+
+Include a simple placeholder contribution form.
+
+NAVIGATION:
+Use a discreet sticky top navigation with:
+Handling the Record
+Story
+Threads
+Sources
+Contribute
+About
+
+ABOUT SECTION:
+Include a short About section:
+This is a UCLA Urban Humanities project.
+We are students and visitors working with humility.
+The project investigates Altadena through Christmas Tree Lane, archival process, labor, landscape, and memory.
+The project is incomplete and invites further contribution.
+
+TECHNICAL REQUIREMENTS:
+- Build the website from scratch
+- Use clean React, HTML, CSS, and JavaScript
+- Make it responsive
+- Clearly label all components
+- Make the content easy to edit
+- Use placeholder images for now
+- Build the main vertical story first, then the horizontal thread modules

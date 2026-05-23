@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Handling the Record"
+version = "1.0.0"
+id = "artifacts/handling-the-record"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20597
+
+[services.development]
+run = "pnpm --filter @workspace/handling-the-record run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/handling-the-record", "run", "build" ]
+publicDir = "artifacts/handling-the-record/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20597"
+BASE_PATH = "/"
