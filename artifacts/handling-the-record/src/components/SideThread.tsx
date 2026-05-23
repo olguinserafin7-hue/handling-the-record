@@ -225,14 +225,24 @@ export default function SideThread({ thread }: SideThreadProps) {
       // Only intercept vertical wheel movement
       if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
 
-      if (!atEnd()) {
-        // Thread still has content to reveal — consume the scroll
+      const scrollingForward = e.deltaY > 0;
+      const scrollingBack = e.deltaY < 0;
+      const atStart = el.scrollLeft <= 4;
+
+      if (scrollingForward && !atEnd()) {
+        // Still content ahead — pan right
+        e.preventDefault();
+        e.stopPropagation();
+        el.scrollLeft += e.deltaY * 1.4;
+        updateArrows();
+      } else if (scrollingBack && !atStart) {
+        // Still content behind — pan left
         e.preventDefault();
         e.stopPropagation();
         el.scrollLeft += e.deltaY * 1.4;
         updateArrows();
       }
-      // If at end, do nothing — let the event propagate so the page scrolls
+      // At the appropriate edge — let the event propagate for normal page scroll
     };
 
     section.addEventListener("wheel", onWheel, { passive: false });
