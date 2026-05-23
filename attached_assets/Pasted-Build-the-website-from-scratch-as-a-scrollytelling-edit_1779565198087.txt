@@ -1,0 +1,107 @@
+Build the website from scratch as a scrollytelling editorial archive project.
+
+PROJECT TITLE:
+Handling the Record
+
+SUBTITLE:
+Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
+
+IMPORTANT:
+I am going to paste a working script/source document below. Do not copy it directly as one long wall of text. Use it as source material.
+
+Parse the source document into:
+1. Main vertical story chapters
+2. Horizontal side-thread modules
+3. Archive/document/image items
+4. Researcher notes
+5. Unresolved questions
+6. Source/archive index
+7. Jump links / “pull this thread” links
+
+Do not include unfinished drafting notes such as “lol,” “possible entry point,” “how to add links,” or internal color-key instructions in the final visible website. Convert those into clean section structures, TODO comments in the code, or editable data fields.
+
+CORE EXPERIENCE:
+The website should express the experience of archival research:
+entering a mass of material, becoming overwhelmed, finding fragments, pulling threads, encountering gaps, and slowly building a story.
+
+The main vertical scroll follows the deodar / Christmas Tree Lane thread.
+
+The horizontal side-scroll modules are digressions or “threads pulled sideways” from the main story.
+
+MAIN VERTICAL THREAD:
+Christmas Tree Lane → deodar cedars → Himalayas → Italy → USDA seed network → planting in Altadena → unnamed Chinese and Spanish laborers → Thomas Hoag and archival recognition → Sphinx Ranch journals → closest traces of Chinese agricultural labor → trees surviving the Eaton Fire → unresolved questions.
+
+SIDE THREADS:
+Create horizontal scroll modules for:
+- Land and Its Claims
+- Imagined Altadenas
+- Fire, Water, and the Non-Human Landscape
+- The Black Community and the Archive’s Silence
+- Positionality / Our Experience in the Archive
+
+DESIGN:
+Use a serious editorial/scrollytelling style influenced by the 1619 Project, but do not copy New York Times branding, masthead, fonts, logo, or exact layout.
+
+Visual style:
+- off-white background
+- black serif typography
+- small muted red labels
+- thin gray rules
+- large archival images
+- narrow reading columns
+- quiet captions
+- source notes
+- no bright colors
+- no heavy cards
+- no portfolio grid
+- no city map
+
+SCROLLYTELLING:
+Use:
+- sticky text panels
+- fade-in archival fragments
+- pinned images
+- horizontal side-scroll digressions
+- pull quotes
+- small labels like “missing name,” “partial trace,” “not proof,” “archive note,” “return later”
+- subtle jump links between related sections
+
+DATA STRUCTURE:
+Create editable files such as:
+src/data/mainThread.js
+src/data/sideThreads.js
+src/data/archiveItems.js
+src/data/questions.js
+
+Each archive item should include:
+title
+author_or_photographer
+date
+collection
+institution
+image_path
+document_link
+thread
+caption
+status
+uncertainty_note
+
+Use placeholder image paths for now:
+public/images/christmas-tree-lane/
+public/images/deodar-himalaya/
+public/images/italy/
+public/images/usda/
+public/images/sphinx-ranch/
+public/images/fair-oaks/
+public/images/fire/
+public/images/archive-process/
+public/images/side-threads/
+
+FINAL SECTIONS:
+End with:
+- Sources / Archive Index
+- What We Would Still Like to Know
+- Your Turn: What Story Do You Want to Tell?
+- A simple contribution form placeholder
+
+Now I will paste the source document below. Parse it into the structure above and build the website from it.

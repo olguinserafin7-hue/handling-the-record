@@ -1,17 +1,12 @@
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
-
-const questions = [
-  "Who planted the deodars?",
-  "What did Thomas Hoag know?",
-  "What records of Chinese American labor in Altadena remain outside institutional archives?",
-  "What photographs, oral histories, documents, or memories still exist in families, garages, community spaces, or local collections?",
-];
+import { questions, archiveGuide } from "../data/questions";
 
 export default function ContributeSection() {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-8% 0px" });
   const [submitted, setSubmitted] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
   const [form, setForm] = useState({
     name: "",
     affiliation: "",
@@ -45,7 +40,7 @@ export default function ContributeSection() {
           color: "hsl(0 55% 42%)",
         }}
       >
-        Contribute
+        What We Would Still Like to Know
       </p>
 
       <h2
@@ -56,50 +51,85 @@ export default function ContributeSection() {
           lineHeight: 1.2,
         }}
       >
-        We Are Still Looking
+        Many of our questions remain unanswered.
       </h2>
 
       <p
-        className="mb-8"
+        className="mb-10"
         style={{
           fontFamily: "'Playfair Display', Georgia, serif",
           fontSize: "1.0625rem",
           lineHeight: 1.85,
-          color: "hsl(30 10% 25%)",
+          color: "hsl(30 10% 22%)",
         }}
       >
-        This archive is unfinished. If you have information, photographs, oral histories, documents, or any other materials that might help answer the following questions, we want to hear from you.
+        Some may have no answers left. But some might — and for those, we might need you.
       </p>
 
-      <div className="space-y-4 mb-12">
+      {/* Questions */}
+      <div className="space-y-0 mb-14">
         {questions.map((q, i) => (
           <div
-            key={i}
-            className="pl-4 py-1"
-            style={{ borderLeft: "1px solid hsl(30 10% 78%)" }}
+            key={q.id}
+            className="py-6"
+            style={{ borderTop: "1px solid hsl(30 10% 83%)" }}
           >
             <p
-              className="italic"
+              className="mb-1"
               style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
-                fontSize: "1rem",
-                color: "hsl(30 10% 22%)",
-                lineHeight: 1.6,
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.62rem",
+                letterSpacing: "0.14em",
+                textTransform: "uppercase",
+                color: "hsl(0 55% 42%)",
+                marginBottom: "0.5rem",
               }}
             >
-              {q}
+              Question {i + 1}
+            </p>
+            <p
+              className="mb-3 font-normal"
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                fontSize: "1.1rem",
+                lineHeight: 1.4,
+                color: "hsl(30 10% 15%)",
+              }}
+            >
+              {q.question}
+            </p>
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.82rem",
+                color: "hsl(30 10% 40%)",
+                lineHeight: 1.65,
+              }}
+            >
+              {q.context}
             </p>
           </div>
         ))}
+        <div style={{ borderTop: "1px solid hsl(30 10% 83%)" }} />
       </div>
+
+      {/* Contribution form */}
+      <p
+        className="mb-6"
+        style={{
+          fontFamily: "'Playfair Display', Georgia, serif",
+          fontSize: "1.0625rem",
+          lineHeight: 1.85,
+          color: "hsl(30 10% 22%)",
+        }}
+      >
+        We have many more questions than these. If you find something, or know something we don't, we would like to hear from you.
+      </p>
 
       {submitted ? (
         <div
           className="py-8 px-6 text-center"
-          style={{
-            border: "1px solid hsl(30 10% 80%)",
-            background: "hsl(40 20% 94%)",
-          }}
+          style={{ border: "1px solid hsl(30 10% 80%)", background: "hsl(40 20% 94%)" }}
         >
           <p
             style={{
@@ -144,7 +174,6 @@ export default function ContributeSection() {
                 }}
               />
             </div>
-
             <div className="space-y-1.5">
               <label
                 htmlFor="contrib-affiliation"
@@ -259,6 +288,117 @@ export default function ContributeSection() {
           </div>
         </form>
       )}
+
+      {/* Your Turn section */}
+      <div className="mt-20">
+        <hr className="border-0 mb-8" style={{ borderTop: "1px solid hsl(30 10% 80%)" }} />
+
+        <p
+          className="mb-4"
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.65rem",
+            letterSpacing: "0.18em",
+            textTransform: "uppercase",
+            color: "hsl(0 55% 42%)",
+          }}
+        >
+          Your Turn
+        </p>
+
+        <h3
+          className="mb-6 font-normal"
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            fontSize: "clamp(1.3rem, 3vw, 1.8rem)",
+            lineHeight: 1.25,
+          }}
+        >
+          What Story Do You Want to Tell?
+        </h3>
+
+        <div className="space-y-5 mb-8">
+          <p
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "1.0625rem",
+              lineHeight: 1.85,
+              color: "hsl(30 10% 22%)",
+            }}
+          >
+            This project began with a tree and a nagging question, and it led us to many more questions than we started with. What we have built here is not an authoritative account of Altadena. It is one story, shaped by our own obsessions, our positionality as outsiders, our particular fascination with what archives keep and what they forget.
+          </p>
+          <p
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "1.0625rem",
+              lineHeight: 1.85,
+              color: "hsl(30 10% 22%)",
+            }}
+          >
+            There are so many stories in this landscape, and you can tell them. Your question is as valid as ours was. Start somewhere small, and follow what nags at you.
+          </p>
+        </div>
+
+        <button
+          data-testid="btn-archive-guide-toggle"
+          onClick={() => setShowGuide(!showGuide)}
+          className="transition-colors duration-200"
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.72rem",
+            letterSpacing: "0.12em",
+            textTransform: "uppercase",
+            color: "hsl(0 55% 42%)",
+            background: "transparent",
+            border: "none",
+            cursor: "pointer",
+            padding: 0,
+          }}
+        >
+          {showGuide ? "Hide" : "How to use an archive"} {showGuide ? "−" : "+"}
+        </button>
+
+        {showGuide && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            transition={{ duration: 0.3 }}
+            className="mt-6 space-y-0"
+          >
+            {archiveGuide.map((resource, i) => (
+              <div
+                key={i}
+                className="py-4"
+                style={{ borderTop: "1px solid hsl(30 10% 85%)" }}
+              >
+                <p
+                  className="mb-1"
+                  style={{
+                    fontFamily: "'IBM Plex Sans', sans-serif",
+                    fontSize: "0.8rem",
+                    color: "hsl(30 10% 25%)",
+                    fontWeight: 500,
+                  }}
+                >
+                  {resource.title}
+                </p>
+                <p
+                  style={{
+                    fontFamily: "'IBM Plex Sans', sans-serif",
+                    fontSize: "0.77rem",
+                    color: "hsl(30 10% 45%)",
+                    lineHeight: 1.6,
+                  }}
+                >
+                  {resource.description}
+                </p>
+              </div>
+            ))}
+            <div style={{ borderTop: "1px solid hsl(30 10% 85%)" }} />
+          </motion.div>
+        )}
+      </div>
     </motion.section>
   );
 }

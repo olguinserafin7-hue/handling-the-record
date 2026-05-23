@@ -21,10 +21,7 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
       className="max-w-[680px] mx-auto w-full px-6 md:px-0 pt-20 pb-10"
     >
       {/* Rule */}
-      <hr
-        className="border-0 mb-8"
-        style={{ borderTop: "1px solid hsl(30 10% 80%)" }}
-      />
+      <hr className="border-0 mb-8" style={{ borderTop: "1px solid hsl(30 10% 80%)" }} />
 
       {/* Chapter number + label */}
       <p
@@ -53,7 +50,7 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
         {chapter.title}
       </h2>
 
-      {/* Body paragraphs */}
+      {/* Body */}
       <div className="space-y-6">
         {chapter.body.map((para, i) => (
           <p
@@ -72,12 +69,7 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
 
       {/* Archive note */}
       {chapter.archiveNote && (
-        <div
-          className="mt-8 pl-4 py-1"
-          style={{
-            borderLeft: "2px solid hsl(0 55% 42%)",
-          }}
-        >
+        <div className="mt-8 pl-4 py-1" style={{ borderLeft: "2px solid hsl(0 55% 42%)" }}>
           <p
             className="italic"
             style={{
@@ -93,9 +85,94 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
         </div>
       )}
 
+      {/* Researcher note */}
+      {chapter.researcherNote && (
+        <div
+          className="mt-6 px-5 py-4"
+          style={{
+            background: "hsl(40 20% 91%)",
+            borderLeft: "1px solid hsl(30 10% 75%)",
+          }}
+        >
+          <p
+            className="mb-1"
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.6rem",
+              letterSpacing: "0.16em",
+              textTransform: "uppercase",
+              color: "hsl(0 55% 42%)",
+            }}
+          >
+            Researcher note
+          </p>
+          <p
+            className="italic"
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "0.88rem",
+              color: "hsl(30 10% 30%)",
+              lineHeight: 1.75,
+            }}
+          >
+            {chapter.researcherNote}
+          </p>
+        </div>
+      )}
+
       {/* Image placeholder */}
       {chapter.imagePath && (
         <ImagePlaceholder imagePath={chapter.imagePath} />
+      )}
+
+      {/* Archive items */}
+      {chapter.archives.length > 0 && (
+        <div className="mt-10">
+          <p
+            className="mb-3"
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.6rem",
+              letterSpacing: "0.18em",
+              textTransform: "uppercase",
+              color: "hsl(30 10% 52%)",
+            }}
+          >
+            Archives
+          </p>
+          <div className="space-y-0">
+            {chapter.archives.map((item, i) => (
+              <div
+                key={i}
+                className="py-2.5"
+                style={{ borderTop: "1px solid hsl(30 10% 85%)" }}
+              >
+                <p
+                  style={{
+                    fontFamily: "'IBM Plex Sans', sans-serif",
+                    fontSize: "0.75rem",
+                    color: "hsl(30 10% 28%)",
+                    lineHeight: 1.5,
+                  }}
+                >
+                  {item.authorOrPhotographer && (
+                    <span style={{ color: "hsl(30 10% 45%)" }}>{item.authorOrPhotographer} — </span>
+                  )}
+                  <span style={{ fontStyle: "italic" }}>{item.title}</span>
+                  {item.date && (
+                    <span style={{ color: "hsl(30 10% 52%)" }}> — {item.date}</span>
+                  )}
+                  {item.collection && (
+                    <span style={{ color: "hsl(30 10% 52%)" }}> — {item.collection}</span>
+                  )}
+                  {item.institution && (
+                    <span style={{ color: "hsl(30 10% 45%)" }}> — {item.institution}</span>
+                  )}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       )}
     </motion.section>
   );

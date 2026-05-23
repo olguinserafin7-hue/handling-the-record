@@ -1,52 +1,63 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 
-const sources = [
+const sourceGroups = [
   {
-    institution: "National Archives, Washington D.C.",
-    collection: "USDA Agricultural Records, 1880–1890",
-    notes: "Federal seed distribution records. Consulted for documentation of the 1883 deodar cedar seeds.",
+    label: "Local",
+    sources: [
+      "Altadena Historical Society",
+      "Altadena Poetry Review",
+      "Altadena Seed Library",
+      "Eaton Canyon Nature Center",
+      "Octavia's Bookshelf",
+    ],
   },
   {
-    institution: "Huntington Library, San Marino, CA",
-    collection: "Altadena Collection; California Real Estate Ephemera",
-    notes: "Booster literature, promotional maps, and local history materials. Extensive holdings on Pasadena and Altadena development.",
+    label: "Regional",
+    sources: [
+      "Academy Museum — Margaret Herrick Library Digital Collections",
+      "Autry Museum of the American West's Collections Online",
+      "California Department of Forestry and Fire Protection — Historical Fire Perimeters",
+      "California Historical Society Collection at Stanford University",
+      "California Native Plant Society",
+      "California State Library Digital Collections",
+      "Calisphere — The University of California",
+      "Claremont Colleges Digital Libraries",
+      "Getty Research Institute Digital Collections",
+      "Huntington Library",
+      "Huntington Digital Library",
+      "LA Times",
+      "Los Angeles County Museum of Natural History Digital Collections",
+      "Los Angeles Public Library Digital Collections (TESSA)",
+      "Loyola Marymount University Digital Collections",
+      "Pasadena Digital History Collaboration",
+      "Pasadena Public Library — California Room",
+      "PBS SoCal",
+      "San Gabriel and Lower Los Angeles Rivers and Mountains Conservancy",
+      "University of Southern California Digital Library",
+      "UCLA Library Digital Collections",
+      "University of California, Berkeley Digital Collections",
+    ],
   },
   {
-    institution: "Pasadena Public Library, California Room",
-    collection: "Local History Photographs; Pasadena Star News Archives",
-    notes: "Newspaper clippings, photographs, and reference materials related to Christmas Tree Lane and Altadena civic history.",
-  },
-  {
-    institution: "Bancroft Library, UC Berkeley",
-    collection: "California Land Grant Records; California Chinese Immigration Collection",
-    notes: "Spanish and Mexican land grant documentation. Holdings on Chinese experience in California.",
-  },
-  {
-    institution: "California Historical Society, San Francisco",
-    collection: "Chinese in California Photograph Collection",
-    notes: "Photographs of Chinese agricultural workers in California, 1870–1910.",
-  },
-  {
-    institution: "Los Angeles County Archives",
-    collection: "County Recorder: Deed and Subdivision Records",
-    notes: "Property records tracing Altadena land from rancho grants through subdivision.",
-  },
-  {
-    institution: "[Regional Archive — placeholder]",
-    collection: "Sphinx Ranch Papers",
-    notes: "Manuscript journals from a nearby Altadena foothill ranch. Consulted for documentation of Chinese agricultural workers in the immediate landscape. [Access and exact institution pending further research.]",
-  },
-  {
-    institution: "National Archives / Ancestry.com",
-    collection: "U.S. Federal Census Records, 1880 and 1900",
-    notes: "Census records documenting residents of the Altadena district. Incomplete for Chinese residents.",
+    label: "National",
+    sources: [
+      "Brigham Young University Library",
+      "Digital Public Library of America",
+      "Library of Congress Digital Collections",
+      "Mapping Inequality / University of Richmond",
+      "National Forest Service Library Digital Collections",
+      "National Park Service Digital Assets",
+      "United States Department of Agriculture — Natural Resources Conservation Service Plants Database",
+      "Smithsonian Libraries Digital Collections",
+    ],
   },
 ];
 
 export default function SourcesSection() {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-8% 0px" });
+  const [open, setOpen] = useState<string | null>(null);
 
   return (
     <motion.section
@@ -73,58 +84,87 @@ export default function SourcesSection() {
       </p>
 
       <h2
-        className="mb-10 font-normal"
+        className="mb-4 font-normal"
         style={{
           fontFamily: "'Playfair Display', Georgia, serif",
           fontSize: "clamp(1.5rem, 3.5vw, 2.1rem)",
           lineHeight: 1.2,
         }}
       >
-        Sources / Archive Index
+        Where We Searched
       </h2>
 
+      <p
+        className="mb-10"
+        style={{
+          fontFamily: "'Playfair Display', Georgia, serif",
+          fontSize: "1.0625rem",
+          lineHeight: 1.85,
+          color: "hsl(30 10% 25%)",
+        }}
+      >
+        Our archive is incomplete, unfinished, and biased — we are not historians or professionals. What we found in local archives and digital collections was exciting precisely because it was open-ended. Archive research is not a discipline reserved for specialists.
+      </p>
+
       <div className="space-y-0">
-        {sources.map((source, i) => (
-          <div
-            key={i}
-            className="py-5"
-            style={{
-              borderBottom: "1px solid hsl(30 10% 83%)",
-            }}
-          >
-            <p
-              style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
-                fontSize: "0.95rem",
-                color: "hsl(30 10% 18%)",
-                lineHeight: 1.4,
-                marginBottom: "0.3rem",
-              }}
+        {sourceGroups.map((group) => (
+          <div key={group.label}>
+            <button
+              data-testid={`sources-group-${group.label.toLowerCase()}`}
+              onClick={() => setOpen(open === group.label ? null : group.label)}
+              className="w-full flex items-center justify-between py-4 text-left transition-colors hover:text-foreground"
+              style={{ borderTop: "1px solid hsl(30 10% 82%)" }}
             >
-              {source.institution}
-            </p>
-            <p
-              className="italic mb-2"
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.78rem",
-                color: "hsl(30 10% 40%)",
-              }}
-            >
-              {source.collection}
-            </p>
-            <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.75rem",
-                color: "hsl(30 10% 50%)",
-                lineHeight: 1.6,
-              }}
-            >
-              {source.notes}
-            </p>
+              <span
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.7rem",
+                  letterSpacing: "0.14em",
+                  textTransform: "uppercase",
+                  color: "hsl(30 10% 38%)",
+                }}
+              >
+                {group.label}
+              </span>
+              <span
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.65rem",
+                  color: "hsl(30 10% 55%)",
+                }}
+              >
+                {open === group.label ? "−" : `${group.sources.length} collections`}
+              </span>
+            </button>
+
+            {open === group.label && (
+              <motion.div
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: "auto" }}
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: 0.25 }}
+                className="pb-6"
+              >
+                {group.sources.map((src, i) => (
+                  <p
+                    key={i}
+                    className="py-1.5"
+                    style={{
+                      fontFamily: "'IBM Plex Sans', sans-serif",
+                      fontSize: "0.8rem",
+                      color: "hsl(30 10% 35%)",
+                      lineHeight: 1.5,
+                      borderBottom: "1px solid hsl(30 10% 90%)",
+                    }}
+                  >
+                    {src}
+                  </p>
+                ))}
+              </motion.div>
+            )}
           </div>
         ))}
+        <div style={{ borderTop: "1px solid hsl(30 10% 82%)" }} />
       </div>
     </motion.section>
   );
