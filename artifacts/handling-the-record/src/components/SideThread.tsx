@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect, useCallback } from "react";
 import { motion, useInView } from "framer-motion";
 import type { SideThread as SideThreadType, ThreadSlide } from "../data/sideThreads";
 import ImagePlaceholder from "./ImagePlaceholder";
@@ -143,19 +143,76 @@ export default function SideThread({ thread }: SideThreadProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
+  const isDragging = useRef(false);
+  const startX = useRef(0);
+  const startScrollLeft = useRef(0);
 
-  const updateArrows = () => {
+  const updateArrows = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
     setCanScrollLeft(el.scrollLeft > 8);
     setCanScrollRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 8);
-  };
+  }, []);
 
   const scroll = (dir: "left" | "right") => {
     const el = scrollRef.current;
     if (!el) return;
     el.scrollBy({ left: dir === "right" ? 460 : -460, behavior: "smooth" });
   };
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+
+    const onMouseDown = (e: MouseEvent) => {
+      isDragging.current = true;
+      startX.current = e.clientX;
+      startScrollLeft.current = el.scrollLeft;
+      el.style.cursor = "grabbing";
+      el.style.userSelect = "none";
+    };
+
+    const onMouseMove = (e: MouseEvent) => {
+      if (!isDragging.current) return;
+      const dx = startX.current - e.clientX;
+      el.scrollLeft = startScrollLeft.current + dx;
+      updateArrows();
+    };
+
+    const onMouseUp = () => {
+      if (!isDragging.current) return;
+      isDragging.current = false;
+      el.style.cursor = "grab";
+      el.style.userSelect = "";
+    };
+
+    const onTouchStart = (e: TouchEvent) => {
+      startX.current = e.touches[0].clientX;
+      startScrollLeft.current = el.scrollLeft;
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      const dx = startX.current - e.touches[0].clientX;
+      el.scrollLeft = startScrollLeft.current + dx;
+      updateArrows();
+    };
+
+    el.addEventListener("mousedown", onMouseDown);
+    window.addEventListener("mousemove", onMouseMove);
+    window.addEventListener("mouseup", onMouseUp);
+    el.addEventListener("touchstart", onTouchStart, { passive: true });
+    el.addEventListener("touchmove", onTouchMove, { passive: true });
+
+    updateArrows();
+
+    return () => {
+      el.removeEventListener("mousedown", onMouseDown);
+      window.removeEventListener("mousemove", onMouseMove);
+      window.removeEventListener("mouseup", onMouseUp);
+      el.removeEventListener("touchstart", onTouchStart);
+      el.removeEventListener("touchmove", onTouchMove);
+    };
+  }, [updateArrows]);
 
   return (
     <motion.div
@@ -259,24 +316,6 @@ export default function SideThread({ thread }: SideThreadProps) {
             paddingRight: "max(3rem, calc((100vw - 680px) / 2 + 1.5rem))",
             height: "400px",
             cursor: "grab",
-          }}
-          onMouseDown={(e) => {
-            const el = scrollRef.current;
-            if (!el) return;
-            el.style.cursor = "grabbing";
-            const startX = e.pageX - el.offsetLeft;
-            const startScroll = el.scrollLeft;
-            const onMove = (ev: MouseEvent) => {
-              el.scrollLeft = startScroll - (ev.pageX - el.offsetLeft - startX);
-              updateArrows();
-            };
-            const onUp = () => {
-              el.style.cursor = "grab";
-              window.removeEventListener("mousemove", onMove);
-              window.removeEventListener("mouseup", onUp);
-            };
-            window.addEventListener("mousemove", onMove);
-            window.addEventListener("mouseup", onUp);
           }}
         >
           {thread.slides.map((slide) => (
