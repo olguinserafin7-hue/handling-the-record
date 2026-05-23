@@ -1,0 +1,67 @@
+Refine the typography and hero label styling.
+
+Do not copy New York Times branding, masthead, logo, exact fonts, or exact layout. Keep the design distinct, but make the typography feel closer to a serious literary magazine / longform editorial feature.
+
+FONT DIRECTION:
+Use a refined high-contrast editorial serif for the main title and major headings. Good free options:
+- Cormorant Garamond
+- EB Garamond
+- Libre Baskerville
+- Playfair Display
+
+Use Cormorant Garamond as the primary title font if available. The main title “Handling the Record” should feel more elegant, literary, and magazine-like, with thinner strokes, generous line height, and a slightly old-world editorial quality.
+
+TYPOGRAPHY CHANGES:
+- Main hero title: use a high-contrast serif, large size, elegant line-height, normal or light weight.
+- Subtitle/deck: use italic serif, smaller, restrained, elegant.
+- Body intro: use a readable serif or quiet sans-serif with generous line spacing.
+- Top navigation: keep small, letterspaced, quiet.
+
+CHANGE THE SMALL HERO LABEL:
+The text “UHI ALTADENA ARCHIVE” should no longer be red.
+
+Replace the red with a muted editorial tone that fits the dark black-and-white image:
+- warm ivory
+- pale gray
+- muted parchment
+- soft stone color
+
+Suggested color:
+#d8d1c4
+
+Make the label:
+- small uppercase
+- letterspaced
+- quiet
+- not attention-grabbing
+- visually integrated with the black-and-white hero image
+
+Do not use bright red in the hero section. Save red only for small archival notes later in the site, if needed.
+
+CSS guidance:
+Use something like:
+
+.hero-kicker {
+  color: #d8d1c4;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.hero-title {
+  font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 0.92;
+}
+
+.hero-subtitle {
+  font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #e8e1d4;
+}
+
+Overall goal:
+Make the opening feel less like a modern website header and more like a quiet, serious, archival editorial feature.
