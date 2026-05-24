@@ -1,0 +1,99 @@
+Clean up the top navigation/menu alignment.
+
+CURRENT PROBLEM:
+The header/nav looks slightly messy. The “Subthreads” nav item appears misaligned compared to the other menu items, and the whole menu could feel cleaner and more refined.
+
+GOAL:
+Make the top menu feel clean, evenly spaced, and editorial. All nav items should sit on the same baseline and be vertically centered within the header.
+
+FIXES:
+1. Make the header a single flex row:
+- logo/title on the left
+- nav menu on the right
+- both vertically centered
+
+2. Use consistent nav item styling:
+- same font size
+- same line-height
+- same letter spacing
+- same padding
+- same vertical alignment
+- no item should sit higher or lower than the others
+
+3. Ensure the nav container uses:
+display: flex;
+align-items: center;
+gap: consistent spacing;
+
+4. Ensure each nav link uses:
+display: inline-flex;
+align-items: center;
+height: 100%;
+line-height: 1;
+padding-top and padding-bottom equal or removed
+
+5. Remove any different margin, padding, transform, or line-height from “Subthreads.”
+It should use exactly the same class/style as:
+Main Thread
+Sources
+Contribute
+About
+
+6. Make the header height consistent:
+Use something like:
+height: 72px;
+or
+min-height: 68px;
+
+7. Make the menu cleaner visually:
+- reduce excessive spacing if needed
+- keep letter spacing refined, not too wide
+- keep text small uppercase
+- use muted ivory/gray color
+- add a subtle hover state
+- no underline unless active or hover
+
+Suggested CSS direction:
+
+.site-header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  height: 100%;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(245, 239, 229, 0.72);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: rgba(245, 239, 229, 1);
+}
+
+IMPORTANT:
+Do not change the page content or routing.
+Only clean the header/menu alignment and spacing.

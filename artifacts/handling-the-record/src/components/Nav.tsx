@@ -11,7 +11,7 @@ export default function Nav() {
 
   const scrollTo = (
     e: React.MouseEvent<HTMLAnchorElement>,
-    targetId: string
+    targetId: string,
   ) => {
     e.preventDefault();
     const el = document.getElementById(targetId);
@@ -23,24 +23,7 @@ export default function Nav() {
   };
 
   return (
-    <nav
-      style={{
-        position: "fixed",
-        top: 0,
-        left: 0,
-        right: 0,
-        zIndex: 50,
-        height: "52px",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        padding: "0 clamp(1.2rem, 3vw, 2.5rem)",
-        background: "rgba(10, 8, 5, 0.55)",
-        backdropFilter: "blur(10px)",
-        WebkitBackdropFilter: "blur(10px)",
-        borderBottom: "1px solid rgba(255,255,255,0.06)",
-      }}
-    >
+    <nav style={headerStyle}>
       {/* Logo */}
       {isMainPage ? (
         <a
@@ -51,41 +34,46 @@ export default function Nav() {
           Handling the Record
         </a>
       ) : (
-        <Link href="/">
-          <span style={{ ...logoStyle, cursor: "pointer" }}>
-            Handling the Record
-          </span>
+        <Link href="/" style={logoStyle}>
+          Handling the Record
         </Link>
       )}
 
-      {/* Nav links */}
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: "clamp(0.8rem, 2vw, 1.8rem)",
-        }}
-      >
+      {/* Nav links — single flex row, vertically centered, identical styling */}
+      <div style={navListStyle}>
         {isMainPage ? (
-          <a href="#story" onClick={(e) => scrollTo(e, "story")} style={linkStyle}>
+          <a
+            href="#story"
+            onClick={(e) => scrollTo(e, "story")}
+            style={linkStyle}
+            onMouseEnter={onHoverEnter}
+            onMouseLeave={onHoverLeave}
+          >
             Main Thread
           </a>
         ) : (
-          <Link href="/">
-            <span style={{ ...linkStyle, cursor: "pointer" }}>Main Thread</span>
+          <Link href="/" style={linkStyle}>
+            Main Thread
           </Link>
         )}
 
-        <Link href="/subthreads">
-          <span style={{ ...linkStyle, cursor: "pointer" }}>Subthreads</span>
+        <Link
+          href="/subthreads"
+          style={linkStyle}
+          onMouseEnter={onHoverEnter}
+          onMouseLeave={onHoverLeave}
+        >
+          Subthreads
         </Link>
 
-        {isMainPage ? (
+        {isMainPage && (
           <>
             <a
               href="#sources"
               onClick={(e) => scrollTo(e, "sources")}
               style={linkStyle}
+              onMouseEnter={onHoverEnter}
+              onMouseLeave={onHoverLeave}
             >
               Sources
             </a>
@@ -93,6 +81,8 @@ export default function Nav() {
               href="#contribute"
               onClick={(e) => scrollTo(e, "contribute")}
               style={linkStyle}
+              onMouseEnter={onHoverEnter}
+              onMouseLeave={onHoverLeave}
             >
               Contribute
             </a>
@@ -100,34 +90,82 @@ export default function Nav() {
               href="#about"
               onClick={(e) => scrollTo(e, "about")}
               style={linkStyle}
+              onMouseEnter={onHoverEnter}
+              onMouseLeave={onHoverLeave}
             >
               About
             </a>
           </>
-        ) : (
-          <Link href="/">
-            <span style={{ ...linkStyle, cursor: "pointer" }}>Sources</span>
-          </Link>
         )}
       </div>
     </nav>
   );
 }
 
+const onHoverEnter = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  (e.currentTarget as HTMLAnchorElement).style.color =
+    "rgba(245, 239, 229, 1)";
+};
+const onHoverLeave = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  (e.currentTarget as HTMLAnchorElement).style.color =
+    "rgba(216, 209, 196, 0.72)";
+};
+
+const headerStyle: React.CSSProperties = {
+  position: "fixed",
+  top: 0,
+  left: 0,
+  right: 0,
+  zIndex: 50,
+  height: "60px",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "space-between",
+  padding: "0 clamp(1.2rem, 3vw, 2.5rem)",
+  background: "rgba(10, 8, 5, 0.55)",
+  backdropFilter: "blur(10px)",
+  WebkitBackdropFilter: "blur(10px)",
+  borderBottom: "1px solid rgba(255,255,255,0.06)",
+  boxSizing: "border-box",
+};
+
 const logoStyle: React.CSSProperties = {
+  display: "inline-flex",
+  alignItems: "center",
+  height: "100%",
+  lineHeight: 1,
   fontFamily: "'Playfair Display', Georgia, serif",
-  fontSize: "0.88rem",
+  fontSize: "0.92rem",
   fontStyle: "italic",
   letterSpacing: "0.01em",
   color: "#e8e0d0",
   textDecoration: "none",
+  cursor: "pointer",
+  margin: 0,
+  padding: 0,
+};
+
+const navListStyle: React.CSSProperties = {
+  display: "flex",
+  alignItems: "center",
+  height: "100%",
+  gap: "clamp(1.1rem, 2.2vw, 2rem)",
 };
 
 const linkStyle: React.CSSProperties = {
+  display: "inline-flex",
+  alignItems: "center",
+  height: "100%",
+  lineHeight: 1,
+  margin: 0,
+  padding: 0,
   fontFamily: "'IBM Plex Sans', sans-serif",
-  fontSize: "0.62rem",
-  letterSpacing: "0.1em",
+  fontSize: "0.66rem",
+  fontWeight: 400,
+  letterSpacing: "0.16em",
   textTransform: "uppercase",
   color: "rgba(216, 209, 196, 0.72)",
   textDecoration: "none",
+  cursor: "pointer",
+  transition: "color 160ms ease",
 };
