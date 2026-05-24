@@ -311,7 +311,12 @@ const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
   chapterLabel: "07 — Main Thread",
   title: "What the Archive Keeps and Erases",
-  theme: "light",
+  theme: "dark-sticky",
+  image: "/images/ctl-night/crowd-eaton-fire.webp",
+  imageAlt:
+    "Crowd gathered beneath the deodars on Christmas Tree Lane, Altadena, after the Eaton Fire — colored lights overhead, people filling the street, phones raised toward the canopy.",
+  imageCredit: "Los Angeles Times",
+  overlayOpacity: 0.5,
   beats: [
     {
       id: "archive-1",
