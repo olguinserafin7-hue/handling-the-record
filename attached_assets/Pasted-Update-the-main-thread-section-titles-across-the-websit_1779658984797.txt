@@ -1,0 +1,84 @@
+Update the main thread section titles across the website.
+
+GOAL:
+Now that the visible numbers and “MAIN THREAD” labels have been removed, the section titles need to carry the story clearly on their own.
+
+Use the following title sequence for the main vertical story / main spine. These titles should replace the current main section titles wherever they appear in the main page navigation, section headers, data files, and scrollytelling scene labels.
+
+MAIN THREAD TITLE SEQUENCE:
+
+1. Ten Weeks of Archives
+2. A Street We Did Not Know
+3. Wood of the Gods
+4. A Vision to Transpose
+5. The Seeds Arrive
+6. The Labor the Archive Failed to Hold
+7. A Driveway to Nowhere
+8. What the Archive Keeps
+9. A Nearby Trace
+10. The Closest Traces
+11. The Trees Remain
+12. The Archive Is Unfinished
+
+TITLE MAPPING:
+
+Replace:
+“Christmas Tree Lane: A Street We Did Not Know”
+with:
+“A Street We Did Not Know”
+
+Replace:
+“A Tree From the Himalaya”
+with:
+“Wood of the Gods”
+
+Replace:
+“An Imagined Landscape From Italy”
+with:
+“A Vision to Transpose”
+
+Replace:
+“The Seeds, 1883”
+with:
+“The Seeds Arrive”
+
+Replace:
+“The Planting, 1885”
+with:
+“The Labor the Archive Failed to Hold”
+
+Replace:
+“The Mansion That Was Never Built”
+with:
+“A Driveway to Nowhere”
+
+Replace:
+“What the Archive Keeps and Erases”
+with:
+“What the Archive Keeps”
+
+Replace:
+“The Sphinx Ranch Journals”
+with:
+“A Nearby Trace”
+
+Replace:
+“The Closest Images We Found”
+with:
+“The Closest Traces”
+
+Replace:
+“Our Own Archive, and Yours to Come”
+with:
+“The Archive Is Unfinished”
+
+STYLE:
+Keep the titles elegant, editorial, and serious.
+Do not add numbers before them.
+Do not add “MAIN THREAD” before them.
+Do not create duplicate title labels.
+Keep “PULL THIS THREAD” only for subthread portals.
+
+IMPORTANT:
+Do not change the body text, images, routes, or subthread pages unless needed to keep references consistent.
+Only update the main thread titles and any matching navigation/anchor labels.
