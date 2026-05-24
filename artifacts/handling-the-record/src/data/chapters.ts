@@ -158,7 +158,11 @@ const imagined: Chapter = {
   id: "imagined-landscape",
   chapterLabel: "03 — Main Thread",
   title: "An Imagined Landscape From Italy",
-  theme: "light",
+  theme: "dark-sticky",
+  image: "/images/imagined-altadenas/woodbury-house.jpg",
+  imageAlt: "The Woodbury house in Altadena, with the San Gabriel Mountains beyond",
+  imageCredit: "The Woodbury house, Altadena — Wikipedia / public domain",
+  overlayOpacity: 0.5,
   beats: [
     {
       id: "imagined-1",
