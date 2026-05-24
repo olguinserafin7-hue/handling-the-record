@@ -1,0 +1,184 @@
+Change the main page scrolling structure.
+
+Right now the main story is mostly vertical. I want the main page to feel more like a horizontal editorial scrollytelling spine.
+
+IMPORTANT:
+Do not make the entire website awkwardly horizontal forever.
+Use a hybrid structure:
+
+1. Opening hero scrolls normally.
+2. Then the main story enters a pinned horizontal spine.
+3. While the horizontal spine is active, vertical mouse-wheel scrolling should move the story horizontally from chapter to chapter.
+4. After the horizontal spine ends, the page returns to normal vertical scrolling for Sources / Contribute / About.
+
+MAIN IDEA:
+The main Christmas Tree Lane / deodar story should move sideways through large editorial panels, almost like moving across an archive table or through a magazine issue.
+
+The reader should still use the normal mouse wheel or trackpad, but the pinned section should translate vertical scroll into horizontal movement.
+
+HORIZONTAL MAIN SPINE:
+Create a component called HorizontalMainSpine.
+
+It should contain the main thread chapters as full-screen horizontal panels:
+
+1. Entry: A Street We Did Not Know
+2. A Tree From the Himalaya
+3. An Imagined Landscape From Italy
+4. The Seeds, 1883
+5. The Planting, 1885
+6. The Mansion That Was Never Built
+7. What the Archive Keeps and Erases
+8. The Sphinx Ranch Journals
+9. The Closest Images We Found
+10. The Trees Remain
+
+Each panel should be 100vw wide and 100vh tall.
+
+The horizontal track should be pinned/sticky while active.
+
+Use vertical scroll progress to translate the horizontal track:
+
+- Outer wrapper height should equal the number of panels multiplied by 100vh.
+- Inner sticky wrapper should be position: sticky; top: 0; height: 100vh.
+- Track should be display: flex; width based on number of panels.
+- As user scrolls through the wrapper, transform translateX should move the track left.
+
+TECHNICAL PATTERN:
+Use this general logic:
+
+const progress = (window.scrollY - sectionTop) / (sectionHeight - window.innerHeight)
+const clamped = Math.max(0, Math.min(1, progress))
+track.style.transform = `translateX(-${clamped * (trackWidth - window.innerWidth)}px)`
+
+Or implement the same logic in React using refs and scroll listeners.
+
+DO NOT:
+- Do not hijack the wheel event.
+- Do not force one wheel tick to jump to the next panel.
+- Do not use mandatory scroll snapping for the entire page.
+- Do not remove natural scrolling.
+- Do not make it feel like a slideshow.
+
+PACING:
+The horizontal movement should be slow and smooth.
+Each panel should take roughly one full viewport-height worth of scrolling before moving fully to the next panel.
+The reader should feel like they are moving slowly across the main archive spine.
+
+PANEL DESIGN:
+Each horizontal panel should feel like a full editorial scene.
+
+Panel layout options:
+- large background image with big serif text overlay
+- image on left / text on right
+- full black panel with one major line of text
+- archival image centered with caption below
+- document/image cluster with short text
+
+Use large serif text and quiet captions.
+
+MAIN SPINE CONTENT:
+The horizontal spine should carry the essential main argument only. Keep text short and strong.
+
+Examples of panel text:
+
+Entry:
+We came to this project through a street of trees.
+
+A Tree From the Himalaya:
+Cedrus deodara carried its name across mountains, gardens, seed networks, and streets.
+
+An Imagined Landscape:
+Woodbury saw Himalayan trees in an Italian garden and imagined a California boulevard.
+
+The Seeds:
+The USDA made the transfer possible.
+
+The Planting:
+In 1885, the seedlings were planted along Santa Rosa Avenue.
+
+The Gap:
+Thomas Hoag was named.
+The workers were not.
+
+Archive Gap:
+No names.
+No photographs.
+No wage records.
+
+Sphinx Ranch:
+Nearby journals mention Chinese workers, but not definitively the deodar planters.
+
+Closest Images:
+The closest images we found were not proof, but traces.
+
+Trees Remain:
+The mansion was never built.
+The workers were never recorded.
+The trees are still there.
+
+SUBTHREAD PORTALS:
+Inside relevant horizontal panels, include quiet “Pull this thread” links.
+
+Do not call them essays. Call them subthreads.
+
+Subthread links should open separate pages:
+- /subthreads/imagined-altadenas
+- /subthreads/land-and-claims
+- /subthreads/fire-water-foothills
+- /subthreads/plants-that-were-there-first
+- /subthreads/black-community-archive-silence
+- /subthreads/archive-process
+
+Each subthread portal should be subtle:
+Label: PULL THIS THREAD
+Title
+One-sentence summary
+Enter subthread link
+
+RETURN BEHAVIOR:
+When users enter a subthread from the horizontal main spine, save their current position.
+
+When they return to the main page, restore them to the exact horizontal panel / scroll position where they left.
+
+Implement this with:
+- sessionStorage.setItem("mainScrollY", window.scrollY.toString())
+- optional return anchor for the panel id
+- on main page load, restore window.scrollTo(0, savedY)
+
+The user should not return to the hero when coming back from a subthread.
+
+MOBILE:
+On mobile, the horizontal spine can either:
+- become swipeable horizontally, or
+- fall back to vertical stacked panels.
+
+Choose whichever is more stable.
+But desktop should use the pinned horizontal scrollytelling spine.
+
+OPENING AND ENDING:
+Keep the opening hero vertical and full-screen.
+
+After the hero, enter the horizontal main spine.
+
+After the horizontal spine ends, return to normal vertical scrolling for:
+- Our Own Archive, and Yours to Come
+- Sources / Archive Index
+- Contribute
+- About
+
+VISUAL STYLE:
+Keep the serious editorial style:
+- black
+- warm ivory
+- charcoal
+- muted gray
+- high-contrast serif typography
+- large images
+- quiet captions
+- thin rules
+- no bright UI
+- no card shadows
+- no portfolio grid
+
+GOAL:
+The main page should feel like moving horizontally through the central archive thread. The viewer scrolls down with the mouse wheel, but the story moves sideways through full-screen panels. Subthreads open as deeper pages and return the reader to the exact point where they left the main spine.

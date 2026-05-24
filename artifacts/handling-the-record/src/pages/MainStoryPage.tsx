@@ -1,17 +1,11 @@
 import { useEffect } from "react";
 import HeroSection from "../components/HeroSection";
-import StickyChapter from "../components/StickyChapter";
-import LightChapter from "../components/LightChapter";
-import SubthreadPortal from "../components/SubthreadPortal";
+import HorizontalMainSpine from "../components/HorizontalMainSpine";
 import SourcesSection from "../components/SourcesSection";
 import ContributeSection from "../components/ContributeSection";
 import AboutSection from "../components/AboutSection";
-import { storyItems } from "../data/chapters";
-import { subthreads } from "../data/subthreads";
 
 export default function MainStoryPage() {
-  const subthreadMap = Object.fromEntries(subthreads.map((s) => [s.slug, s]));
-
   // Restore scroll position only when explicitly returning from a subthread.
   // Images load asynchronously so the document height grows over time — keep
   // re-asserting the target until the page is tall enough or we give up.
@@ -54,29 +48,9 @@ export default function MainStoryPage() {
       {/* Hero — full viewport, scroll past naturally */}
       <HeroSection />
 
-      {/* Story chapters + subthread portals */}
-      {storyItems.map((item) => {
-        if (item.kind === "chapter") {
-          if (item.data.theme === "dark-sticky") {
-            return <StickyChapter key={item.data.id} chapter={item.data} />;
-          }
-          return <LightChapter key={item.data.id} chapter={item.data} />;
-        }
-
-        if (item.kind === "portal") {
-          const subthread = subthreadMap[item.slug];
-          if (!subthread) return null;
-          return (
-            <SubthreadPortal
-              key={item.slug}
-              slug={item.slug}
-              subthread={subthread}
-            />
-          );
-        }
-
-        return null;
-      })}
+      {/* Horizontal main spine — pinned section that translates vertical scroll
+          into horizontal panel movement (falls back to vertical stack on mobile) */}
+      <HorizontalMainSpine />
 
       {/* Appendix sections */}
       <div id="sources">
