@@ -357,7 +357,12 @@ const sphinx: Chapter = {
   id: "sphinx-ranch",
   chapterLabel: "08 — Main Thread",
   title: "The Sphinx Ranch Journals",
-  theme: "light",
+  theme: "dark-sticky",
+  image: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
+  imageAlt:
+    "Open meadow at Sphinx Ranch, Altadena — eucalyptus and oak frame a long clearing with the San Gabriel foothills rising in the distance.",
+  imageCredit: "Security Pacific National Bank Collection",
+  overlayOpacity: 0.45,
   beats: [
     {
       id: "sphinx-1",
