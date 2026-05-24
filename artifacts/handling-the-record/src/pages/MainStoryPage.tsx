@@ -1,11 +1,18 @@
 import { useEffect } from "react";
 import HeroSection from "../components/HeroSection";
-import HorizontalMainSpine from "../components/HorizontalMainSpine";
+import StickyChapter from "../components/StickyChapter";
+import LightChapter from "../components/LightChapter";
+import SubthreadPortal from "../components/SubthreadPortal";
+import HorizontalPullThread from "../components/HorizontalPullThread";
 import SourcesSection from "../components/SourcesSection";
 import ContributeSection from "../components/ContributeSection";
 import AboutSection from "../components/AboutSection";
+import { storyItems } from "../data/chapters";
+import { subthreads } from "../data/subthreads";
 
 export default function MainStoryPage() {
+  const subthreadMap = Object.fromEntries(subthreads.map((s) => [s.slug, s]));
+
   // Restore scroll position only when explicitly returning from a subthread.
   // Images load asynchronously so the document height grows over time — keep
   // re-asserting the target until the page is tall enough or we give up.
@@ -41,16 +48,43 @@ export default function MainStoryPage() {
   }, []);
 
   return (
-    <div
-      id="main-story"
-      style={{ background: "hsl(40 30% 94%)" }}
-    >
+    <div id="main-story" style={{ background: "hsl(40 30% 94%)" }}>
       {/* Hero — full viewport, scroll past naturally */}
       <HeroSection />
 
-      {/* Horizontal main spine — pinned section that translates vertical scroll
-          into horizontal panel movement (falls back to vertical stack on mobile) */}
-      <HorizontalMainSpine />
+      {/* Vertical scrollytelling spine, with occasional embedded
+          horizontal "Pull this thread" modules */}
+      {storyItems.map((item, idx) => {
+        if (item.kind === "chapter") {
+          if (item.data.theme === "dark-sticky") {
+            return <StickyChapter key={item.data.id} chapter={item.data} />;
+          }
+          return <LightChapter key={item.data.id} chapter={item.data} />;
+        }
+
+        if (item.kind === "pullThread") {
+          return (
+            <HorizontalPullThread
+              key={`pull-${item.slug}`}
+              slug={item.slug}
+            />
+          );
+        }
+
+        if (item.kind === "portal") {
+          const subthread = subthreadMap[item.slug];
+          if (!subthread) return null;
+          return (
+            <SubthreadPortal
+              key={`portal-${item.slug}-${idx}`}
+              slug={item.slug}
+              subthread={subthread}
+            />
+          );
+        }
+
+        return null;
+      })}
 
       {/* Appendix sections */}
       <div id="sources">

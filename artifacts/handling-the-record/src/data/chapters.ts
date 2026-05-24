@@ -26,7 +26,8 @@ export interface Chapter {
 
 export type StoryItem =
   | { kind: "chapter"; data: Chapter }
-  | { kind: "portal"; slug: string };
+  | { kind: "portal"; slug: string }
+  | { kind: "pullThread"; slug: string };
 
 // ── Chapters ─────────────────────────────────────────────────────────────────
 
@@ -498,20 +499,16 @@ export const storyItems: StoryItem[] = [
   { kind: "chapter", data: thesis },
   { kind: "chapter", data: ctl },
   { kind: "chapter", data: deodar },
-  { kind: "portal", slug: "the-mountains" },
-  { kind: "portal", slug: "plants-that-were-there-first" },
   { kind: "chapter", data: imagined },
-  { kind: "portal", slug: "imagined-altadenas" },
+  { kind: "pullThread", slug: "imagined-altadenas" },
   { kind: "chapter", data: seeds },
-  { kind: "portal", slug: "land-and-claims" },
+  { kind: "pullThread", slug: "land-and-claims" },
   { kind: "chapter", data: planting },
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
-  { kind: "portal", slug: "black-community-archive-silence" },
+  { kind: "pullThread", slug: "black-community-archive-silence" },
   { kind: "chapter", data: sphinx },
   { kind: "chapter", data: closest },
   { kind: "chapter", data: trees },
-  { kind: "portal", slug: "fire-water-foothills" },
   { kind: "chapter", data: outro },
-  { kind: "portal", slug: "archive-process" },
 ];
