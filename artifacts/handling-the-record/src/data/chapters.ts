@@ -6,6 +6,18 @@ export interface ArchiveRef {
   institution?: string | null;
 }
 
+export interface ChapterImage {
+  path: string;
+  title: string;
+  authorOrPhotographer?: string | null;
+  date?: string | null;
+  collection?: string | null;
+  institution?: string | null;
+  caption?: string | null;
+  /** portrait = tall/narrow, landscape = wide, square = 1:1 */
+  orientation?: "portrait" | "landscape" | "square";
+}
+
 export interface Chapter {
   id: string;
   number: string;
@@ -15,7 +27,7 @@ export interface Chapter {
   archiveNote: string | null;
   researcherNote: string | null;
   researcherName: string | null;
-  imagePath: string | null;
+  images: ChapterImage[];
   archives: ArchiveRef[];
   sideThreadAfter: string | null;
 }
@@ -34,7 +46,7 @@ export const chapters: Chapter[] = [
     archiveNote: null,
     researcherNote: null,
     researcherName: null,
-    imagePath: null,
+    images: [],
     archives: [],
     sideThreadAfter: null,
   },
@@ -50,7 +62,62 @@ export const chapters: Chapter[] = [
     archiveNote: null,
     researcherNote: "I first identified Christmas Tree Lane as a possible point of entry because the deodar cedars offered a clear spatial anchor within Altadena's post-fire landscape. Before we understood the full history of the street, the trees already seemed significant: they were recognizable, durable, and publicly remembered. Their survival after the Eaton Fire gave that familiarity a different weight. What had once appeared primarily as a local landmark or seasonal tradition began to read as a material trace of a longer historical process.\n\nThe trees raised questions that exceeded the fact of their survival. Who planted them? Why were Himalayan deodars brought to Altadena? How did a speculative landscape project become a public tradition? And why did the archive preserve the trees, the landowners, and the spectacle of Christmas Tree Lane while leaving the laborers who planted them almost unnamed?\n\nFor me, Christmas Tree Lane became important before I fully knew why because it condensed many of the project's central concerns: land, labor, memory, erasure, ecological survival, and the uneven structure of archival preservation. The street became less a finished historical object than a thread to follow — one that led from a visible line of trees into the absences and silences that surround their planting.",
     researcherName: "Serafin",
-    imagePath: "/images/christmas-tree-lane/ctlane-placeholder.png",
+    images: [
+      {
+        path: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
+        title: "Christmas Tree Lane — Santa Rosa Avenue looking north",
+        authorOrPhotographer: null,
+        date: "[s.d.]",
+        collection: "Security Pacific National Bank Collection",
+        institution: "Los Angeles Public Library",
+        orientation: "landscape",
+      },
+      {
+        path: "/images/christmas-tree-lane/ctl-usc-1931.webp",
+        title: "Christmas Tree Lane",
+        authorOrPhotographer: null,
+        date: "1931",
+        collection: null,
+        institution: "USC Libraries",
+        orientation: "landscape",
+      },
+      {
+        path: "/images/christmas-tree-lane/ctl-schultheis-photographer.jpg",
+        title: "Taking a photograph on Christmas Tree Lane",
+        authorOrPhotographer: "Herman J. Schultheis",
+        date: "c. 1938",
+        collection: "Herman J. Schultheis Collection",
+        institution: "Los Angeles Public Library",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/christmas-tree-lane/ctl-usc-1953.webp",
+        title: "Christmas Tree Lane",
+        authorOrPhotographer: null,
+        date: "1953",
+        collection: null,
+        institution: "USC Libraries",
+        orientation: "landscape",
+      },
+      {
+        path: "/images/christmas-tree-lane/ctl-herald-examiner-1960.jpg",
+        title: "Christmas Tree Lane",
+        authorOrPhotographer: null,
+        date: "December 26, 1960",
+        collection: "Herald-Examiner Collection",
+        institution: "Los Angeles Public Library",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/christmas-tree-lane/ctl-spnb-c1930.jpg",
+        title: "Altadena's Christmas Tree Lane",
+        authorOrPhotographer: null,
+        date: "c. 1930",
+        collection: "Security Pacific National Bank Collection",
+        institution: "Los Angeles Public Library",
+        orientation: "landscape",
+      },
+    ],
     archives: [
       {
         title: "Christmas Tree Lane Post Fire",
@@ -110,7 +177,74 @@ export const chapters: Chapter[] = [
     archiveNote: null,
     researcherNote: null,
     researcherName: null,
-    imagePath: null,
+    images: [
+      {
+        path: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
+        title: "Botanical illustration of deodar trees in the Himalaya",
+        authorOrPhotographer: "Frederick William Alexander de Fabeck",
+        date: "1864",
+        institution: "Bengal Rare Books Society of India",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/deodar-himalaya/watercolour-cone-prinsep-c1862.jpg",
+        title: "Watercolour of the cone of Cedrus deodara",
+        authorOrPhotographer: "Eleanora Prinsep",
+        date: "c. 1862",
+        collection: "Cleghorn Collection",
+        institution: "Royal Botanic Garden Edinburgh",
+        caption: "Prinsep documented deodar specimens during her time in India.",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/deodar-himalaya/bark-trieste.jpg",
+        title: "Cedrus deodara — bark detail",
+        authorOrPhotographer: null,
+        date: null,
+        institution: "Università di Trieste, Dipartimento di Scienze della Vita",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/deodar-himalaya/usda-olmstead-1896.jpg",
+        title: "Cedrus deodara, India — Dehradun",
+        authorOrPhotographer: "F. E. Olmstead",
+        date: "1896",
+        institution: "USDA Forest Service",
+        orientation: "landscape",
+      },
+      {
+        path: "/images/deodar-himalaya/herbarium-burton-1994.png",
+        title: "Cedrus deodara — herbarium specimen",
+        authorOrPhotographer: "Eleanor Burton",
+        date: "1994",
+        institution: "Museum of New Zealand Te Papa Tongarewa",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/deodar-himalaya/specimen-takano-1989.jpg",
+        title: "Cedrus deodara — specimen",
+        authorOrPhotographer: "Takano et al.",
+        date: "1989",
+        orientation: "landscape",
+      },
+      {
+        path: "/images/deodar-himalaya/herbarium-janaki-1999.jpg",
+        title: "Cedrus deodara",
+        authorOrPhotographer: "Janaki Ammal",
+        date: "1999",
+        collection: "The Janaki Ammal Herbarium",
+        institution: "Botanical Research Laboratory, Jammu & Kashmir",
+        caption: "Janaki Ammal — one of India's first women botanists — documented Cedrus deodara in Kashmir in 1999.",
+        orientation: "portrait",
+      },
+      {
+        path: "/images/deodar-himalaya/deodar-cones.jpg",
+        title: "Cedrus deodara — cones",
+        authorOrPhotographer: null,
+        date: null,
+        orientation: "landscape",
+      },
+    ],
     archives: [
       {
         title: "Cedrus deodara",
@@ -163,7 +297,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Ghost] The exact park where Woodbury encountered deodars is not recorded in any archive we consulted.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/italy/pratolino-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Cedrus deodara in the park of Villa Mattioli, Lesmo, Lombardy, Italy",
@@ -195,7 +329,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Confirmed] USDA seed distribution correspondence documented. Frederick Woodbury's house on Madison Avenue, Altadena.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/usda/seeds-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Cedrus deodara seeds",
@@ -234,7 +368,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Partial trace] The phrase \"of Chinese and Spanish descent\" appears in one document. We have found no corroborating record naming any individual worker.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/christmas-tree-lane/planting-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Thomas Hoag, who planted the Mile of Christmas trees",
@@ -281,7 +415,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Ghost] No plans, drawings, or correspondence about the planned mansion have been located.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/christmas-tree-lane/avenue-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Santa Rosa Avenue Altadena",
@@ -320,7 +454,7 @@ export const chapters: Chapter[] = [
     archiveNote: null,
     researcherNote: "I was surprised about how a large part of the Altadena Historical Society's archive was about land and ownership. There are plenty of pictures of the ranches, their owners and families — nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.",
     researcherName: "Hugo",
-    imagePath: null,
+    images: [],
     archives: [
       {
         title: "Allen family, Sphinx Ranch",
@@ -359,7 +493,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Partial trace] Sphinx Ranch journals, 1878–1883, Huntington Library. No direct connection to Christmas Tree Lane or the deodar planting confirmed.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/sphinx-ranch/journals-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Sphinx Ranch journal manuscript pages",
@@ -412,7 +546,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Not definitive] These photographs show Chinese agricultural laborers in the San Gabriel foothills, c. 1885. No direct connection to Christmas Tree Lane or the deodar planting confirmed.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/fair-oaks/labor-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Grape Picking, Cranks' Ranch",
@@ -457,7 +591,7 @@ export const chapters: Chapter[] = [
     archiveNote: "[Field note, January 2025] Post-fire visit. The street was passable. The trees were there.",
     researcherNote: null,
     researcherName: null,
-    imagePath: "/images/fire/post-fire-placeholder.png",
+    images: [],
     archives: [
       {
         title: "Christmas Tree Lane Post Fire",
@@ -489,7 +623,7 @@ export const chapters: Chapter[] = [
     archiveNote: null,
     researcherNote: null,
     researcherName: null,
-    imagePath: null,
+    images: [],
     archives: [],
     sideThreadAfter: null,
   },

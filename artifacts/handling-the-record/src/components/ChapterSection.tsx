@@ -1,10 +1,151 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import type { Chapter } from "../data/chapters";
-import ImagePlaceholder from "./ImagePlaceholder";
+import type { Chapter, ChapterImage } from "../data/chapters";
 
 interface ChapterSectionProps {
   chapter: Chapter;
+}
+
+function ArchiveCaption({ img }: { img: ChapterImage }) {
+  return (
+    <figcaption className="mt-2 pb-1" style={{ borderBottom: "1px solid hsl(30 10% 88%)" }}>
+      {img.caption && (
+        <p
+          className="mb-0.5 italic"
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.72rem",
+            color: "hsl(30 10% 38%)",
+            lineHeight: 1.55,
+          }}
+        >
+          {img.caption}
+        </p>
+      )}
+      <p
+        style={{
+          fontFamily: "'IBM Plex Sans', sans-serif",
+          fontSize: "0.65rem",
+          color: "hsl(30 10% 54%)",
+          lineHeight: 1.5,
+          letterSpacing: "0.005em",
+        }}
+      >
+        {img.authorOrPhotographer && <span>{img.authorOrPhotographer} — </span>}
+        <span className="italic">{img.title}</span>
+        {img.date && <span> — {img.date}</span>}
+        {img.collection && <span> — {img.collection}</span>}
+        {img.institution && <span> — {img.institution}</span>}
+      </p>
+    </figcaption>
+  );
+}
+
+function ImageGallery({ images }: { images: ChapterImage[] }) {
+  if (images.length === 0) return null;
+
+  if (images.length === 1) {
+    const img = images[0];
+    return (
+      <figure className="mt-10">
+        <img
+          src={img.path}
+          alt={img.title}
+          className="w-full block"
+          style={{
+            maxHeight: img.orientation === "portrait" ? "520px" : "none",
+            objectFit: "cover",
+            objectPosition: "center",
+            filter: "grayscale(8%)",
+          }}
+        />
+        <ArchiveCaption img={img} />
+      </figure>
+    );
+  }
+
+  // 2-col grid for portrait/mixed, stacked pairs for landscape
+  const hasPortraits = images.some((i) => i.orientation === "portrait");
+
+  if (hasPortraits) {
+    // Pair portraits in 2-col grid, landscapes span full row
+    const rows: ChapterImage[][] = [];
+    let i = 0;
+    while (i < images.length) {
+      const curr = images[i];
+      const next = images[i + 1];
+      if (curr.orientation === "portrait" && next && next.orientation === "portrait") {
+        rows.push([curr, next]);
+        i += 2;
+      } else {
+        rows.push([curr]);
+        i += 1;
+      }
+    }
+    return (
+      <div className="mt-10 space-y-6">
+        {rows.map((row, ri) =>
+          row.length === 2 ? (
+            <div key={ri} className="grid grid-cols-2 gap-3">
+              {row.map((img, ii) => (
+                <figure key={ii}>
+                  <img
+                    src={img.path}
+                    alt={img.title}
+                    className="w-full block"
+                    style={{
+                      height: "320px",
+                      objectFit: "cover",
+                      objectPosition: "center top",
+                      filter: "grayscale(8%)",
+                    }}
+                  />
+                  <ArchiveCaption img={img} />
+                </figure>
+              ))}
+            </div>
+          ) : (
+            <figure key={ri}>
+              <img
+                src={row[0].path}
+                alt={row[0].title}
+                className="w-full block"
+                style={{
+                  maxHeight: "460px",
+                  objectFit: "cover",
+                  objectPosition: "center",
+                  filter: "grayscale(8%)",
+                }}
+              />
+              <ArchiveCaption img={row[0]} />
+            </figure>
+          )
+        )}
+      </div>
+    );
+  }
+
+  // All landscape — stack full-width
+  return (
+    <div className="mt-10 space-y-6">
+      {images.map((img, i) => (
+        <figure key={i}>
+          <img
+            src={img.path}
+            alt={img.title}
+            className="w-full block"
+            style={{
+              maxHeight: "520px",
+              objectFit: "cover",
+              objectPosition: "center",
+              filter: "grayscale(8%)",
+            }}
+          />
+          <ArchiveCaption img={img} />
+        </figure>
+      ))}
+    </div>
+  );
 }
 
 export default function ChapterSection({ chapter }: ChapterSectionProps) {
@@ -104,9 +245,7 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
               color: "hsl(0 55% 42%)",
             }}
           >
-            {chapter.researcherName
-              ? `${chapter.researcherName}'s note`
-              : "Researcher note"}
+            {chapter.researcherName ? `${chapter.researcherName}'s note` : "Researcher note"}
           </p>
           {chapter.researcherNote.split("\n\n").map((para, i) => (
             <p
@@ -125,12 +264,10 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
         </div>
       )}
 
-      {/* Image placeholder */}
-      {chapter.imagePath && (
-        <ImagePlaceholder imagePath={chapter.imagePath} />
-      )}
+      {/* Real image gallery */}
+      <ImageGallery images={chapter.images} />
 
-      {/* Archive items */}
+      {/* Archive citation list */}
       {chapter.archives.length > 0 && (
         <div className="mt-10">
           <p
@@ -164,15 +301,9 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
                     <span style={{ color: "hsl(30 10% 45%)" }}>{item.authorOrPhotographer} — </span>
                   )}
                   <span style={{ fontStyle: "italic" }}>{item.title}</span>
-                  {item.date && (
-                    <span style={{ color: "hsl(30 10% 52%)" }}> — {item.date}</span>
-                  )}
-                  {item.collection && (
-                    <span style={{ color: "hsl(30 10% 52%)" }}> — {item.collection}</span>
-                  )}
-                  {item.institution && (
-                    <span style={{ color: "hsl(30 10% 45%)" }}> — {item.institution}</span>
-                  )}
+                  {item.date && <span style={{ color: "hsl(30 10% 52%)" }}> — {item.date}</span>}
+                  {item.collection && <span style={{ color: "hsl(30 10% 52%)" }}> — {item.collection}</span>}
+                  {item.institution && <span style={{ color: "hsl(30 10% 45%)" }}> — {item.institution}</span>}
                 </p>
               </div>
             ))}
