@@ -95,7 +95,7 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
           }}
         >
           <p
-            className="mb-1"
+            className="mb-2"
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
               fontSize: "0.6rem",
@@ -104,19 +104,24 @@ export default function ChapterSection({ chapter }: ChapterSectionProps) {
               color: "hsl(0 55% 42%)",
             }}
           >
-            Researcher note
+            {chapter.researcherName
+              ? `${chapter.researcherName}'s note`
+              : "Researcher note"}
           </p>
-          <p
-            className="italic"
-            style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
-              fontSize: "0.88rem",
-              color: "hsl(30 10% 30%)",
-              lineHeight: 1.75,
-            }}
-          >
-            {chapter.researcherNote}
-          </p>
+          {chapter.researcherNote.split("\n\n").map((para, i) => (
+            <p
+              key={i}
+              className={`italic ${i > 0 ? "mt-4" : ""}`}
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                fontSize: "0.88rem",
+                color: "hsl(30 10% 30%)",
+                lineHeight: 1.8,
+              }}
+            >
+              {para}
+            </p>
+          ))}
         </div>
       )}
 

@@ -1,0 +1,66 @@
+Use the pasted group document as source material for the website, but do not copy it directly as one long page.
+
+Convert it into a scrollytelling structure.
+
+The main vertical scroll should follow the deodar / Christmas Tree Lane thread.
+
+The side threads should appear as horizontal scroll sections inserted into the main story.
+
+Main vertical chapters:
+1. Ten Weeks of Archives
+2. Christmas Tree Lane: A Street We Did Not Know
+3. A Tree From the Himalaya
+4. An Imagined Landscape From Italy
+5. The Seeds, 1883
+6. The Planting, 1885
+7. The Mansion That Was Never Built
+8. What the Archive Keeps and Erases
+9. The Sphinx Ranch Journals
+10. The Closest Images We Found
+11. The Trees Remain
+12. Our Own Archive, and Yours to Come
+
+Horizontal side-thread sections:
+- Land and Its Claims
+- Imagined Altadenas
+- Fire, Water, and the Non-Human Landscape
+- The Black Community and the Archive’s Silence
+- Positionality / Our Experience With the Archive
+- Guided Experience / Reader Interaction
+
+Do not display internal drafting notes such as “possible entry point,” “I can’t find the source,” “lol,” or folder instructions. Instead, convert them into TODO comments in the code or editable placeholder data.
+
+Use this visual hierarchy:
+- Main thread: large serif chapter sections, full vertical scroll
+- Digressions: horizontal scroll bands labeled “PULL THIS THREAD”
+- Archive documents: image + caption + source + institution
+- Gaps: sparse sections with missing data emphasized
+- Reader prompts: quiet guided interaction boxes
+- Sources: final archive index
+- Contribution: final public invitation
+
+Build reusable components:
+- HeroSection
+- MainChapter
+- ArchiveImage
+- ArchiveCaption
+- HorizontalThread
+- GapSection
+- GuidedPrompt
+- SourceIndex
+- ContributionSection
+
+Use placeholder images for now, organized into folders:
+public/images/christmas-tree-lane/
+public/images/deodar-himalaya/
+public/images/italy/
+public/images/usda/
+public/images/land-claims/
+public/images/imagined-altadenas/
+public/images/sphinx-ranch/
+public/images/fair-oaks/
+public/images/fire-landscape/
+public/images/archive-process/
+
+Make the site feel like serious editorial scrollytelling:
+off-white background, black serif typography, muted gray captions, thin rules, restrained red or brown labels, large images, generous margins, and no heavy UI.
