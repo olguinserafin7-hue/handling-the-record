@@ -39,7 +39,169 @@ export interface Subthread {
   sections: SubthreadSection[];
 }
 
+const workOfLooking: Subthread = {
+  id: "the-work-of-looking",
+  slug: "the-work-of-looking",
+  title: "The Work of Looking",
+  subtitle:
+    "Ten weeks inside the Altadena Historical Society — what archival research actually felt like.",
+  threadLabel: "Archive Process",
+  summary:
+    "Before any story could be written, the archive had to be entered, requested, handled, sorted, and — often — failed at. These are field photographs from the process itself.",
+  openingImage: "/images/archive-process/img_6729.webp",
+  openingImageCaption:
+    "Altadena Chamber of Commerce pamphlets and directories, on a reading-room shelf at the Altadena Historical Society.",
+  openingImageDate: "2026",
+  openingImageInstitution: "Project field photograph",
+  portalImage: "/images/archive-process/img_6751.webp",
+  sections: [
+    {
+      type: "text",
+      content:
+        "This project did not begin with a thesis. It began with ten weeks of looking — at boxes, at labels, at the spaces between folders. The archive was not a database. It was a room, a shelf, a clock on the wall, and a person at a desk who knew where things were kept.",
+    },
+    {
+      type: "text",
+      content:
+        "We took these photographs as we went, not as documentation of the archive's holdings but as documentation of our own process — the gestures and small failures of archival research itself.",
+    },
+
+    { type: "heading", content: "Arrival" },
+    {
+      type: "text",
+      content:
+        "The Altadena Historical Society sits in a small building on West Mariposa Street. The reading room is not large. Pamphlets and city directories are stacked on the open shelves; the closed collections are behind, in boxes labelled by collection number.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6729.webp",
+      imageCaption:
+        "Reading-room shelf, Altadena Chamber of Commerce directories and pamphlets.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+
+    { type: "heading", content: "Requesting" },
+    {
+      type: "text",
+      content:
+        "You do not browse. You ask. Each request returns a grey archival box with a handwritten label — collection name, box number, a list of what is inside. The box is heavier than it looks.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6744.webp",
+      imageCaption:
+        "Receiving a requested box — Altadena Historical Society, Miscellaneous Newspapers.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+
+    { type: "heading", content: "Handling" },
+    {
+      type: "text",
+      content:
+        "Newspaper from 1971 is fragile in a particular way: dry, slightly powdery, willing to tear along a fold you didn't see. You learn to turn pages from the corner. You learn that some pages have already been turned from the wrong corner, and the tear is now part of the record.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6756.webp",
+      imageCaption:
+        "Handling a 1971 Pasadena newspaper page on school-board decisions.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6774.webp",
+      imageCaption:
+        "An Altadena Historical Society newsletter, opened to a President's Letter by Eric Mulfinger.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+
+    { type: "heading", content: "Sorting" },
+    {
+      type: "text",
+      content:
+        "Behind the boxes are drawers — metal, labelled in brass holders. \"Old Database.\" \"Biog. Mat. from…\" The labels are themselves a history of how this archive has been organised, and re-organised, and inherited by successive volunteers.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6858.webp",
+      imageCaption:
+        "Cabinet drawers and large-format photo boxes, labelled by subject and decade.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+
+    { type: "heading", content: "Failure" },
+    {
+      type: "text",
+      content:
+        "Most requests do not return what you hoped for. A box of \"E. Petersen Photo Albums\" turns out to be mostly later donations; the collection numbers on the label have been crossed out and rewritten as the holdings shifted. Many afternoons end without a single photograph that names the people you came looking for.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6873.webp",
+      imageCaption:
+        "An archive box label — collection numbers added, partially obscured, and revised.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+    {
+      type: "pull-quote",
+      quote:
+        "The archive's silences are not blank spaces. They are the shape of what someone, at some point, did not consider worth keeping.",
+      attribution: "Project research note",
+    },
+
+    { type: "heading", content: "Partial Traces" },
+    {
+      type: "text",
+      content:
+        "When something does surface — a portrait in a folder, a name on the back of a print, a caption written in pencil — it surfaces as a partial trace. Not the whole life. Not the labor. A face. A surname. A date. We photograph what we cannot take with us.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6871.webp",
+      imageCaption:
+        "A black-and-white portrait surfacing from a hanging file of biographical folders.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6782.webp",
+      imageCaption:
+        "Photographing a binder page — \"Altadena: 'Our City' Incorporate\" — for later study.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+
+    { type: "heading", content: "Return Later" },
+    {
+      type: "text",
+      content:
+        "The notebook is the most important object in the room. You write what you saw, what you missed, what to ask for next time, and which folder seemed to gesture at something you couldn't yet name. The archive is not finished in one visit, or in ten weeks. The notebook is how you promise to come back.",
+    },
+    {
+      type: "image",
+      imagePath: "/images/archive-process/img_6745.webp",
+      imageCaption:
+        "Research notes — recording what was found, what was missed, and what to return to.",
+      imageDate: "2026",
+      imageInstitution: "Project field photograph",
+    },
+    {
+      type: "text",
+      content:
+        "These photographs are not illustrations of the archive's holdings. They are evidence of the process of looking — the gestures, the labels, the failures, the partial finds. They belong here because the story we have written could not exist without them, and because the silences they record are themselves part of the record.",
+    },
+  ],
+};
+
 export const subthreads: Subthread[] = [
+  workOfLooking,
   // ── 1. The Mountains ──────────────────────────────────────────────────────
   {
     id: "the-mountains",

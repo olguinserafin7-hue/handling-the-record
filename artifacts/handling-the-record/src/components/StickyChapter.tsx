@@ -57,6 +57,61 @@ function DarkBeat({ beat }: { beat: TextBeat }) {
     );
   }
 
+  if (beat.type === "image" && beat.imagePath) {
+    return (
+      <div
+        style={{
+          ...wrapStyle,
+          alignItems: "center",
+          justifyContent: "flex-start",
+        }}
+      >
+        <figure style={{ margin: 0, maxWidth: "640px", width: "100%" }}>
+          <img
+            src={beat.imagePath}
+            alt={beat.imageAlt ?? ""}
+            loading="lazy"
+            style={{
+              width: "100%",
+              height: "auto",
+              display: "block",
+              filter: "grayscale(55%) contrast(0.96)",
+              boxShadow: "0 14px 44px rgba(0,0,0,0.5)",
+            }}
+          />
+          {(beat.imageCaption || beat.imageCredit) && (
+            <figcaption
+              style={{
+                marginTop: "0.85rem",
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.62rem",
+                letterSpacing: "0.06em",
+                color: "rgba(220, 210, 196, 0.72)",
+                fontStyle: "italic",
+                lineHeight: 1.5,
+              }}
+            >
+              {beat.imageCaption}
+              {beat.imageCredit && (
+                <span
+                  style={{
+                    display: "block",
+                    marginTop: "0.25rem",
+                    fontStyle: "normal",
+                    color: "rgba(200, 192, 178, 0.5)",
+                    letterSpacing: "0.08em",
+                  }}
+                >
+                  {beat.imageCredit}
+                </span>
+              )}
+            </figcaption>
+          )}
+        </figure>
+      </div>
+    );
+  }
+
   if (beat.type === "archive") {
     return (
       <div style={wrapStyle}>

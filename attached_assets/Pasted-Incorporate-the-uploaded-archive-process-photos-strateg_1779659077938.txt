@@ -1,0 +1,55 @@
+Incorporate the uploaded archive-process photos strategically.
+
+Do not use these images as the main title image for every main thread section. These photos are strongest as images of process: handling records, archive boxes, folders, finding aids, labels, hands, tables, notebooks, and partial documents.
+
+Use them in three places:
+
+1. Main thread section: “What the Archive Keeps”
+Add a sequence of archive-process images here to show that the archive is a physical system of boxes, folders, labels, names, dates, and omissions.
+
+Use text such as:
+“The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences.”
+
+2. Subthread page: “Archive Process” or “The Work of Looking”
+Create or expand a subthread page dedicated to our experience of archival research.
+
+Structure it as:
+- Arrival
+- Requesting
+- Handling
+- Sorting
+- Failure
+- Partial Traces
+- Return Later
+
+Use most of the uploaded archive-process photos on this page.
+
+3. Pull-thread transition modules
+Use selected archive-process images as subtle transition images before subthread links, especially when the user is invited to “Pull this thread.”
+
+Do not overload the main Christmas Tree Lane / deodar spine with these images. The main thread should still use images directly tied to the story: Christmas Tree Lane, deodars, botanical illustrations, Italy, USDA seeds, Santa Rosa Avenue, Sphinx Ranch journals, Fair Oaks labor photos, and post-fire trees.
+
+For the archive-process images:
+- keep them desaturated or lightly grayscale
+- use small archival captions
+- preserve their documentary quality
+- do not make them feel like decorative filler
+- crop them carefully to emphasize hands, labels, folders, boxes, and partial documents
+
+Create image data entries with:
+title
+caption
+date
+location
+source
+imagePath
+status
+
+Use captions like:
+“Archive table, Altadena Historical Society, 2026.”
+“Folder label, Altadena Historical Society, 2026.”
+“Handling archival materials during project research, 2026.”
+“Research notes and documents, 2026.”
+
+If exact captions are unknown, mark them as:
+“Project field photograph, caption pending.”
