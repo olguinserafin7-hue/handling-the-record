@@ -1,58 +1,117 @@
-import { useState, useEffect } from "react";
+import { useRef, useEffect, useState } from "react";
 
 export default function Nav() {
-  const [scrolled, setScrolled] = useState(false);
+  const [darkMode, setDarkMode] = useState(true);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 60);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const container = document.getElementById("story-scroll");
+    if (!container) return;
+
+    const onScroll = () => {
+      // Approximate: first ~2 scenes are dark, then light, alternating.
+      // Simple heuristic: always slightly visible backdrop.
+      setDarkMode(container.scrollTop < container.clientHeight * 0.5);
+    };
+
+    container.addEventListener("scroll", onScroll, { passive: true });
+    return () => container.removeEventListener("scroll", onScroll);
   }, []);
 
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault();
+    const id = href.replace("#", "");
+
+    // Sources, contribute, about are outside the story scroll container
+    const outsideIds = ["sources", "contribute", "about"];
+    if (outsideIds.includes(id)) {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+
+    // Inside story scroll container
+    const container = document.getElementById("story-scroll");
+    if (!container) return;
+
+    if (id === "story") {
+      container.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    // Find the element and scroll to it within the container
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   const links = [
-    { label: "Story", href: "#story" },
-    { label: "Threads", href: "#threads" },
-    { label: "Sources", href: "#sources" },
+    { label: "Story",      href: "#story" },
+    { label: "Threads",    href: "#thread-land-claims" },
+    { label: "Sources",    href: "#sources" },
     { label: "Contribute", href: "#contribute" },
-    { label: "About", href: "#about" },
+    { label: "About",      href: "#about" },
   ];
+
+  const navBg = darkMode
+    ? "rgba(10, 8, 5, 0.55)"
+    : "rgba(245, 240, 232, 0.88)";
+  const navTextColor = darkMode ? "rgba(216, 209, 196, 0.72)" : "hsl(30 10% 40%)";
+  const logoColor = darkMode ? "#e8e0d0" : "hsl(30 10% 18%)";
 
   return (
     <nav
-      className="fixed top-0 left-0 right-0 z-50 h-[52px] flex items-center justify-between px-6 md:px-10 bg-background border-b border-border transition-shadow duration-300"
-      style={{ boxShadow: scrolled ? "0 1px 12px rgba(30,20,10,0.10)" : "none" }}
+      style={{
+        position: "fixed",
+        top: 0,
+        left: 0,
+        right: 0,
+        zIndex: 50,
+        height: "52px",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        padding: "0 clamp(1.2rem, 3vw, 2.5rem)",
+        background: navBg,
+        backdropFilter: "blur(10px)",
+        WebkitBackdropFilter: "blur(10px)",
+        borderBottom: darkMode
+          ? "1px solid rgba(255,255,255,0.06)"
+          : "1px solid rgba(30,20,10,0.08)",
+        transition: "background 0.4s ease, border-color 0.4s ease",
+      }}
     >
       <a
         href="#story"
-        className="font-label text-sm italic"
-        style={{ fontFamily: "'Playfair Display', Georgia, serif", letterSpacing: "0.01em" }}
+        onClick={(e) => handleNavClick(e, "#story")}
+        style={{
+          fontFamily: "'Playfair Display', Georgia, serif",
+          fontSize: "0.88rem",
+          fontStyle: "italic",
+          letterSpacing: "0.01em",
+          color: logoColor,
+          textDecoration: "none",
+          transition: "color 0.4s ease",
+        }}
       >
         Handling the Record
       </a>
 
-      <div className="hidden md:flex items-center gap-6">
+      <div style={{ display: "flex", alignItems: "center", gap: "clamp(1rem, 2.5vw, 2rem)" }}>
         {links.map((link) => (
           <a
             key={link.href}
             href={link.href}
+            onClick={(e) => handleNavClick(e, link.href)}
             data-testid={`nav-link-${link.label.toLowerCase()}`}
-            className="font-label text-xs text-muted-foreground hover:text-foreground transition-colors duration-200"
-            style={{ fontFamily: "'IBM Plex Sans', sans-serif", letterSpacing: "0.08em" }}
-          >
-            {link.label}
-          </a>
-        ))}
-      </div>
-
-      {/* Mobile: simple hamburger placeholder */}
-      <div className="flex md:hidden gap-4">
-        {links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            data-testid={`nav-link-mobile-${link.label.toLowerCase()}`}
-            className="font-label text-[10px] text-muted-foreground hover:text-foreground transition-colors"
-            style={{ fontFamily: "'IBM Plex Sans', sans-serif", letterSpacing: "0.06em" }}
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.65rem",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: navTextColor,
+              textDecoration: "none",
+              transition: "color 0.3s ease",
+            }}
           >
             {link.label}
           </a>

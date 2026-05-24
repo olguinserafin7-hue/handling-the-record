@@ -1,38 +1,44 @@
 import { useRef, useState, useEffect, useCallback } from "react";
-import { motion, useInView } from "framer-motion";
 import type { SideThread as SideThreadType, ThreadSlide } from "../data/sideThreads";
-import ImagePlaceholder from "./ImagePlaceholder";
 
-function SlideCard({ slide }: { slide: ThreadSlide }) {
-  return (
-    <div
-      className="flex-shrink-0 h-full border border-border flex flex-col justify-between"
-      style={{
-        width: "clamp(300px, 38vw, 440px)",
-        padding: "2rem",
-        background: "hsl(40 25% 93%)",
-      }}
-    >
-      {slide.type === "quote" ? (
-        <div className="flex flex-col justify-center h-full">
-          <p
-            className="mb-4"
+function Panel({ slide, index }: { slide: ThreadSlide; index: number }) {
+  const isQuote = slide.type === "quote";
+
+  if (isQuote) {
+    return (
+      <div
+        style={{
+          minWidth: "100vw",
+          height: "100%",
+          scrollSnapAlign: "start",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: "0 clamp(2rem, 8vw, 8rem)",
+          borderLeft: index > 0 ? "1px solid rgba(255,255,255,0.06)" : "none",
+        }}
+      >
+        <div style={{ maxWidth: "680px" }}>
+          <blockquote
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
-              fontSize: "clamp(1rem, 2.2vw, 1.25rem)",
-              lineHeight: 1.55,
-              color: "hsl(30 10% 18%)",
+              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+              fontSize: "clamp(1.8rem, 4vw, 4rem)",
+              fontWeight: 300,
               fontStyle: "italic",
+              lineHeight: 1.15,
+              letterSpacing: "-0.015em",
+              color: "#e8e0d0",
+              marginBottom: "1.5rem",
             }}
           >
             &ldquo;{slide.text}&rdquo;
-          </p>
+          </blockquote>
           {slide.caption && (
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                color: "hsl(30 10% 52%)",
+                fontSize: "0.68rem",
+                color: "rgba(200, 192, 178, 0.55)",
                 letterSpacing: "0.04em",
               }}
             >
@@ -41,110 +47,115 @@ function SlideCard({ slide }: { slide: ThreadSlide }) {
           )}
           {slide.uncertaintyNote && (
             <p
-              className="mt-2 italic"
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.68rem",
-                color: "hsl(0 55% 42%)",
+                fontSize: "0.65rem",
+                color: "hsl(35 55% 45%)",
+                fontStyle: "italic",
+                marginTop: "0.5rem",
               }}
             >
               {slide.uncertaintyNote}
             </p>
           )}
         </div>
-      ) : (
-        <div className="flex flex-col gap-4 h-full">
-          <div>
-            {slide.date && (
-              <p
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.62rem",
-                  letterSpacing: "0.14em",
-                  textTransform: "uppercase",
-                  color: "hsl(0 55% 42%)",
-                  marginBottom: "0.4rem",
-                }}
-              >
-                {slide.date}
-              </p>
-            )}
-            {slide.title && (
-              <h4
-                style={{
-                  fontFamily: "'Playfair Display', Georgia, serif",
-                  fontSize: "1.05rem",
-                  lineHeight: 1.3,
-                  color: "hsl(30 10% 15%)",
-                  fontWeight: 500,
-                }}
-              >
-                {slide.title}
-              </h4>
-            )}
-          </div>
+      </div>
+    );
+  }
 
-          {slide.type === "image" && slide.imagePath && (
-            <ImagePlaceholder imagePath={slide.imagePath} className="my-0" />
-          )}
-
-          <div className="flex-1 flex flex-col justify-end gap-2">
-            {slide.caption && (
-              <p
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.77rem",
-                  color: "hsl(30 10% 35%)",
-                  lineHeight: 1.6,
-                }}
-              >
-                {slide.caption}
-              </p>
-            )}
-            {slide.institution && (
-              <p
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.68rem",
-                  color: "hsl(30 10% 52%)",
-                  letterSpacing: "0.03em",
-                  fontStyle: "italic",
-                }}
-              >
-                {slide.institution}
-              </p>
-            )}
-            {slide.uncertaintyNote && (
-              <p
-                className="italic"
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.68rem",
-                  color: "hsl(0 55% 42%)",
-                }}
-              >
-                {slide.uncertaintyNote}
-              </p>
-            )}
-          </div>
-        </div>
-      )}
+  return (
+    <div
+      style={{
+        minWidth: "100vw",
+        height: "100%",
+        scrollSnapAlign: "start",
+        display: "flex",
+        alignItems: "center",
+        padding: "0 clamp(2rem, 8vw, 8rem)",
+        borderLeft: index > 0 ? "1px solid rgba(255,255,255,0.06)" : "none",
+      }}
+    >
+      <div style={{ maxWidth: "640px", display: "flex", flexDirection: "column", gap: "1.2rem" }}>
+        {slide.date && (
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.6rem",
+              letterSpacing: "0.18em",
+              textTransform: "uppercase",
+              color: "hsl(0 40% 55%)",
+            }}
+          >
+            {slide.date}
+          </p>
+        )}
+        {slide.title && (
+          <h4
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "clamp(1.1rem, 2.5vw, 1.7rem)",
+              fontWeight: 400,
+              lineHeight: 1.25,
+              color: "#e8e0d0",
+            }}
+          >
+            {slide.title}
+          </h4>
+        )}
+        {slide.caption && (
+          <p
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "clamp(0.88rem, 1.4vw, 1.05rem)",
+              lineHeight: 1.78,
+              color: "rgba(200, 192, 178, 0.75)",
+              whiteSpace: "pre-line",
+            }}
+          >
+            {slide.caption}
+          </p>
+        )}
+        {slide.institution && (
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.65rem",
+              color: "rgba(200, 192, 178, 0.45)",
+              letterSpacing: "0.03em",
+              fontStyle: "italic",
+            }}
+          >
+            {slide.institution}
+          </p>
+        )}
+        {slide.uncertaintyNote && (
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.67rem",
+              color: "hsl(35 55% 45%)",
+              fontStyle: "italic",
+              borderLeft: "1px solid hsl(35 55% 45%)",
+              paddingLeft: "0.7rem",
+            }}
+          >
+            {slide.uncertaintyNote}
+          </p>
+        )}
+      </div>
     </div>
   );
 }
 
-interface SideThreadProps {
-  thread: SideThreadType;
-}
-
-export default function SideThread({ thread }: SideThreadProps) {
+export default function SideThread({ thread }: { thread: SideThreadType }) {
   const sectionRef = useRef<HTMLDivElement>(null);
-  const isInView = useInView(sectionRef, { once: true, margin: "-5% 0px" });
   const scrollRef = useRef<HTMLDivElement>(null);
-  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [panelIndex, setPanelIndex] = useState(0);
   const isDragging = useRef(false);
   const startX = useRef(0);
   const startScrollLeft = useRef(0);
+
+  const totalPanels = thread.slides.length;
 
   const atEnd = useCallback(() => {
     const el = scrollRef.current;
@@ -152,50 +163,38 @@ export default function SideThread({ thread }: SideThreadProps) {
     return el.scrollLeft >= el.scrollWidth - el.clientWidth - 4;
   }, []);
 
-  const updateArrows = useCallback(() => {
+  const updateIndex = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
-    setCanScrollLeft(el.scrollLeft > 8);
-  }, []);
+    const idx = Math.round(el.scrollLeft / el.clientWidth);
+    setPanelIndex(Math.max(0, Math.min(idx, totalPanels - 1)));
+  }, [totalPanels]);
 
-  const scrollBack = () => {
-    const el = scrollRef.current;
-    if (!el) return;
-    el.scrollTo({ left: 0, behavior: "smooth" });
-  };
-
+  // Drag to scroll
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
 
-    // --- Drag to scroll ---
     const onMouseDown = (e: MouseEvent) => {
       isDragging.current = true;
       startX.current = e.clientX;
       startScrollLeft.current = el.scrollLeft;
       el.style.cursor = "grabbing";
-      el.style.userSelect = "none";
     };
     const onMouseMove = (e: MouseEvent) => {
       if (!isDragging.current) return;
       el.scrollLeft = startScrollLeft.current + (startX.current - e.clientX);
-      updateArrows();
     };
     const onMouseUp = () => {
-      if (!isDragging.current) return;
       isDragging.current = false;
       el.style.cursor = "grab";
-      el.style.userSelect = "";
     };
-
-    // --- Touch drag ---
     const onTouchStart = (e: TouchEvent) => {
       startX.current = e.touches[0].clientX;
       startScrollLeft.current = el.scrollLeft;
     };
     const onTouchMove = (e: TouchEvent) => {
       el.scrollLeft = startScrollLeft.current + (startX.current - e.touches[0].clientX);
-      updateArrows();
     };
 
     el.addEventListener("mousedown", onMouseDown);
@@ -204,8 +203,6 @@ export default function SideThread({ thread }: SideThreadProps) {
     el.addEventListener("touchstart", onTouchStart, { passive: true });
     el.addEventListener("touchmove", onTouchMove, { passive: true });
 
-    updateArrows();
-
     return () => {
       el.removeEventListener("mousedown", onMouseDown);
       window.removeEventListener("mousemove", onMouseMove);
@@ -213,149 +210,169 @@ export default function SideThread({ thread }: SideThreadProps) {
       el.removeEventListener("touchstart", onTouchStart);
       el.removeEventListener("touchmove", onTouchMove);
     };
-  }, [updateArrows]);
+  }, []);
 
-  // --- Wheel: convert vertical scroll → horizontal while thread has room ---
+  // Vertical wheel → horizontal pan while thread has room
   useEffect(() => {
     const section = sectionRef.current;
     const el = scrollRef.current;
     if (!section || !el) return;
 
     const onWheel = (e: WheelEvent) => {
-      // Only intercept vertical wheel movement
       if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-
       const scrollingForward = e.deltaY > 0;
       const scrollingBack = e.deltaY < 0;
       const atStart = el.scrollLeft <= 4;
 
       if (scrollingForward && !atEnd()) {
-        // Still content ahead — pan right
         e.preventDefault();
         e.stopPropagation();
         el.scrollLeft += e.deltaY * 1.4;
-        updateArrows();
+        updateIndex();
       } else if (scrollingBack && !atStart) {
-        // Still content behind — pan left
         e.preventDefault();
         e.stopPropagation();
         el.scrollLeft += e.deltaY * 1.4;
-        updateArrows();
+        updateIndex();
       }
-      // At the appropriate edge — let the event propagate for normal page scroll
     };
 
     section.addEventListener("wheel", onWheel, { passive: false });
     return () => section.removeEventListener("wheel", onWheel);
-  }, [atEnd, updateArrows]);
+  }, [atEnd, updateIndex]);
 
   return (
-    <motion.div
+    <div
       ref={sectionRef}
-      id="threads"
-      initial={{ opacity: 0 }}
-      animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-      transition={{ duration: 0.7, ease: "easeOut" }}
-      className="w-full py-12"
-      style={{ background: "hsl(40 22% 91%)" }}
+      id={`thread-${thread.id}`}
+      style={{
+        height: "100svh",
+        scrollSnapAlign: "start",
+        scrollSnapStop: "always",
+        overflow: "hidden",
+        background: "hsl(30 6% 10%)",
+        display: "flex",
+        flexDirection: "column",
+        position: "relative",
+      }}
     >
       {/* Thread header */}
-      <div className="max-w-[680px] mx-auto px-6 md:px-0 mb-8">
+      <div
+        style={{
+          padding: "clamp(2.5rem, 4svh, 3.5rem) clamp(2rem, 8vw, 8rem) 0",
+          flexShrink: 0,
+          borderBottom: "1px solid rgba(255,255,255,0.06)",
+          paddingBottom: "clamp(1rem, 2svh, 1.5rem)",
+        }}
+      >
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.62rem",
-            letterSpacing: "0.2em",
+            fontSize: "0.58rem",
+            letterSpacing: "0.28em",
             textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
+            color: "hsl(0 45% 50%)",
             marginBottom: "0.5rem",
           }}
         >
-          {thread.label} — SIDE THREAD
+          Pull this thread — {thread.label}
         </p>
-        <h3
-          style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
-            fontSize: "clamp(1.2rem, 3vw, 1.65rem)",
-            color: "hsl(30 10% 15%)",
-            fontWeight: 400,
-            lineHeight: 1.25,
-          }}
-        >
-          {thread.title}
-        </h3>
+        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "2rem" }}>
+          <h3
+            style={{
+              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+              fontSize: "clamp(1.4rem, 3.5vw, 2.8rem)",
+              fontWeight: 300,
+              color: "#e8e0d0",
+              lineHeight: 1.1,
+              letterSpacing: "-0.01em",
+            }}
+          >
+            {thread.title}
+          </h3>
+          {/* Panel counter */}
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.6rem",
+              color: "rgba(200, 192, 178, 0.38)",
+              letterSpacing: "0.12em",
+              flexShrink: 0,
+            }}
+          >
+            {panelIndex + 1} / {totalPanels}
+          </p>
+        </div>
         <p
-          className="mt-2"
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.82rem",
-            color: "hsl(30 10% 45%)",
+            fontSize: "0.78rem",
+            color: "rgba(200, 192, 178, 0.5)",
             lineHeight: 1.55,
+            marginTop: "0.4rem",
+            maxWidth: "560px",
           }}
         >
           {thread.description}
         </p>
-
-        <p
-          className="mt-3"
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
-            color: "hsl(30 10% 55%)",
-            letterSpacing: "0.08em",
-          }}
-        >
-          scroll to follow this thread
-        </p>
       </div>
 
-      {/* Horizontal scroll strip */}
-      <div className="relative">
-        {/* Back arrow — only when scrolled in */}
-        {canScrollLeft && (
-          <button
-            data-testid={`btn-thread-prev-${thread.id}`}
-            onClick={scrollBack}
-            className="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-border bg-background hover:bg-muted transition-colors"
-            style={{ borderRadius: "2px" }}
-            aria-label="Scroll back to start"
-          >
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M9 11L5 7l4-4" stroke="hsl(30 10% 35%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-        )}
+      {/* Horizontal panel strip */}
+      <div
+        ref={scrollRef}
+        onScroll={updateIndex}
+        style={{
+          flex: 1,
+          display: "flex",
+          overflowX: "scroll",
+          overflowY: "hidden",
+          scrollSnapType: "x mandatory",
+          cursor: "grab",
+          scrollbarWidth: "none",
+        }}
+      >
+        {thread.slides.map((slide, i) => (
+          <Panel key={slide.id} slide={slide} index={i} />
+        ))}
+      </div>
 
-        <div
-          ref={scrollRef}
-          onScroll={updateArrows}
-          className="thread-scroll flex gap-4 overflow-x-auto"
-          style={{
-            padding: "0 max(1.5rem, calc((100vw - 680px) / 2))",
-            paddingRight: "max(3rem, calc((100vw - 680px) / 2 + 1.5rem))",
-            height: "400px",
-            cursor: "grab",
-          }}
-        >
-          {thread.slides.map((slide) => (
-            <SlideCard key={slide.id} slide={slide} />
+      {/* Footer cue */}
+      <div
+        style={{
+          padding: "0.8rem clamp(2rem, 8vw, 8rem)",
+          flexShrink: 0,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          borderTop: "1px solid rgba(255,255,255,0.05)",
+        }}
+      >
+        {/* Dot indicators */}
+        <div style={{ display: "flex", gap: "5px" }}>
+          {thread.slides.map((_, i) => (
+            <div
+              key={i}
+              style={{
+                width: "4px",
+                height: "4px",
+                borderRadius: "50%",
+                background: i === panelIndex ? "rgba(216, 209, 196, 0.55)" : "rgba(216, 209, 196, 0.15)",
+                transition: "background 0.3s",
+              }}
+            />
           ))}
         </div>
-      </div>
-
-      {/* Return indicator */}
-      <div className="max-w-[680px] mx-auto px-6 md:px-0 mt-6 flex justify-end">
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
-            color: "hsl(30 10% 52%)",
-            letterSpacing: "0.08em",
+            fontSize: "0.58rem",
+            color: "rgba(200, 192, 178, 0.3)",
+            letterSpacing: "0.1em",
           }}
         >
-          return to main thread &darr;
+          {atEnd() ? "scroll to continue ↓" : "drag or scroll to explore →"}
         </p>
       </div>
-    </motion.div>
+    </div>
   );
 }

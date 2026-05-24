@@ -1,54 +1,80 @@
 import Nav from "./components/Nav";
 import HeroSection from "./components/HeroSection";
-import ChapterSection from "./components/ChapterSection";
+import ScrollyScene from "./components/ScrollyScene";
 import SideThread from "./components/SideThread";
 import SourcesSection from "./components/SourcesSection";
 import ContributeSection from "./components/ContributeSection";
 import AboutSection from "./components/AboutSection";
-import { chapters } from "./data/chapters";
+import { storyScenes } from "./data/scrollyScenes";
 import { sideThreads } from "./data/sideThreads";
 
 function App() {
   const threadMap = Object.fromEntries(sideThreads.map((t) => [t.id, t]));
 
   return (
-    <div className="min-h-screen bg-background">
+    <div style={{ background: "hsl(40 30% 94%)" }}>
       <Nav />
 
-      <main>
+      {/* ── Story scroll container ── */}
+      <div
+        id="story-scroll"
+        style={{
+          height: "100svh",
+          overflowY: "scroll",
+          overflowX: "hidden",
+          scrollSnapType: "y mandatory",
+          scrollBehavior: "smooth",
+          scrollbarWidth: "none",
+        }}
+      >
+        {/* Hero — first snap point */}
         <HeroSection />
 
-        <div className="pt-4">
-          {chapters.map((chapter) => (
-            <div key={chapter.id}>
-              <ChapterSection chapter={chapter} />
-              {chapter.sideThreadAfter && threadMap[chapter.sideThreadAfter] && (
-                <SideThread thread={threadMap[chapter.sideThreadAfter]} />
-              )}
-            </div>
-          ))}
-        </div>
+        {/* Story scenes + side threads */}
+        {storyScenes.map((scene) => {
+          if (
+            scene.type === "thread" &&
+            scene.threadId &&
+            threadMap[scene.threadId]
+          ) {
+            return (
+              <SideThread
+                key={scene.id}
+                thread={threadMap[scene.threadId]}
+              />
+            );
+          }
+          return <ScrollyScene key={scene.id} scene={scene} />;
+        })}
+      </div>
 
+      {/* ── Appendix — normal document flow below story ── */}
+      <div style={{ background: "hsl(40 30% 94%)" }}>
         <SourcesSection />
         <ContributeSection />
         <AboutSection />
-      </main>
 
-      <footer
-        className="border-t border-border py-8 text-center"
-        style={{ background: "hsl(40 25% 93%)" }}
-      >
-        <p
+        <footer
           style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.68rem",
-            color: "hsl(30 10% 52%)",
-            letterSpacing: "0.08em",
+            borderTop: "1px solid hsl(30 10% 82%)",
+            padding: "2rem 0",
+            textAlign: "center",
+            background: "hsl(40 25% 93%)",
           }}
         >
-          Handling the Record &nbsp;&mdash;&nbsp; UCLA Urban Humanities &nbsp;&mdash;&nbsp; {new Date().getFullYear()}
-        </p>
-      </footer>
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.65rem",
+              color: "hsl(30 10% 52%)",
+              letterSpacing: "0.08em",
+            }}
+          >
+            Handling the Record &nbsp;—&nbsp; UCLA Urban Humanities &nbsp;—&nbsp;{" "}
+            {new Date().getFullYear()}
+          </p>
+        </footer>
+      </div>
     </div>
   );
 }

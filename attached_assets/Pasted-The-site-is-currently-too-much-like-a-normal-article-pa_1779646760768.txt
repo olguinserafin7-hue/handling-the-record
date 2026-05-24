@@ -1,0 +1,231 @@
+The site is currently too much like a normal article page. It looks good, but the scrolling is too fast and too continuous. Refactor it into a true editorial scrollytelling sequence.
+
+Do not copy New York Times branding, masthead, exact fonts, headlines, or exact layouts. Use the uploaded reference only as a general behavioral precedent for paced longform scrollytelling.
+
+GOAL:
+The website should feel like a sequence of full-screen editorial scenes. One scroll gesture should move the viewer to the next composed image/text beat, not through several paragraphs at once.
+
+CURRENT ISSUE:
+Right now the hero ends and the next text section is visible immediately below it. The chapters are laid out as normal article sections. This makes the user skim quickly.
+
+CHANGE THE STRUCTURE:
+Convert the website from:
+hero + long article sections
+
+into:
+full-screen hero + full-screen story beats + pinned image/text scenes + horizontal side-thread modules.
+
+SCROLLING BEHAVIOR:
+Create a scrollytelling wrapper for the main story.
+
+Use:
+- height: 100svh for each main scene
+- scroll-snap-type: y mandatory
+- scroll-snap-align: start
+- scroll-snap-stop: always
+- smooth scroll behavior
+- each section should occupy the full viewport
+- do not allow the next section to appear underneath the hero on the first screen
+
+Each main chapter should be broken into multiple full-screen beats.
+
+For example, do not show “Christmas Tree Lane: A Street We Did Not Know” as one article block. Break it into scenes:
+
+Scene 01:
+Background image: Christmas Tree Lane / foothill landscape
+Text: We came to this project through a street of trees.
+
+Scene 02:
+Background image: post-fire or historic Christmas Tree Lane
+Text: After the Eaton Fire, the deodars had survived.
+
+Scene 03:
+Background image: archival Christmas Tree Lane image
+Text: The trees were photographed, celebrated, and remembered.
+
+Scene 04:
+Background image: blank archive folder / Santa Rosa Avenue / document detail
+Text: The people who planted them were not.
+
+Scene 05:
+Background image: archival document or darkened landscape
+Text: The archive narrowed their presence to a single phrase: “of Chinese and Spanish descent.”
+
+REUSABLE COMPONENT:
+Create a component called ScrollyScene.
+
+Each ScrollyScene should support:
+- backgroundImage
+- label
+- headline
+- body text
+- caption/source
+- alignment: left, center, right
+- theme: dark image overlay or light editorial page
+- optional large quote mode
+
+The text should be large and editorial:
+font-size: clamp(3rem, 7vw, 7.5rem)
+line-height: 0.95 or 1.0
+font-family: high-contrast serif
+color: warm ivory or black depending on background
+
+Make the scenes feel slow, spacious, and serious.
+
+HERO FIX:
+The opening hero should be 100svh and should not show the next section below it.
+
+Hero:
+- full viewport
+- dark image overlay
+- title centered or lower-middle
+- “Handling the Record”
+- subtitle below
+- small scroll cue
+- no visible next section until user scrolls
+
+INTRO FIX:
+“Ten Weeks of Archives” should not appear as a normal article immediately after the hero.
+Turn it into a full-screen title card / introduction scene.
+
+Example:
+Scene:
+Label: 00 — Introduction
+Headline: Ten Weeks of Archives
+Body: A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+Then next scene:
+Body: We are students who followed a question further than we expected, and found that the question kept opening outward.
+
+CHAPTERS:
+Convert each chapter into 2–5 full-screen scenes:
+
+1. Christmas Tree Lane: A Street We Did Not Know
+2. A Tree From the Himalaya
+3. An Imagined Landscape From Italy
+4. The Seeds, 1883
+5. The Planting, 1885
+6. The Mansion That Was Never Built
+7. What the Archive Keeps and Erases
+8. The Sphinx Ranch Journals
+9. The Closest Images We Found
+10. The Trees Remain
+11. Our Archive, and Yours to Come
+
+Do not display every paragraph at once. Treat each sentence or idea as a beat.
+
+ARCHIVAL CAPTIONS:
+Each image scene should have a small caption/source note at the bottom corner:
+photographer / title / date / collection / institution.
+
+Keep captions quiet and small.
+
+TEXT PACING:
+Use big short statements for key moments.
+
+Examples:
+The trees were remembered.
+The workers were not.
+
+No names.
+No photographs.
+No wage records.
+
+A driveway became a street.
+A street became a tradition.
+The labor disappeared into a phrase.
+
+STICKY SCENES:
+For longer sections, create sticky scenes where the background image remains fixed while text changes over 2–4 scroll beats.
+
+Example:
+For “The Planting, 1885,” keep the Santa Rosa Avenue image pinned while the following text beats appear:
+1. In 1885, seedlings were planted along Santa Rosa Avenue.
+2. Thomas Hoag was named.
+3. The laborers were described only as being “of Chinese and Spanish descent.”
+4. The archive stops there.
+
+HORIZONTAL SIDE THREADS:
+Create horizontal full-screen side-thread modules.
+
+A horizontal thread should:
+- occupy 100svh
+- be pinned while active
+- translate vertical scroll into horizontal movement
+- have panels that are each 100vw wide
+- use portrait images on the left and text on the right
+- return the user to vertical scrolling after the thread ends
+
+Create a reusable component called HorizontalThread.
+
+Panel layout:
+left side: portrait archival image or document
+right side: label, title, text, caption/source, uncertainty note
+
+Use this for:
+- Land and Its Claims
+- Imagined Altadenas
+- Fire, Water, and the Non-Human Landscape
+- The Black Community and the Archive’s Silence
+- Positionality / Our Experience With the Archive
+
+For the horizontal side threads, include a small label:
+PULL THIS THREAD
+
+SCROLL LOCK / PACING:
+Add a gentle wheel-scroll throttle so desktop users do not fly through many sections with one wheel gesture.
+
+Implement this carefully:
+- one wheel gesture moves to the next scene
+- avoid trapping the user
+- allow normal scrolling inside source lists, forms, and long appendix sections
+- disable scroll lock on mobile if it causes problems
+- support keyboard navigation with arrow keys / PageDown / PageUp
+- support reduced motion accessibility
+
+VISUAL STYLE:
+Keep the site distinct, but serious and editorial:
+- black, warm ivory, charcoal, muted gray
+- high-contrast serif typography
+- large image fields
+- quiet captions
+- thin rules
+- no bright UI
+- no cards
+- no shadows
+- no portfolio grid
+
+DATA STRUCTURE:
+Refactor content into data so it is easy to edit.
+
+Create:
+src/data/scrollyScenes.js
+src/data/horizontalThreads.js
+src/data/archiveItems.js
+
+Each scene should have:
+id
+chapter
+label
+headline
+body
+image
+caption
+source
+alignment
+theme
+sceneType
+
+Each horizontal panel should have:
+id
+thread
+title
+text
+image
+caption
+source
+status
+uncertaintyNote
+
+IMPORTANT:
+Do not delete the existing content. Reorganize it into paced scenes.
+The final result should feel like an archival film controlled by scrolling, not a standard web article.

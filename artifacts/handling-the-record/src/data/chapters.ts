@@ -82,15 +82,6 @@ export const chapters: Chapter[] = [
         orientation: "landscape",
       },
       {
-        path: "/images/christmas-tree-lane/ctl-schultheis-photographer.jpg",
-        title: "Taking a photograph on Christmas Tree Lane",
-        authorOrPhotographer: "Herman J. Schultheis",
-        date: "c. 1938",
-        collection: "Herman J. Schultheis Collection",
-        institution: "Los Angeles Public Library",
-        orientation: "portrait",
-      },
-      {
         path: "/images/christmas-tree-lane/ctl-usc-1953.webp",
         title: "Christmas Tree Lane",
         authorOrPhotographer: null,
