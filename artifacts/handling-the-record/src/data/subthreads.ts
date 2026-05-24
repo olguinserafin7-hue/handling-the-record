@@ -45,7 +45,7 @@ const workOfLooking: Subthread = {
   title: "The Work of Looking",
   subtitle:
     "Ten weeks inside the Altadena Historical Society — what archival research actually felt like.",
-  threadLabel: "Archive Process",
+  threadLabel: "Subthread H",
   summary:
     "Before any story could be written, the archive had to be entered, requested, handled, sorted, and — often — failed at. These are field photographs from the process itself.",
   openingImage: "/images/archive-process/img_6729.webp",
