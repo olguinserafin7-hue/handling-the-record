@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "wouter";
 import { pullThreads, type PullThreadPanel } from "../data/pullThreads";
+import { saveMainThreadPosition } from "../lib/scrollRestore";
 
 const MOBILE_BREAKPOINT = 820;
 
@@ -343,7 +344,7 @@ function OutroPanel({
   const [, navigate] = useLocation();
   const handleEnter = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    sessionStorage.setItem("mainScrollY", String(window.scrollY));
+    saveMainThreadPosition(`pull-${slug}`, `${slug}-outro`);
     navigate(`/subthreads/${slug}`);
   };
 

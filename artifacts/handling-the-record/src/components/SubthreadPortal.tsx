@@ -1,5 +1,6 @@
 import { useLocation } from "wouter";
 import type { Subthread } from "../data/subthreads";
+import { saveMainThreadPosition } from "../lib/scrollRestore";
 
 interface SubthreadPortalProps {
   slug: string;
@@ -11,7 +12,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
 
   const handleEnter = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    sessionStorage.setItem("mainScrollY", String(window.scrollY));
+    saveMainThreadPosition(`portal-${slug}`);
     navigate(`/subthreads/${slug}`);
   };
 

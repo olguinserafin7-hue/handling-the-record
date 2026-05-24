@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Link, useRoute, useLocation } from "wouter";
 import { subthreads } from "../data/subthreads";
 import type { SubthreadSection } from "../data/subthreads";
+import { markReturnToMain } from "../lib/scrollRestore";
 
 const ARCHIVE_BADGE = {
   ghost:        { label: "[Ghost]",         color: "hsl(0 40% 48%)" },
@@ -261,7 +262,7 @@ export default function SubthreadPage() {
 
   const handleReturnToMain = (e: React.MouseEvent) => {
     e.preventDefault();
-    sessionStorage.setItem("returnToMain", "true");
+    markReturnToMain();
     navigate("/");
   };
 
@@ -518,8 +519,12 @@ export default function SubthreadPage() {
           borderTop: "1px solid hsl(30 10% 82%)",
         }}
       >
-        <Link href="/">
-          <div style={{ cursor: "pointer" }}>
+        <a
+          href="/"
+          onClick={handleReturnToMain}
+          style={{ cursor: "pointer", textDecoration: "none", display: "block" }}
+        >
+          <div>
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
@@ -544,7 +549,7 @@ export default function SubthreadPage() {
               Handling the Record ↗
             </p>
           </div>
-        </Link>
+        </a>
       </div>
 
       {/* Footer */}

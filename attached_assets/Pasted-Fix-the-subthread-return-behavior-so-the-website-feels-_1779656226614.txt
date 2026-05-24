@@ -1,0 +1,171 @@
+Fix the subthread return behavior so the website feels smooth and user-friendly.
+
+CURRENT PROBLEM:
+When I click “Enter subthread” from the main thread, I go to the subthread page correctly. But when I click “Return to main thread,” it sends me back to the beginning/top of the main page instead of the exact place where I pulled the thread.
+
+DESIRED BEHAVIOR:
+Subthreads should behave like temporary side paths.
+
+Flow:
+1. User is reading the main thread.
+2. User clicks “Enter subthread.”
+3. Website saves the exact main-thread position where the user clicked.
+4. Subthread page opens at the top.
+5. User clicks “Return to main thread.”
+6. Website returns the user to the exact same main-thread location/panel where they left.
+
+Do not return the user to the hero.
+Do not return the user to the beginning of the main thread.
+Do not reset the scroll position.
+
+TECHNICAL FIX:
+
+1. Add a helper function for all “Enter subthread” links on the main page.
+
+Before navigating to a subthread, save:
+- current vertical scroll position
+- current section id
+- current panel id if inside a horizontal/pinned module
+- current URL path
+
+Example:
+
+function saveMainThreadPosition(sectionId, panelId) {
+  sessionStorage.setItem("returnToMainThread", "true");
+  sessionStorage.setItem("mainThreadScrollY", String(window.scrollY));
+  sessionStorage.setItem("mainThreadSectionId", sectionId || "");
+  sessionStorage.setItem("mainThreadPanelId", panelId || "");
+  sessionStorage.setItem("mainThreadPath", window.location.pathname + window.location.hash);
+}
+
+Attach this to every “Enter subthread” link.
+
+Example:
+onClick={() => saveMainThreadPosition("imagined-altadenas-portal", "imagined-altadenas-panel")}
+
+2. Subthread pages should always open at the top.
+
+In every subthread page component, add:
+
+useEffect(() => {
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+}, []);
+
+This should only happen on subthread pages, not on the main page.
+
+3. Change the “Return to main thread” link.
+
+The return link should not simply be a normal link to “/” that resets the page.
+
+Before navigating back, set:
+
+sessionStorage.setItem("returnToMainThread", "true");
+
+Then navigate to the main page route.
+
+Example:
+
+function returnToMainThread() {
+  sessionStorage.setItem("returnToMainThread", "true");
+  navigate("/");
+}
+
+Or if using a normal anchor/link:
+
+<a
+  href="/"
+  onClick={() => sessionStorage.setItem("returnToMainThread", "true")}
+>
+  Return to main thread
+</a>
+
+4. Restore scroll position only on the main page.
+
+In the main page component, add logic that checks sessionStorage after the page renders.
+
+Important:
+Wait until layout and images have loaded enough so the scroll height exists. Use requestAnimationFrame plus a short timeout.
+
+Example:
+
+useEffect(() => {
+  const shouldRestore = sessionStorage.getItem("returnToMainThread");
+  const savedY = sessionStorage.getItem("mainThreadScrollY");
+  const savedSection = sessionStorage.getItem("mainThreadSectionId");
+
+  if (shouldRestore === "true") {
+    const restore = () => {
+      if (savedY) {
+        window.scrollTo({
+          top: Number(savedY),
+          left: 0,
+          behavior: "auto"
+        });
+      } else if (savedSection) {
+        document.getElementById(savedSection)?.scrollIntoView({
+          behavior: "auto",
+          block: "start"
+        });
+      }
+
+      sessionStorage.removeItem("returnToMainThread");
+      sessionStorage.removeItem("mainThreadScrollY");
+      sessionStorage.removeItem("mainThreadSectionId");
+      sessionStorage.removeItem("mainThreadPanelId");
+      sessionStorage.removeItem("mainThreadPath");
+    };
+
+    requestAnimationFrame(() => {
+      setTimeout(restore, 150);
+    });
+  }
+}, []);
+
+5. If the main page uses horizontal pinned modules:
+Saving window.scrollY should restore the horizontal panel automatically because the horizontal position is derived from vertical scroll progress.
+
+But add backup anchors:
+- Give each pull-thread portal an id.
+- Give each horizontal panel an id.
+- If exact scrollY restoration fails, scroll to the saved section id.
+
+6. Disable browser auto-scroll restoration conflicts.
+
+At the app root, add:
+
+useEffect(() => {
+  if ("scrollRestoration" in window.history) {
+    window.history.scrollRestoration = "manual";
+  }
+}, []);
+
+7. Do not globally scroll to top on every route.
+
+Check the app for any code like:
+
+window.scrollTo(0, 0)
+
+or
+
+useEffect(() => {
+  window.scrollTo(0, 0);
+}, [location.pathname]);
+
+If this exists globally, change it so it only applies to subthread pages and normal navigation, not when returning to the main thread.
+
+8. Make normal navigation still work.
+
+If the user clicks:
+- site logo
+- Main Thread nav
+- top navigation
+
+Then it is okay to go to the top.
+
+But if the user clicks:
+- Return to main thread from a subthread
+
+Then restore the saved position.
+
+GOAL:
+Entering a subthread should feel like pulling a thread out of the main archive story. Returning should place the reader exactly where they left off, so the main thread continues smoothly.
