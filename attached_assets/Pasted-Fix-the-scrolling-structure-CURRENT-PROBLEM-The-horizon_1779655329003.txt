@@ -1,0 +1,183 @@
+Fix the scrolling structure.
+
+CURRENT PROBLEM:
+The horizontal scrolling is now included, but the site no longer has a meaningful vertical scroll. It moves too mechanically from thread to thread, almost like a horizontal slideshow. The pacing was better before. I want the site to feel like scrollytelling, not like a carousel of chapters.
+
+DESIRED STRUCTURE:
+Use a hybrid scrollytelling model:
+
+1. The main page should still scroll vertically from beginning to end.
+2. Most chapters should be vertical sticky scrollytelling sections.
+3. Horizontal scrolling should appear only inside selected embedded moments, not control the entire main page.
+4. The user should feel like they are moving through a story, with occasional sideways “pull this thread” moments.
+5. Do not make the whole main thread one horizontal slider.
+
+MAIN RULE:
+Vertical scroll is the spine.
+Horizontal scroll is the digression.
+
+RESTORE VERTICAL SCROLLING:
+Make the main story vertically scrollable again.
+
+Use vertical sticky scrollytelling sections like this:
+
+.scrolly-section {
+  position: relative;
+  min-height: 220vh;
+}
+
+.sticky-visual {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.scrolly-text {
+  position: relative;
+  z-index: 2;
+  width: min(720px, 86vw);
+  padding-top: 45vh;
+  padding-bottom: 45vh;
+}
+
+.text-beat {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+}
+
+Each chapter should take time to scroll through vertically.
+
+KEEP HORIZONTAL MODULES, BUT LIMIT THEM:
+Horizontal scrolling should only happen in specific modules, such as:
+- Imagined Altadenas
+- Land and Its Claims
+- Fire, Water, and the Foothills
+- Archive Process
+- Black Community and Archive Silence
+
+These should be embedded “Pull This Thread” sections.
+
+Do not make every main chapter horizontal.
+
+MAIN PAGE ORDER:
+Use this vertical order:
+
+1. Hero
+2. Thesis beat: “The trees were remembered. The workers were not.”
+3. Ten Weeks of Archives
+4. Christmas Tree Lane: A Street We Did Not Know
+5. A Tree From the Himalaya
+6. An Imagined Landscape From Italy
+7. Pull This Thread: Imagined Altadenas horizontal preview
+8. The Seeds, 1883
+9. Pull This Thread: Land and Its Claims horizontal preview
+10. The Planting, 1885
+11. The Mansion That Was Never Built
+12. What the Archive Keeps and Erases
+13. Pull This Thread: Black Community and Archive Silence horizontal preview
+14. The Sphinx Ranch Journals
+15. The Closest Images We Found
+16. The Trees Remain
+17. Our Own Archive, and Yours to Come
+18. Sources / Archive Index
+19. Contribute / Your Turn
+
+HOW CHAPTERS SHOULD FEEL:
+Each main chapter should be a vertical scrollytelling scene, not a static article block and not a horizontal slide.
+
+Example: “The Planting, 1885”
+Use one sticky background image and several vertical text beats:
+
+Beat 1:
+In 1885, the seedlings were planted along Santa Rosa Avenue.
+
+Beat 2:
+The ranch foreman was Thomas Hoag.
+
+Beat 3:
+The laborers were described only once as being “of Chinese and Spanish descent.”
+
+Beat 4:
+No names.
+
+Beat 5:
+No photographs.
+
+Beat 6:
+No wage records.
+
+Beat 7:
+The archive stops there.
+
+The user should scroll downward through these beats while the image remains pinned or changes slowly.
+
+SCROLLING BEHAVIOR:
+Remove any full-site horizontal translation.
+Remove any setup where the entire main story is one huge horizontal track.
+
+Do not hijack the wheel event.
+Do not force one wheel tick to jump from one thread to the next.
+Do not use mandatory scroll snapping on the entire page.
+Do not make the site behave like a slideshow.
+
+Use natural vertical scrolling with sticky sections and slow transitions.
+
+HORIZONTAL MODULE BEHAVIOR:
+For horizontal “Pull This Thread” previews:
+
+- The module may be pinned for a short duration.
+- Vertical scroll can translate the horizontal track.
+- Each horizontal panel can be 100vw wide.
+- Keep the module to 3–5 panels max.
+- After the module ends, return to normal vertical scrolling.
+- Include a visible “Continue main thread” cue at the end.
+
+The horizontal sections should feel like brief side paths, not the main navigation system.
+
+SUBTHREAD PAGES:
+Keep separate subthread pages for deeper content.
+Do not call them essays.
+Use:
+- /subthreads/imagined-altadenas
+- /subthreads/land-and-claims
+- /subthreads/fire-water-foothills
+- /subthreads/plants-that-were-there-first
+- /subthreads/black-community-archive-silence
+- /subthreads/archive-process
+
+Subthread pages can scroll normally from top to bottom.
+
+RETURN BEHAVIOR:
+Keep the return-to-main-thread behavior:
+When entering a subthread, save the current main page scroll position.
+When returning, restore the user to the exact spot where they clicked the subthread.
+
+PACING:
+Make the pacing slower and more cinematic again.
+
+Use:
+- longer section heights
+- sticky visuals
+- text beats spaced over 70–90vh
+- image fades or subtle transitions
+- no rapid panel jumping
+
+The reader should not be able to skim the main story too quickly.
+
+VISUAL STYLE:
+Keep the serious editorial style:
+- black / warm ivory / charcoal
+- high-contrast serif typography
+- large images
+- quiet captions
+- thin rules
+- restrained labels
+- no app-like UI
+- no portfolio grid
+
+IMPORTANT SUMMARY:
+The main story should scroll vertically.
+Some selected subthread previews should scroll horizontally.
+Do not make the entire site horizontal.
+Restore the previous slower scrollytelling pace, but keep the horizontal modules only as embedded side-thread moments.
