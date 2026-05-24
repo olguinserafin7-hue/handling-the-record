@@ -1,0 +1,80 @@
+Fix the text readability on Thread 07.
+
+CURRENT PROBLEM:
+The text over the Christmas Tree Lane night image is difficult to read because the background has many bright lights, people, and high-contrast details behind the text.
+
+GOAL:
+Keep the image vivid and immersive, but make the text clearly legible.
+
+FIX:
+Add a localized dark gradient/text backing behind the text area only.
+
+Do not darken the entire image so much that the lights disappear.
+Instead, create a left-side or center-left reading zone.
+
+Use this approach:
+- Add a dark translucent gradient behind the text
+- Move the text into a controlled text block
+- Increase text contrast
+- Add a subtle text shadow
+- Keep the editorial style restrained
+
+Suggested CSS:
+
+.thread-07 .text-panel {
+  max-width: 620px;
+  padding: 2.5rem 3rem;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.52) 55%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+  backdrop-filter: blur(1px);
+}
+
+.thread-07 .text-panel p,
+.thread-07 .text-panel h1,
+.thread-07 .text-panel h2 {
+  color: #f4efe7;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+.thread-07 .scene-label {
+  color: #f4efe7;
+  opacity: 0.9;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+Also add a general overlay to the full image, but keep it subtle:
+
+.thread-07::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.55), rgba(0,0,0,0.12)),
+    linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.35));
+  z-index: 1;
+}
+
+.thread-07 .content {
+  position: relative;
+  z-index: 2;
+}
+
+TEXT PLACEMENT:
+Place the text on the left third of the image or center-left, where the dark gradient can support it.
+Avoid placing text directly over the brightest clusters of lights.
+
+TYPOGRAPHY:
+Make the body text slightly larger and more legible:
+- font-size: clamp(1.1rem, 1.5vw, 1.45rem)
+- line-height: 1.65
+- color: warm ivory
+
+IMPORTANT:
+Do not make the text box look like a modern card.
+It should feel like a subtle editorial shadow/gradient built into the image.
+
+Apply this only to busy image scenes like Thread 07, or create a reusable “busy-image” class for image panels with high visual noise.

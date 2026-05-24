@@ -404,10 +404,12 @@ const closest: Chapter = {
   chapterLabel: "09 — Main Thread",
   title: "The Closest Images We Found",
   theme: "dark-sticky",
-  image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
-  imageAlt: "Christmas Tree Lane looking north toward the San Gabriel Mountains",
-  imageCredit: "Security Pacific National Bank Collection — Los Angeles Public Library",
-  overlayOpacity: 0.68,
+  image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
+  imageAlt:
+    "Christmas Tree Lane, 1929 — two illuminated deodars rise out of the dark, light trails from passing cars curving along the road in long exposure.",
+  imageCredit:
+    "Security Pacific National Bank Collection — Los Angeles Public Library, 1929",
+  overlayOpacity: 0.45,
   beats: [
     {
       id: "closest-1",
