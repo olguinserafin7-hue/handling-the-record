@@ -160,10 +160,12 @@ const imagined: Chapter = {
   chapterLabel: "03 — Main Thread",
   title: "An Imagined Landscape From Italy",
   theme: "dark-sticky",
-  image: "/images/imagined-altadenas/woodbury-house.jpg",
-  imageAlt: "The Woodbury house in Altadena, with the San Gabriel Mountains beyond",
-  imageCredit: "The Woodbury house, Altadena — Wikipedia / public domain",
-  overlayOpacity: 0.5,
+  image: "/images/christmas-tree-lane/ctl-scpnb-martin.jpg",
+  imageAlt:
+    "A touring car drives down Christmas Tree Lane between two unbroken walls of mature deodar cedars receding into mist.",
+  imageCredit:
+    "Frederick W. Martin — Security Pacific National Bank Collection",
+  overlayOpacity: 0.45,
   beats: [
     {
       id: "imagined-1",
