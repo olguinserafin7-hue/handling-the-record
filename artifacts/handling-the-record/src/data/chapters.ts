@@ -312,11 +312,11 @@ const archiveChapter: Chapter = {
   chapterLabel: "07 — Main Thread",
   title: "What the Archive Keeps and Erases",
   theme: "dark-sticky",
-  image: "/images/ctl-night/crowd-eaton-fire.webp",
+  image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
   imageAlt:
-    "Crowd gathered beneath the deodars on Christmas Tree Lane, Altadena, after the Eaton Fire — colored lights overhead, people filling the street, phones raised toward the canopy.",
-  imageCredit: "Los Angeles Times",
-  overlayOpacity: 0.5,
+    "Christmas Tree Lane at dusk, c. 1931 — two illuminated deodars frame the road, white incandescent bulbs glowing in the canopy above an empty street.",
+  imageCredit: "USC Libraries — c. 1931",
+  overlayOpacity: 0.35,
   beats: [
     {
       id: "archive-1",
@@ -436,10 +436,11 @@ const trees: Chapter = {
   chapterLabel: "10 — Main Thread",
   title: "The Trees Remain",
   theme: "dark-sticky",
-  image: "/images/christmas-tree-lane/ctl-usc-1931.webp",
-  imageAlt: "Christmas Tree Lane, 1931",
-  imageCredit: "USC Libraries — 1931",
-  overlayOpacity: 0.42,
+  image: "/images/ctl-night/crowd-eaton-fire.webp",
+  imageAlt:
+    "Crowd gathered beneath the deodars on Christmas Tree Lane, Altadena, after the Eaton Fire — colored lights overhead, people filling the street, phones raised toward the canopy.",
+  imageCredit: "Los Angeles Times",
+  overlayOpacity: 0.5,
   beats: [
     {
       id: "trees-1",
