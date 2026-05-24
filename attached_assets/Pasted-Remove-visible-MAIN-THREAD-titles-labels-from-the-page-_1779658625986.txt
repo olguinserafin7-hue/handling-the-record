@@ -1,0 +1,83 @@
+Remove visible “MAIN THREAD” titles/labels from the page content.
+
+CURRENT PROBLEM:
+The site repeats “MAIN THREAD” inside the page sections, even though “MAIN THREAD” already appears in the top navigation menu. This feels redundant and clutters the editorial layout.
+
+GOAL:
+Keep “MAIN THREAD” only in the top bar navigation.
+Remove all visible “MAIN THREAD” labels from the page content itself.
+
+WHAT TO REMOVE:
+Remove or hide visible section labels such as:
+- “01 — MAIN THREAD”
+- “02 — MAIN THREAD”
+- “03 — MAIN THREAD”
+- “04 — MAIN THREAD”
+- any small kicker/label that says “MAIN THREAD” inside the body of the page
+- any repeated chapter label using “MAIN THREAD”
+
+WHAT TO KEEP:
+Keep the top navigation item:
+MAIN THREAD
+
+Keep actual chapter titles when they are useful, such as:
+- Christmas Tree Lane
+- A Tree From the Himalaya
+- An Imagined Landscape From Italy
+- The Seeds, 1883
+- The Planting, 1885
+- What the Archive Keeps and Erases
+
+But do not label them as “MAIN THREAD” inside the content.
+
+PREFERRED SECTION STRUCTURE:
+For main page sections, use either:
+
+Option A:
+Small number only:
+01
+
+Large title:
+Christmas Tree Lane
+
+Or Option B:
+No small label at all.
+Only show the actual chapter title or text beat.
+
+For image/text scrollytelling beats, prefer no visible label unless necessary.
+
+IMPLEMENTATION:
+Find the component or data field rendering labels like:
+label
+kicker
+chapterLabel
+threadLabel
+sectionLabel
+
+If the label contains “MAIN THREAD,” do not render it in the page content.
+
+Example logic:
+if (label?.includes("MAIN THREAD")) {
+  return null;
+}
+
+Or update the data so:
+label: "01"
+instead of:
+label: "01 — MAIN THREAD"
+
+Apply this globally to:
+- ScrollyScene
+- MainChapter
+- HorizontalThreadPreview
+- StickyScene
+- TextBeat
+- ChapterHeader
+
+Do not remove labels for subthreads such as:
+PULL THIS THREAD
+
+Do not remove captions, image credits, source notes, or archive notes.
+
+FINAL EFFECT:
+The page should feel cleaner and more editorial. “MAIN THREAD” should appear only once in the top navigation, not repeatedly throughout the page.
