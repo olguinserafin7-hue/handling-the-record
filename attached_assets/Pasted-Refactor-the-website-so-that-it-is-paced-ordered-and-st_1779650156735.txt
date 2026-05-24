@@ -1,0 +1,246 @@
+Refactor the website so that it is paced, ordered, and structured like a serious editorial scrollytelling issue rather than a normal long article.
+
+Do not remove the existing content. Reorganize it.
+
+The current site has good visual direction, but the pacing is wrong: the page still reads too much like a continuous article. The story needs to unfold as a main scrollytelling spine with embedded side-thread portals.
+
+PRIMARY GOAL:
+Make the website feel like a curated digital magazine issue / scrollytelling project.
+
+The main page should carry the central argument:
+Christmas Tree Lane’s deodar cedars were preserved, photographed, named, celebrated, and remembered. The Chinese and Spanish laborers who planted them were barely recorded.
+
+The main vertical scroll should follow the deodar / Christmas Tree Lane story. Other threads should branch off as optional side essays or horizontal “pull this thread” modules.
+
+PROJECT TITLE:
+Handling the Record
+
+MAIN STRUCTURE:
+Reorder the main page into this sequence:
+
+1. HERO / OPENING
+Full-screen image.
+Title: Handling the Record
+Subtitle: Christmas Tree Lane, archival gaps, and the labor the archive failed to hold.
+Opening line:
+We entered the archive through a street of trees.
+
+2. THESIS BEAT
+Make this a full-screen black or dark image scene with large serif text:
+The trees were remembered.
+The workers were not.
+
+3. INTRODUCTION: TEN WEEKS OF ARCHIVES
+Short introduction only.
+Include:
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+Evan Eshel, Isabel Filson, Hugo Fortin, Serafin Olguin, and Sarahy Torres.
+Then a short paragraph explaining that this is the record of ten weeks of archival research into Altadena, Christmas Tree Lane, labor, memory, and what the archive failed to hold.
+
+4. ENTRY: CHRISTMAS TREE LANE — A STREET WE DID NOT KNOW
+Use this as the first narrative chapter.
+Break it into several scrollytelling beats, not one long text block:
+- Few of us had heard of Christmas Tree Lane.
+- The deodar cedars survived the Eaton Fire.
+- Their survival became the beginning of the research.
+- The street became less about the spectacle of lights and more about land, labor, memory, and erasure.
+
+5. A TREE FROM THE HIMALAYA
+Introduce Cedrus deodara, Sanskrit naming, sacred meaning, botanical classification, and the movement of the tree through imperial botanical networks.
+Use botanical images and herbarium/specimen images here.
+
+6. SIDE THREAD PORTAL: THE MOUNTAINS
+This should not interrupt the main story as a full chapter.
+Turn Hugo’s “The Mountains” text into an optional side-thread portal or horizontal scrollytelling module.
+Label: PULL THIS THREAD
+Title: The Mountains
+Summary:
+Before asking how a Himalayan tree arrived on a California street, the project pauses to consider the San Gabriel Mountains as the landscape already there: sheltering, exposing, and shaping Altadena before the deodars arrived.
+Link to a full essay page or horizontal module.
+
+7. AN IMAGINED LANDSCAPE FROM ITALY
+Return to the main thread.
+Explain Woodbury, Italy, the possible deodars at Pratolino / Villa Mattioli, and the act of imagining a California boulevard through an imported landscape.
+
+8. SIDE THREAD PORTAL: IMAGINED ALTADENAS
+Move Zane Grey, Octavia Butler, Parable of the Sower, Martine Syms, and Solitude into a side essay.
+Do not let this overwhelm the main deodar story.
+Label: PULL THIS THREAD
+Title: Imagined Altadenas
+Summary:
+Altadena has repeatedly been imagined from elsewhere: through real estate fantasy, Western myth, speculative fiction, disaster futures, and Black futurity.
+This should become a separate essay page or horizontal section with portrait images and text.
+
+9. THE SEEDS, 1883
+Return to the main thread.
+Explain the USDA seed network, John Woodbury’s request, Frederick Woodbury’s cold frames, and the federal/botanical infrastructure behind the tree’s arrival.
+
+10. SIDE THREAD PORTAL: LAND AND ITS CLAIMS
+Move Evan’s Tongva / Rancho San Pasqual / survey / property / Lake Avenue / redlining material into a side essay.
+Label: PULL THIS THREAD
+Title: Land and Its Claims
+Summary:
+Before the seeds arrived, the land had already been claimed, surveyed, divided, and converted into property.
+This should include the redlining interactive link as a guided reader prompt.
+
+11. SIDE THREAD PORTAL: FIRE, WATER, AND THE FOOTHILLS
+Move Hugo’s water/debris basin/fire/watershed text into a side essay or horizontal module.
+Label: PULL THIS THREAD
+Title: Fire, Water, and the Foothills
+Summary:
+The Woodburys could not have planted the deodars without water infrastructure; in the San Gabriel foothills, fire and water shape the same landscape.
+
+12. THE PLANTING, 1885
+This is the central hinge of the whole site.
+Make it slow and dramatic.
+Break it into full-screen beats:
+- In 1885, the seedlings were planted along Santa Rosa Avenue.
+- Thomas Hoag was named.
+- The laborers were described only as being “of Chinese and Spanish descent.”
+- No names.
+- No photographs.
+- No wage records.
+- The archive stops there.
+
+This section should be visually sparse and serious.
+
+13. SIDE THREAD PORTAL: THE PLANTS THAT WERE THERE FIRST
+Move Hugo’s chaparral / Parry / manzanita / dudleya / paintbrush text into a side essay.
+Label: PULL THIS THREAD
+Title: The Plants That Were There First
+Summary:
+The imported deodars entered a landscape already occupied by native plants with their own histories, survival strategies, and archival traces.
+
+14. THE MANSION THAT WAS NEVER BUILT
+Return to the main thread.
+Explain that the driveway was meant to lead to John Woodbury’s mansion, but the mansion was never built. The driveway became a street. The street became a neighborhood. The trees remained.
+
+15. WHAT THE ARCHIVE KEEPS AND ERASES
+Make this a major full-screen chapter.
+Use archive-process images, landowner images, ranch documents, property maps, and “The Allen Dining Room on Christmas Day.”
+Core argument:
+The archive remembered landowners, houses, families, ranches, ceremonies, and spectacle. The laborers appeared once and vanished.
+
+16. SIDE THREAD PORTAL: THE BLACK COMMUNITY AND THE ARCHIVE’S SILENCE
+Move Sarahy’s Black Altadena archive-silence thread here.
+Label: PULL THIS THREAD
+Title: The Black Community and the Archive’s Silence
+Summary:
+The same archival logic that made Chinese labor difficult to find also shaped what digital archives preserved, or failed to preserve, about Altadena’s Black community.
+
+17. THE SPHINX RANCH JOURNALS
+Return to the main thread.
+Explain the nearby Sphinx Ranch journals, references to “Chinamen” workers, difficult handwriting, partial recovery, and uncertainty.
+Important:
+Make clear these were not necessarily the same workers who planted the deodars.
+
+18. THE CLOSEST IMAGES WE FOUND
+Show Fair Oaks Ranch / Chinese agricultural labor images.
+Use careful captions:
+closest trace
+not proof
+partial recovery
+visual proxy
+archival absence
+
+19. THE TREES REMAIN
+Return to the Eaton Fire and surviving deodars.
+Make this a slow closing chapter.
+Core line:
+The mansion was never built. The workers were never recorded. But the trees are still there.
+
+20. OUR OWN ARCHIVE, AND YOURS TO COME
+End with unresolved questions:
+- Who planted the deodars?
+- What did Thomas Hoag know?
+- What records of Chinese and Spanish labor remain outside institutional archives?
+- What did Altadena’s Black community look like in daily life?
+- Where exactly were Tongva settlements in Altadena?
+- What stories, photographs, documents, or memories still live outside institutional archives?
+
+21. SOURCES / ARCHIVE INDEX
+Move the long “Where We Searched” list into a clean archive index section.
+Organize by:
+Local
+Regional
+National and International
+
+22. YOUR TURN: WHAT STORY DO YOU WANT TO TELL?
+Move the archive tips, finding-aid guidance, reading-room tips, Michelle Caswell / community archives, oral history, and StoryCorps material into the final public-facing “Start Your Own Search” section.
+This should feel like a public invitation, not a bibliography dump.
+
+SCROLLYTELLING BEHAVIOR:
+The main page should not feel like a normal scroll article.
+
+Use:
+- full-screen scenes
+- large editorial text
+- pinned images
+- scroll-snap sections
+- slow fade transitions
+- short text beats
+- source captions
+- essay portals
+- optional side-thread links
+
+Break long paragraphs into short editorial beats.
+
+Do not show huge blocks of text on the main scrollytelling spine. Long text belongs in essay pages.
+
+ESSAY PORTALS:
+Create large embedded essay portals that look like magazine feature entries.
+
+Each portal should include:
+- label: PULL THIS THREAD
+- essay title
+- one-sentence summary
+- image
+- link: Read this thread
+- small option: Continue main story
+
+Create essay pages for:
+- The Mountains
+- Imagined Altadenas
+- Land and Its Claims
+- Fire, Water, and the Foothills
+- The Plants That Were There First
+- The Black Community and the Archive’s Silence
+- The Sphinx Ranch Journals
+- The Closest Images We Found
+- Archive Process / Our Experience With the Archive
+
+ESSAY PAGE DESIGN:
+Each essay page should be a normal but elegant longform page:
+- title
+- subtitle
+- opening image
+- narrow text column
+- archive images with captions
+- pull quotes
+- source notes
+- return to main story link
+
+The main page should carry the emotional argument. Essay pages should carry deeper context.
+
+VISUAL STYLE:
+Keep the serious editorial direction:
+- black / warm ivory / charcoal
+- high-contrast serif
+- large images
+- thin rules
+- quiet captions
+- restrained red or brown only for small labels
+- no colorful UI
+- no heavy cards
+- no portfolio grid
+
+CRITICAL:
+Do not simply display the pasted document in order.
+Do not show internal notes like “possible entry point,” “I can’t figure out the source,” or “folder from…” as public text.
+Convert those into TODO comments in the code or hidden data fields.
+
+The finished site should feel ordered like this:
+main thread first,
+side threads as optional portals,
+archive gaps as the conceptual hinge,
+public invitation at the end.

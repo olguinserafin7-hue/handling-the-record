@@ -3,22 +3,22 @@ import { Link, useLocation } from "wouter";
 export default function Nav() {
   const [location] = useLocation();
 
-  // Hide global nav on essay pages — they have their own mini-header
-  const isEssayPage =
-    location.startsWith("/essays/") || location === "/essays";
-  if (isEssayPage) return null;
+  const isSubthreadPage =
+    location.startsWith("/subthreads/") || location === "/subthreads";
+  if (isSubthreadPage) return null;
 
   const isMainPage = location === "/" || location === "";
 
-  const handleStoryScroll = (
+  const scrollTo = (
     e: React.MouseEvent<HTMLAnchorElement>,
     targetId: string
   ) => {
     e.preventDefault();
-    if (targetId === "story") {
-      document.getElementById("story-scroll")?.scrollTo({ top: 0, behavior: "smooth" });
-    } else {
-      document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth" });
+    const el = document.getElementById(targetId);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    } else if (targetId === "story") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   };
 
@@ -45,30 +45,14 @@ export default function Nav() {
       {isMainPage ? (
         <a
           href="#story"
-          onClick={(e) => handleStoryScroll(e, "story")}
-          style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
-            fontSize: "0.88rem",
-            fontStyle: "italic",
-            letterSpacing: "0.01em",
-            color: "#e8e0d0",
-            textDecoration: "none",
-          }}
+          onClick={(e) => scrollTo(e, "story")}
+          style={logoStyle}
         >
           Handling the Record
         </a>
       ) : (
         <Link href="/">
-          <span
-            style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
-              fontSize: "0.88rem",
-              fontStyle: "italic",
-              letterSpacing: "0.01em",
-              color: "#e8e0d0",
-              cursor: "pointer",
-            }}
-          >
+          <span style={{ ...logoStyle, cursor: "pointer" }}>
             Handling the Record
           </span>
         </Link>
@@ -79,75 +63,65 @@ export default function Nav() {
         style={{
           display: "flex",
           alignItems: "center",
-          gap: "clamp(1rem, 2.5vw, 2rem)",
+          gap: "clamp(0.8rem, 2vw, 1.8rem)",
         }}
       >
-        {/* Main Story */}
         {isMainPage ? (
-          <a
-            href="#story"
-            onClick={(e) => handleStoryScroll(e, "story")}
-            data-testid="nav-link-story"
-            style={linkStyle}
-          >
-            Main Story
+          <a href="#story" onClick={(e) => scrollTo(e, "story")} style={linkStyle}>
+            Main Thread
           </a>
         ) : (
           <Link href="/">
-            <span data-testid="nav-link-story" style={{ ...linkStyle, cursor: "pointer" }}>
-              Main Story
-            </span>
+            <span style={{ ...linkStyle, cursor: "pointer" }}>Main Thread</span>
           </Link>
         )}
 
-        {/* Essays — always router link */}
-        <Link href="/essays">
-          <span data-testid="nav-link-essays" style={{ ...linkStyle, cursor: "pointer" }}>
-            Essays
-          </span>
+        <Link href="/subthreads">
+          <span style={{ ...linkStyle, cursor: "pointer" }}>Subthreads</span>
         </Link>
 
-        {/* Appendix links — scroll on main page, navigate on other pages */}
         {isMainPage ? (
           <>
             <a
               href="#sources"
-              onClick={(e) => handleStoryScroll(e, "sources")}
-              data-testid="nav-link-sources"
+              onClick={(e) => scrollTo(e, "sources")}
               style={linkStyle}
             >
               Sources
             </a>
             <a
               href="#contribute"
-              onClick={(e) => handleStoryScroll(e, "contribute")}
-              data-testid="nav-link-contribute"
+              onClick={(e) => scrollTo(e, "contribute")}
               style={linkStyle}
             >
               Contribute
             </a>
             <a
               href="#about"
-              onClick={(e) => handleStoryScroll(e, "about")}
-              data-testid="nav-link-about"
+              onClick={(e) => scrollTo(e, "about")}
               style={linkStyle}
             >
               About
             </a>
           </>
         ) : (
-          <>
-            <Link href="/">
-              <span data-testid="nav-link-sources" style={{ ...linkStyle, cursor: "pointer" }}>
-                Sources
-              </span>
-            </Link>
-          </>
+          <Link href="/">
+            <span style={{ ...linkStyle, cursor: "pointer" }}>Sources</span>
+          </Link>
         )}
       </div>
     </nav>
   );
 }
+
+const logoStyle: React.CSSProperties = {
+  fontFamily: "'Playfair Display', Georgia, serif",
+  fontSize: "0.88rem",
+  fontStyle: "italic",
+  letterSpacing: "0.01em",
+  color: "#e8e0d0",
+  textDecoration: "none",
+};
 
 const linkStyle: React.CSSProperties = {
   fontFamily: "'IBM Plex Sans', sans-serif",

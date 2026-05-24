@@ -1,0 +1,198 @@
+Fix the scrolling behavior and subthread navigation.
+
+CURRENT PROBLEM:
+The site now behaves too much like a slideshow. When I tap or roll the scroll wheel once, it jumps to the next image/scene. There is also not enough natural vertical scrolling. I want the pacing to feel slower, smoother, and more editorial — like a controlled scrollytelling article, not a forced slide deck.
+
+IMPORTANT CHANGE:
+Remove any aggressive wheel hijacking, scroll locking, or mandatory full-page jump behavior.
+
+Do NOT make one wheel gesture automatically jump to the next image.
+
+Instead, use natural vertical scrolling with sticky scrollytelling sections.
+
+SCROLLING BEHAVIOR I WANT:
+- The page should scroll vertically in a normal way.
+- Each major section should take time to move through.
+- Images can stay pinned/sticky while text changes beside or over them.
+- The user should be able to gradually scroll through a section.
+- Do not force-scroll to the next scene on every wheel event.
+- Avoid scroll-snap-type: y mandatory for the whole page.
+- Remove scroll-snap-stop: always from main vertical scenes.
+- Remove custom wheel event listeners that intercept the user’s scroll.
+- If scroll snapping is used at all, make it subtle and optional, not mandatory.
+
+TECHNICAL FIX:
+Replace the current full-page snap behavior with sticky scrollytelling.
+
+Use this pattern:
+
+.scrolly-section {
+  position: relative;
+  min-height: 220vh;
+}
+
+.sticky-visual {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.scrolly-text {
+  position: relative;
+  z-index: 2;
+  width: min(680px, 85vw);
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 40vh;
+  padding-bottom: 40vh;
+}
+
+.text-beat {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+Each chapter should feel like one slow vertical scroll sequence, not a jump from image to image.
+
+PACING:
+Break each chapter into several text beats, but keep them inside one longer sticky section.
+
+Example for “The Planting, 1885”:
+
+Sticky background:
+Santa Rosa Avenue / Christmas Tree Lane archival image
+
+Text beats:
+1. In 1885, seedlings were planted along Santa Rosa Avenue.
+2. Thomas Hoag was named.
+3. The laborers were described only as being “of Chinese and Spanish descent.”
+4. No names.
+5. No photographs.
+6. No wage records.
+7. The archive stops there.
+
+The image should remain present while the user slowly scrolls through those beats.
+
+MAIN PAGE STRUCTURE:
+Keep the main page as the central vertical story:
+- Hero
+- Thesis beat
+- Ten Weeks of Archives
+- Christmas Tree Lane
+- A Tree From the Himalaya
+- An Imagined Landscape From Italy
+- The Seeds, 1883
+- The Planting, 1885
+- The Mansion That Was Never Built
+- What the Archive Keeps and Erases
+- The Sphinx Ranch Journals
+- The Closest Images We Found
+- The Trees Remain
+- Our Own Archive, and Yours to Come
+
+This main page should be vertically scrollable from beginning to end.
+
+SUBTHREADS:
+Do not call them “essays.”
+Do not make them feel like separate unrelated articles.
+
+Call them “Subthreads.”
+
+Create separate detailed pages for subthreads, using the same content and visual language.
+
+Subthread pages:
+- /subthreads/the-mountains
+- /subthreads/imagined-altadenas
+- /subthreads/land-and-claims
+- /subthreads/fire-water-foothills
+- /subthreads/plants-that-were-there-first
+- /subthreads/black-community-archive-silence
+- /subthreads/archive-process
+
+Each subthread page should:
+- use the same editorial visual style
+- have a large opening image
+- have a title and short deck
+- include the longer detailed content
+- include archival images with captions
+- include source notes
+- include a “Return to main thread” link
+
+MAIN PAGE SUBTHREAD LINKS:
+On the main page, show subthread links as quiet embedded portals.
+
+Use label:
+PULL THIS THREAD
+
+Each portal should include:
+- subthread title
+- one-sentence summary
+- image thumbnail or full-width image
+- link: Enter subthread
+- secondary text: Continue main thread
+
+These portals should not interrupt the main story too aggressively.
+
+RETURN BEHAVIOR:
+When a user clicks a subthread from the main page, they must return to the exact same spot on the main page, not the top hero.
+
+Implement this carefully.
+
+Option 1:
+When clicking a subthread link, save the current scroll position in sessionStorage:
+
+sessionStorage.setItem("mainScrollY", window.scrollY.toString());
+sessionStorage.setItem("returnAnchor", currentSectionId);
+
+Then navigate to the subthread page.
+
+On the subthread page, the “Return to main thread” link should go back to:
+/
+
+When the main page loads, check sessionStorage for mainScrollY.
+If it exists, restore that scroll position:
+
+const savedY = sessionStorage.getItem("mainScrollY");
+if (savedY) {
+  requestAnimationFrame(() => {
+    window.scrollTo({ top: Number(savedY), behavior: "auto" });
+  });
+}
+
+Then clear it only after the restore succeeds.
+
+Option 2:
+Use anchor links:
+When a subthread is opened from a main section, include a return hash:
+subthreads/land-and-claims?return=seeds-1883
+
+The return link should go back to:
+/#seeds-1883
+
+On main page load, scroll to the anchor smoothly or instantly.
+
+Best solution:
+Use both:
+- save scrollY in sessionStorage
+- also include a return anchor as backup
+
+BACK BUTTON:
+The browser back button should also return the user to the same scroll position on the main page if possible.
+
+Do not reset scroll to top when returning from a subthread.
+
+VISUAL STYLE:
+Keep the serious editorial style:
+- black / warm ivory / charcoal
+- high-contrast serif typography
+- large images
+- quiet captions
+- thin rules
+- no bright UI
+- no cards
+- no portfolio grid
+- no app dashboard feeling
+
+FINAL GOAL:
+The site should feel like a slow, vertically scrolling archival story with optional subthreads. The main story should not feel like a slideshow, and subthreads should behave like deeper paths that return the reader to the exact place where they left the main thread.

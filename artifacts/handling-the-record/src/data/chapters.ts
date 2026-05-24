@@ -1,621 +1,537 @@
-export interface ArchiveRef {
-  title: string;
-  authorOrPhotographer?: string | null;
-  date?: string | null;
-  collection?: string | null;
-  institution?: string | null;
-}
+export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
-export interface ChapterImage {
-  path: string;
-  title: string;
-  authorOrPhotographer?: string | null;
-  date?: string | null;
-  collection?: string | null;
-  institution?: string | null;
-  caption?: string | null;
-  /** portrait = tall/narrow, landscape = wide, square = 1:1 */
-  orientation?: "portrait" | "landscape" | "square";
+export interface TextBeat {
+  id: string;
+  type: "text" | "quote" | "archive" | "researcher";
+  label?: string;
+  headline?: string;
+  body?: string;
+  align?: "left" | "center";
+  archiveStatus?: ArchiveStatus;
+  archiveNote?: string;
+  researcherName?: string;
 }
 
 export interface Chapter {
   id: string;
-  number: string;
-  label: string;
+  chapterLabel: string;
   title: string;
-  body: string[];
-  archiveNote: string | null;
-  researcherNote: string | null;
-  researcherName: string | null;
-  images: ChapterImage[];
-  archives: ArchiveRef[];
-  sideThreadAfter: string | null;
+  theme: "dark-sticky" | "light";
+  image?: string;
+  imageAlt?: string;
+  imageCredit?: string;
+  overlayOpacity?: number;
+  beats: TextBeat[];
 }
 
-export const chapters: Chapter[] = [
-  {
-    id: "intro",
-    number: "00",
-    label: "INTRODUCTION",
-    title: "Ten Weeks of Archives",
-    body: [
-      "A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.",
-      "Evan Eshel, Isabel Filson, Hugo Fortin, Serafin Olguin, and Sarahy Torres",
-      "This website is the record of ten weeks of archival research into a street in Altadena, California — its trees, its silences, and the labor the archive failed to hold. We are not historians or professionals. We are students who followed a question further than we expected, and found that the question kept opening outward.",
-    ],
-    archiveNote: null,
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [],
-    sideThreadAfter: null,
-  },
-  {
-    id: "entry",
-    number: "01",
-    label: "ENTRY",
-    title: "Christmas Tree Lane: A Street We Did Not Know",
-    body: [
-      "Serafin brought up Christmas Tree Lane in our first session. Few of us had heard of it before: a street in Altadena lined with deodar cedars, the oldest large-scale outdoor Christmas lighting tradition in the world, a neighborhood landmark that had been drawing visitors every December for over a century. After the Eaton Fire of January 2025, the trees had survived.",
-      "Nobody exactly knew why. That small, stubborn fact was the beginning of our research.",
-    ],
-    archiveNote: null,
-    researcherNote: "I first identified Christmas Tree Lane as a possible point of entry because the deodar cedars offered a clear spatial anchor within Altadena's post-fire landscape. Before we understood the full history of the street, the trees already seemed significant: they were recognizable, durable, and publicly remembered. Their survival after the Eaton Fire gave that familiarity a different weight. What had once appeared primarily as a local landmark or seasonal tradition began to read as a material trace of a longer historical process.\n\nThe trees raised questions that exceeded the fact of their survival. Who planted them? Why were Himalayan deodars brought to Altadena? How did a speculative landscape project become a public tradition? And why did the archive preserve the trees, the landowners, and the spectacle of Christmas Tree Lane while leaving the laborers who planted them almost unnamed?\n\nFor me, Christmas Tree Lane became important before I fully knew why because it condensed many of the project's central concerns: land, labor, memory, erasure, ecological survival, and the uneven structure of archival preservation. The street became less a finished historical object than a thread to follow — one that led from a visible line of trees into the absences and silences that surround their planting.",
-    researcherName: "Serafin",
-    images: [
-      {
-        path: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
-        title: "Christmas Tree Lane — Santa Rosa Avenue looking north",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-        orientation: "landscape",
-      },
-      {
-        path: "/images/christmas-tree-lane/ctl-usc-1931.webp",
-        title: "Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "1931",
-        collection: null,
-        institution: "USC Libraries",
-        orientation: "landscape",
-      },
-      {
-        path: "/images/christmas-tree-lane/ctl-usc-1953.webp",
-        title: "Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "1953",
-        collection: null,
-        institution: "USC Libraries",
-        orientation: "landscape",
-      },
-      {
-        path: "/images/christmas-tree-lane/ctl-herald-examiner-1960.jpg",
-        title: "Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "December 26, 1960",
-        collection: "Herald-Examiner Collection",
-        institution: "Los Angeles Public Library",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/christmas-tree-lane/ctl-spnb-c1930.jpg",
-        title: "Altadena's Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "c. 1930",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-        orientation: "landscape",
-      },
-    ],
-    archives: [
-      {
-        title: "Christmas Tree Lane Post Fire",
-        authorOrPhotographer: "Chris Pizzello",
-        date: "2025",
-        collection: null,
-        institution: "Associated Press",
-      },
-      {
-        title: "Christmas Tree Lane, Altadena",
-        authorOrPhotographer: null,
-        date: "1928",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Santa Rosa Avenue, Altadena, California",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: null,
-        institution: "Pasadena Public Library",
-      },
-      {
-        title: "Christmas Tree Lane in 1960",
-        authorOrPhotographer: null,
-        date: "1960",
-        collection: "The Herald-Examiner Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Altadena Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "1953",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-      {
-        title: "Driving at twilight on Christmas Tree Lane",
-        authorOrPhotographer: "Herman J. Schultheis",
-        date: "c. 1938",
-        collection: "Herman J. Schultheis Collection",
-        institution: "Los Angeles Public Library",
-      },
-    ],
-    sideThreadAfter: null,
-  },
-  {
-    id: "botany",
-    number: "02",
-    label: "A TREE FROM THE HIMALAYA",
-    title: "A Tree From the Himalaya",
-    body: [
-      "We started where anyone would: what are these trees? Cedrus deodara. The name is Sanskrit: deva-dāru, wood of the gods. European botanists arrived in the Himalayas in the 18th century and found a tree already named, already sacred, already known. They gave it a Latin name and preserved the original word — and all its poetry. The name has carried its origin ever since, across every botanical illustration, every dictionary entry, every Christmas card from Santa Rosa Avenue.",
-      "The deodar grows between 5,000 and 10,000 feet in the western Himalayas — in what is now northern India, Pakistan, and Afghanistan. It is the national tree of Pakistan. Hindu temples were built from its timber. Its resin is still used in Ayurvedic medicine. British botanists brought it to England in 1822, and from there it traveled through the empire's botanical networks to gardens, parks, and estates across the world.",
-      "How it eventually arrived on a street in Altadena, California, is a story about projection, capital, and labor — and about how a tree can carry histories that no single archive holds entirely.",
-    ],
-    archiveNote: null,
-    researcherNote: null,
-    researcherName: null,
-    images: [
-      {
-        path: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
-        title: "Botanical illustration of deodar trees in the Himalaya",
-        authorOrPhotographer: "Frederick William Alexander de Fabeck",
-        date: "1864",
-        institution: "Bengal Rare Books Society of India",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/deodar-himalaya/watercolour-cone-prinsep-c1862.jpg",
-        title: "Watercolour of the cone of Cedrus deodara",
-        authorOrPhotographer: "Eleanora Prinsep",
-        date: "c. 1862",
-        collection: "Cleghorn Collection",
-        institution: "Royal Botanic Garden Edinburgh",
-        caption: "Prinsep documented deodar specimens during her time in India.",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/deodar-himalaya/bark-trieste.jpg",
-        title: "Cedrus deodara — bark detail",
-        authorOrPhotographer: null,
-        date: null,
-        institution: "Università di Trieste, Dipartimento di Scienze della Vita",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/deodar-himalaya/usda-olmstead-1896.jpg",
-        title: "Cedrus deodara, India — Dehradun",
-        authorOrPhotographer: "F. E. Olmstead",
-        date: "1896",
-        institution: "USDA Forest Service",
-        orientation: "landscape",
-      },
-      {
-        path: "/images/deodar-himalaya/herbarium-burton-1994.png",
-        title: "Cedrus deodara — herbarium specimen",
-        authorOrPhotographer: "Eleanor Burton",
-        date: "1994",
-        institution: "Museum of New Zealand Te Papa Tongarewa",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/deodar-himalaya/specimen-takano-1989.jpg",
-        title: "Cedrus deodara — specimen",
-        authorOrPhotographer: "Takano et al.",
-        date: "1989",
-        orientation: "landscape",
-      },
-      {
-        path: "/images/deodar-himalaya/herbarium-janaki-1999.jpg",
-        title: "Cedrus deodara",
-        authorOrPhotographer: "Janaki Ammal",
-        date: "1999",
-        collection: "The Janaki Ammal Herbarium",
-        institution: "Botanical Research Laboratory, Jammu & Kashmir",
-        caption: "Janaki Ammal — one of India's first women botanists — documented Cedrus deodara in Kashmir in 1999.",
-        orientation: "portrait",
-      },
-      {
-        path: "/images/deodar-himalaya/deodar-cones.jpg",
-        title: "Cedrus deodara — cones",
-        authorOrPhotographer: null,
-        date: null,
-        orientation: "landscape",
-      },
-    ],
-    archives: [
-      {
-        title: "Cedrus deodara",
-        authorOrPhotographer: "Janaki Ammal",
-        date: "1999",
-        collection: "The Janaki Ammal Herbarium",
-        institution: "Botanical Research Laboratory, Jammu & Kashmir",
-      },
-      {
-        title: "Cedrus deodara",
-        authorOrPhotographer: "Eleanor Burton",
-        date: "1994",
-        collection: null,
-        institution: "Museum of New Zealand",
-      },
-      {
-        title: "Botanical illustration of deodar trees in the Himalaya",
-        authorOrPhotographer: "Frederick William Alexander de Fabeck",
-        date: "1864",
-        collection: null,
-        institution: "Bengal Rare Books Society of India",
-      },
-      {
-        title: "Watercolour of the cone of Cedrus deodara",
-        authorOrPhotographer: "Eleanora Prinsep",
-        date: "c. 1862",
-        collection: "Cleghorn Collection",
-        institution: "Royal Botanic Garden Edinburgh",
-      },
-      {
-        title: "Cedrus deodara, India Dehradun",
-        authorOrPhotographer: "F. E. Olmstead",
-        date: "1896",
-        collection: null,
-        institution: "USDA Forest Service",
-      },
-    ],
-    sideThreadAfter: null,
-  },
-  {
-    id: "italy",
-    number: "03",
-    label: "AN IMAGINED LANDSCAPE",
-    title: "An Imagined Landscape From Italy",
-    body: [
-      "Sometime in the early 1880s, a California real estate developer named John P. Woodbury traveled to Italy and encountered deodar cedars in a park. The exact location is not recorded in any archive — one of the small ghosts of this story. What we know is that the oldest deodars still standing in Italy grow in the Parco di Pratolino, near Florence, and at Villa Mattioli in Lesmo, Lombardy. We have photographs of both, but are they the ones Woodbury saw?",
-      "What fascinated us was the fact that facing those trees from the Himalayas, transplanted into an Italian garden, Woodbury saw something else: a California boulevard, a grand driveway, a mansion at the end of it. He wrote to his brother Frederick. He had a vision to transpose.",
-      "This gesture — imagining an elsewhere onto a landscape already inhabited — runs through Altadena's history.",
-    ],
-    archiveNote: "[Ghost] The exact park where Woodbury encountered deodars is not recorded in any archive we consulted.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Cedrus deodara in the park of Villa Mattioli, Lesmo, Lombardy, Italy",
-        authorOrPhotographer: "Saro Sciuto",
-        date: "2014",
-        collection: null,
-        institution: "Monumental Trees",
-      },
-      {
-        title: "Cedrus deodara in Parco Mediceo di Pratolino, Florence, Italy",
-        authorOrPhotographer: null,
-        date: null,
-        collection: null,
-        institution: "Parco Mediceo di Pratolino",
-      },
-    ],
-    sideThreadAfter: "imagined-altadenas",
-  },
-  {
-    id: "seeds",
-    number: "04",
-    label: "1883",
-    title: "The Seeds, 1883",
-    body: [
-      "John Woodbury wrote to the United States Department of Agriculture in Washington D.C. The USDA confirmed the trees would grow in the San Gabriel foothills and supplied the seeds. The colonial seed network ran through the federal government: the American state became the botanical intermediary between the Himalayas and Altadena.",
-      "In 1883, Frederick germinated the seeds in cold frames at his house on Madison Avenue. Two years later, the seedlings were ready.",
-      "Before the seeds were ordered, the land had already been claimed. The seeds John Woodbury ordered from the USDA traveled through a federal network designed to facilitate something very specific: the transfer of land from Indigenous and Mexican claimants to American settlers.",
-    ],
-    archiveNote: "[Confirmed] USDA seed distribution correspondence documented. Frederick Woodbury's house on Madison Avenue, Altadena.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Cedrus deodara seeds",
-        authorOrPhotographer: "Steve Hurst",
-        date: null,
-        collection: "ARS Systematic Botany and Mycology Laboratory",
-        institution: "United States Department of Agriculture Forest Service",
-      },
-      {
-        title: "Cedrus deodara branch and needles, Virginia",
-        authorOrPhotographer: "W. D. Brush",
-        date: null,
-        collection: null,
-        institution: "United States Department of Agriculture Forest Service",
-      },
-      {
-        title: "Frederick Woodbury's House — exterior looking northeast",
-        authorOrPhotographer: null,
-        date: "c. 1883",
-        collection: null,
-        institution: null,
-      },
-    ],
-    sideThreadAfter: "land-claims",
-  },
-  {
-    id: "planting",
-    number: "05",
-    label: "THE PLANTING",
-    title: "The Planting, 1885",
-    body: [
-      "In 1885, the seedlings were planted along what was meant to be a grand driveway on Santa Rosa Avenue. The ranch foreman was Thomas Hoag. The laborers were described, in one passing document, as being \"of Chinese and Spanish descent.\" That is all the official record offers.",
-      "We searched for the Spanish workers and found nothing — not a name, not a wage record, not a mention beyond that single phrase. The Chinese workers we followed further, and what we found is the subject of the sections that follow.",
-      "Every year since, when the Christmas lights were turned on along Santa Rosa Avenue, Thomas Hoag was invited back to throw the switch. He was described as \"the man who planted the Mile of Christmas trees.\" We found no photograph, no record of the people who actually planted them.",
-    ],
-    archiveNote: "[Partial trace] The phrase \"of Chinese and Spanish descent\" appears in one document. We have found no corroborating record naming any individual worker.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Thomas Hoag, who planted the Mile of Christmas trees",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: null,
-        institution: "Pasadena Public Library",
-      },
-      {
-        title: "Santa Rosa Avenue in Altadena, also known as Christmas Tree Lane, California",
-        authorOrPhotographer: "Charles Pierce",
-        date: "[s.d.]",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-      {
-        title: "Color Postcard of Christmas Tree Lane, Altadena",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Star on Christmas Tree Lane in Altadena",
-        authorOrPhotographer: "Herman Schultheis",
-        date: "1938",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-    ],
-    sideThreadAfter: null,
-  },
-  {
-    id: "mansion",
-    number: "06",
-    label: "THE MANSION THAT WAS NEVER BUILT",
-    title: "The Mansion That Was Never Built",
-    body: [
-      "The driveway was meant to lead somewhere. John Woodbury had planned a mansion at the head of Santa Rosa Avenue. In 1887, the Southern California land boom collapsed. The mansion was never built.",
-      "The driveway became a street. The street became a neighborhood. The neighborhood was subdivided, marketed, and built up around the trees that had been planted for a house that never existed.",
-      "The real estate boom that launched Altadena in 1887 collapsed almost immediately. Altadena entered a long period of modest, agricultural growth — ranches, orchards, the gradual accretion of middle-class homes. The grid of streets the Woodburys had platted organized this growth. Lake Avenue, that original survey line, ran north-south through the middle of it all. The community that grew up around that line was — on the surface — undivided. Beneath the surface, it was already being divided in ways that would not fully reveal themselves for another half century.",
-      "The most precise ruin in this entire landscape is a building that left no physical trace at all.",
-    ],
-    archiveNote: "[Ghost] No plans, drawings, or correspondence about the planned mansion have been located.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Santa Rosa Avenue Altadena",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Altadena's Christmas Tree Lane",
-        authorOrPhotographer: null,
-        date: "c. 1930",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "East Woodbury Road and North Madison Avenue, Altadena, CA",
-        authorOrPhotographer: null,
-        date: "1932",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-    ],
-    sideThreadAfter: null,
-  },
-  {
-    id: "keeps",
-    number: "07",
-    label: "WHAT THE ARCHIVE KEEPS",
-    title: "What the Archive Keeps (and Erases)",
-    body: [
-      "The trees had a story, and the story had a gap in it. We knew who had the vision — Woodbury, Italy, the seeds. We knew who threw the switch every Christmas. What we did not know was who had done the actual work of putting these trees in the ground, and the not-knowing nagged at us.",
-      "We went looking for the people who planted these trees, and what we found first was their absence. At the Altadena Historical Society, the shelves hold a history of the \"Golden Years\" of Altadena — it starts with the Spanish ranch, as if it all started then, then follows property maps, subdivision plans, portraits of landowners. The laborers appear once, in a passing clause, and then vanish.",
-      "What was documented instead was The Allen Dining Room On Christmas Day. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made a hundred and forty years ago, is still the shape of the silence we encountered.",
-    ],
-    archiveNote: null,
-    researcherNote: "I was surprised about how a large part of the Altadena Historical Society's archive was about land and ownership. There are plenty of pictures of the ranches, their owners and families — nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.",
-    researcherName: "Hugo",
-    images: [],
-    archives: [
-      {
-        title: "Allen family, Sphinx Ranch",
-        authorOrPhotographer: null,
-        date: "1887",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "The Allen Dining Room On Christmas Day",
-        authorOrPhotographer: null,
-        date: null,
-        collection: null,
-        institution: "Altadena's Golden Years, Robert H. Peterson, 1976",
-      },
-      {
-        title: "Exterior view of the F.S. Allen bungalow in Altadena",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-    ],
-    sideThreadAfter: "black-altadena",
-  },
-  {
-    id: "journals",
-    number: "08",
-    label: "THE SPHINX RANCH JOURNALS",
-    title: "The Sphinx Ranch Journals",
-    body: [
-      "The Sphinx Ranch was a 502-acre property adjacent to the Woodbury land. It kept journals from 1878 to 1883, which are now held at the Huntington Library in San Marino, three miles from Altadena. Sarahy had already been to the Huntington to work on Octavia Butler's papers; she went again, and found manuscript pages that mention \"Chinamen\" workers in the ranch's daily records.",
-      "The handwriting is the handwriting of daily life — written perhaps at the end of a long day by someone tired and hungry, not composing for posterity. The transcription was difficult. But something was there, preserved by a venerable institution that had not thought to make it easy to find.",
-      "These were not necessarily the same workers who planted the deodars. We cannot know if they were connected to those people at all. But it was a partial recovery, and a partial victory.",
-    ],
-    archiveNote: "[Partial trace] Sphinx Ranch journals, 1878–1883, Huntington Library. No direct connection to Christmas Tree Lane or the deodar planting confirmed.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Sphinx Ranch journal manuscript pages",
-        authorOrPhotographer: null,
-        date: "1878–1883",
-        collection: "Sphinx Ranch Papers",
-        institution: "Huntington Library, San Marino",
-      },
-      {
-        title: "Allen family in orchard",
-        authorOrPhotographer: null,
-        date: "1885",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Eaton Canyon Sphinx Ranch",
-        authorOrPhotographer: null,
-        date: "c. 1922",
-        collection: "Security Pacific National Bank Collection",
-        institution: "Los Angeles Public Library",
-      },
-      {
-        title: "Workmen at the Sphinx Ranch winery",
-        authorOrPhotographer: null,
-        date: null,
-        collection: null,
-        institution: "Altadena's Golden Years, Robert H. Peterson, 1976",
-      },
-      {
-        title: "View of an orchard in Altadena, showing hills in the background",
-        authorOrPhotographer: null,
-        date: "[s.d.]",
-        collection: null,
-        institution: "University of Southern California Special Collections",
-      },
-    ],
-    sideThreadAfter: "positionality",
-  },
-  {
-    id: "traces",
-    number: "09",
-    label: "CLOSEST TRACES",
-    title: "The Closest Images We Found",
-    body: [
-      "The Fair Oaks Ranch was another property in the same San Gabriel foothills, the same era, the same kind of hard agricultural labor. It left photographs. Workers picking grapes, drying apricots in the sun.",
-      "And then these: Chinese men at work, or standing and facing the camera with the particular stillness of someone who knows they are being photographed and is uncertain what for. The adobe house where they would sleep.",
-      "Just as the \"Chinamen\" mentioned in the Sphinx Ranch journals, we do not know if these men are connected in any way to the people who planted the deodars. But they are the closest we found: Chinese agricultural laborers in the San Gabriel foothills in the 1880s. They are the contour of an archival absence — documents that prove a presence the archive was not designed to hold.",
-    ],
-    archiveNote: "[Not definitive] These photographs show Chinese agricultural laborers in the San Gabriel foothills, c. 1885. No direct connection to Christmas Tree Lane or the deodar planting confirmed.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Grape Picking, Cranks' Ranch",
-        authorOrPhotographer: null,
-        date: "1880s",
-        collection: null,
-        institution: "The Huntington Library Collections",
-      },
-      {
-        title: "Fair Oaks Ranch — Chinese picking grapes",
-        authorOrPhotographer: null,
-        date: "c. 1885",
-        collection: null,
-        institution: "The Huntington Library Collections",
-      },
-      {
-        title: "Fair Oaks Ranch — Adobe house of Chinese help",
-        authorOrPhotographer: null,
-        date: "c. 1885",
-        collection: null,
-        institution: "The Huntington Library Collections",
-      },
-      {
-        title: "Fair Oaks Ranch — Chinese man before adobe house",
-        authorOrPhotographer: null,
-        date: "c. 1885",
-        collection: null,
-        institution: "The Huntington Library Collections",
-      },
-    ],
-    sideThreadAfter: null,
-  },
-  {
-    id: "trees",
-    number: "10",
-    label: "THE TREES REMAIN",
-    title: "The Trees Remain",
-    body: [
-      "The deodar cedars of Christmas Tree Lane survived the Eaton Fire of January 2025. Their bark was thick. They had been well-established for a hundred and forty years. The head of the Christmas Tree Lane Association simply stated: \"The trees didn't burn and it's not clear why.\"",
-      "The mansion they were planted for was never built. The workers who planted them were never recorded. The community that lived beneath them for half a century has been displaced. But the trees are still there — standing, perhaps, as their own kind of silent archive: carrying the memory of a dream that was never completed, holding the labor of people whose names we do not know, rooted in a landscape that outlasts every dream imposed upon it.",
-    ],
-    archiveNote: "[Field note, January 2025] Post-fire visit. The street was passable. The trees were there.",
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [
-      {
-        title: "Christmas Tree Lane Post Fire",
-        authorOrPhotographer: "Chris Pizzello",
-        date: "2025",
-        collection: null,
-        institution: "Associated Press",
-      },
-      {
-        title: "Altadena Sign",
-        authorOrPhotographer: null,
-        date: "c. 1939",
-        collection: "The Herald-Examiner Collection",
-        institution: "Los Angeles Public Library",
-      },
-    ],
-    sideThreadAfter: "fire-landscape",
-  },
-  {
-    id: "invitation",
-    number: "11",
-    label: "AN INVITATION",
-    title: "Our Own Archive, and Yours to Come",
-    body: [
-      "Our archive is incomplete, unfinished, and biased — we are not historians or professionals, and this project began, honestly, as a set of personal obsessions that kept pulling us in unexpected directions. What we found in local archives and digital collections was exciting precisely because it was open-ended: archive research is not a discipline reserved for specialists. It is an inquiry available to anyone with curiosity and patience, and it never really ends.",
-      "Many of our questions remain unanswered. Some may have no answers left. But some might — and for those, we might need you.",
-      "Your question is as valid as ours was. Start somewhere small, and follow what nags at you.",
-    ],
-    archiveNote: null,
-    researcherNote: null,
-    researcherName: null,
-    images: [],
-    archives: [],
-    sideThreadAfter: null,
-  },
+export type StoryItem =
+  | { kind: "chapter"; data: Chapter }
+  | { kind: "portal"; slug: string };
+
+// ── Chapters ─────────────────────────────────────────────────────────────────
+
+const thesis: Chapter = {
+  id: "thesis",
+  chapterLabel: "",
+  title: "Thesis",
+  theme: "light",
+  beats: [
+    {
+      id: "thesis-1",
+      type: "quote",
+      align: "center",
+      headline: "The trees were remembered.\nThe workers were not.",
+    },
+    {
+      id: "thesis-2",
+      type: "text",
+      align: "center",
+      body: "We entered the archive through a street lined with surviving deodars. We left with a set of questions about land, labor, memory, and the people the archive barely recorded.",
+    },
+    {
+      id: "thesis-3",
+      type: "text",
+      align: "center",
+      label: "00 — Ten Weeks of Archives",
+      body: "A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.\nEvan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres",
+    },
+  ],
+};
+
+const ctl: Chapter = {
+  id: "christmas-tree-lane",
+  chapterLabel: "01 — Christmas Tree Lane",
+  title: "Christmas Tree Lane",
+  theme: "dark-sticky",
+  image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
+  imageAlt: "Christmas Tree Lane — Santa Rosa Avenue looking north",
+  imageCredit: "Security Pacific National Bank Collection — Los Angeles Public Library",
+  overlayOpacity: 0.5,
+  beats: [
+    {
+      id: "ctl-1",
+      type: "text",
+      align: "left",
+      label: "01 — Christmas Tree Lane",
+      headline: "We came to this project through a street of trees.",
+      body: "Santa Rosa Avenue in Altadena, California. One-half mile of deodar cedars. 135 years old.",
+    },
+    {
+      id: "ctl-2",
+      type: "text",
+      align: "left",
+      body: "In January 2025, the Eaton Fire burned through this neighborhood. When we drove up the avenue ten days later, the deodars were still standing.",
+    },
+    {
+      id: "ctl-3",
+      type: "quote",
+      align: "left",
+      headline: "The head of the Christmas Tree Lane Association said simply: \"The trees didn't burn and it's not clear why.\"",
+    },
+    {
+      id: "ctl-4",
+      type: "text",
+      align: "left",
+      body: "That small, stubborn fact — a street of old trees surviving a catastrophic fire, unexplained — was the beginning of our research.",
+    },
+    {
+      id: "ctl-5",
+      type: "archive",
+      archiveStatus: "partial",
+      archiveNote:
+        "The deodars were planted in 1885, according to documents in the Altadena Historical Society archive. The document names one foreman. It refers to the laborers only as being \"of Chinese and Spanish descent.\" No individual worker is named.",
+    },
+    {
+      id: "ctl-6",
+      type: "quote",
+      align: "center",
+      headline: "The trees were photographed,\ncelebrated, and remembered.\nThe people who planted them\nwere not.",
+    },
+  ],
+};
+
+const deodar: Chapter = {
+  id: "deodar",
+  chapterLabel: "02 — A Tree From the Himalaya",
+  title: "A Tree From the Himalaya",
+  theme: "dark-sticky",
+  image: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
+  imageAlt: "Botanical illustration of deodar trees in the Himalaya, 1864",
+  imageCredit: "Frederick William Alexander de Fabeck — Bengal Rare Books Society of India — 1864",
+  overlayOpacity: 0.45,
+  beats: [
+    {
+      id: "deodar-1",
+      type: "text",
+      align: "left",
+      label: "02 — A Tree From the Himalaya",
+      headline: "Cedrus deodara.",
+      body: "The name is Sanskrit: deva-dāru — wood of the gods. The tree is native to the western Himalaya, from Afghanistan through Pakistan and northern India.",
+    },
+    {
+      id: "deodar-2",
+      type: "text",
+      align: "left",
+      body: "European botanists arrived in the Himalayas in the early nineteenth century and found a tree already named, already sacred, already known. They gave it a Latin classification and preserved the original word inside it — and all its poetry.",
+    },
+    {
+      id: "deodar-3",
+      type: "text",
+      align: "left",
+      body: "British botanists brought specimens to England in 1822. From there it traveled through the empire's botanical networks — to gardens, parks, and estates across the world. It became fashionable in European landscaping before it became an Altadena landmark.",
+    },
+    {
+      id: "deodar-4",
+      type: "archive",
+      archiveStatus: "confirmed",
+      archiveNote:
+        "USDA seed distribution records document the transfer of Cedrus deodara through federal horticultural networks in the 1880s. The same network moved seeds and seedlings across the continent, facilitating settler-colonial agricultural transformation.",
+    },
+    {
+      id: "deodar-5",
+      type: "text",
+      align: "left",
+      body: "How it eventually arrived on a street in Altadena is a story about projection, capital, and labor — and about how a tree can carry histories that no single archive holds entirely.",
+    },
+  ],
+};
+
+const imagined: Chapter = {
+  id: "imagined-landscape",
+  chapterLabel: "03 — An Imagined Landscape From Italy",
+  title: "An Imagined Landscape From Italy",
+  theme: "light",
+  beats: [
+    {
+      id: "imagined-1",
+      type: "text",
+      align: "left",
+      label: "03 — An Imagined Landscape",
+      headline: "Sometime in the early 1880s, a California real estate developer named John P. Woodbury traveled to Italy.",
+      body: "He encountered deodar cedars in a park — transplanted from the Himalaya into a Mediterranean garden — and saw something else entirely: a California boulevard.",
+    },
+    {
+      id: "imagined-2",
+      type: "archive",
+      archiveStatus: "ghost",
+      archiveNote:
+        "The exact park where Woodbury encountered deodars is not recorded in any archive we consulted. This small lacuna — one imagination, one tree, one moment — stands at the origin of the entire story.",
+    },
+    {
+      id: "imagined-3",
+      type: "text",
+      align: "left",
+      body: "Facing those trees from the Himalayas, transplanted into an Italian garden, Woodbury saw a grand driveway, a mansion at the end of it, an approach worthy of his California ambitions. He wrote to his brother Frederick. He had a vision to transpose.",
+    },
+    {
+      id: "imagined-4",
+      type: "quote",
+      align: "left",
+      headline: "This gesture — imagining an elsewhere onto a landscape already inhabited — runs through Altadena's history.",
+    },
+    {
+      id: "imagined-5",
+      type: "text",
+      align: "left",
+      body: "Zane Grey imagined Altadena as a frontier proving ground. Octavia Butler imagined it as the last surviving neighborhood. Real estate developers imagined it as Italian hillside or Swiss Alps. Each imagination required labor that the imagined landscape didn't include.",
+    },
+  ],
+};
+
+const seeds: Chapter = {
+  id: "seeds-1883",
+  chapterLabel: "04 — The Seeds, 1883",
+  title: "The Seeds, 1883",
+  theme: "light",
+  beats: [
+    {
+      id: "seeds-1",
+      type: "text",
+      align: "left",
+      label: "04 — The Seeds, 1883",
+      headline: "In 1883, Frederick Woodbury ordered deodar seedlings through the USDA.",
+      body: "The paperwork exists. The correspondence exists. The seeds were ordered, shipped, germinated, and grown into seedlings over two years.",
+    },
+    {
+      id: "seeds-2",
+      type: "archive",
+      archiveStatus: "confirmed",
+      archiveNote:
+        "USDA seed distribution correspondence documented. Frederick Woodbury's house on Madison Avenue, Altadena. Order confirmed via Altadena Historical Society records.",
+    },
+    {
+      id: "seeds-3",
+      type: "text",
+      align: "left",
+      body: "The seeds traveled through a federal network designed to facilitate something very specific: the transformation of land into productive American property. The USDA's horticultural programs were instruments of settler colonialism — tools for reshaping a landscape according to what it could be made to produce.",
+    },
+    {
+      id: "seeds-4",
+      type: "text",
+      align: "left",
+      body: "The seeds arrived in Altadena. Two years of germination and tending. Seedlings. Then, in 1885, planting.",
+    },
+  ],
+};
+
+const planting: Chapter = {
+  id: "planting-1885",
+  chapterLabel: "05 — The Planting, 1885",
+  title: "The Planting, 1885",
+  theme: "dark-sticky",
+  image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
+  imageAlt: "Christmas Tree Lane, 1953",
+  imageCredit: "USC Libraries — 1953",
+  overlayOpacity: 0.62,
+  beats: [
+    {
+      id: "planting-1",
+      type: "text",
+      align: "left",
+      label: "05 — The Planting, 1885",
+      headline: "In 1885, seedlings were planted along Santa Rosa Avenue.",
+      body: "One hundred and thirty-five deodar cedars. Half a mile of trees.",
+    },
+    {
+      id: "planting-2",
+      type: "text",
+      align: "left",
+      body: "The foreman's name was Thomas Hoag.\nThe landowners were named.\nThe property was documented, deed by deed.",
+    },
+    {
+      id: "planting-3",
+      type: "archive",
+      archiveStatus: "partial",
+      archiveNote:
+        "The laborers were described only as being \"of Chinese and Spanish descent.\" The phrase appears in one document. No individual worker is named in any archive we consulted.",
+    },
+    {
+      id: "planting-4",
+      type: "text",
+      align: "left",
+      body: "No names.\nNo photographs.\nNo wage records.\nNo full account.",
+    },
+    {
+      id: "planting-5",
+      type: "text",
+      align: "left",
+      body: "Chinese laborers were documented throughout the San Gabriel foothills in the 1880s — in census records, newspaper accounts, ranch correspondence. We know they were present in this landscape. We cannot name the individuals who planted these specific trees.",
+    },
+    {
+      id: "planting-6",
+      type: "quote",
+      align: "center",
+      headline: "The archive stops there.",
+    },
+  ],
+};
+
+const mansion: Chapter = {
+  id: "mansion",
+  chapterLabel: "06 — The Mansion That Was Never Built",
+  title: "The Mansion That Was Never Built",
+  theme: "light",
+  beats: [
+    {
+      id: "mansion-1",
+      type: "text",
+      align: "left",
+      label: "06 — The Mansion",
+      headline: "Frederick Woodbury acquired 600 acres of foothill land along what is now Santa Rosa Avenue.",
+      body: "The plan was a grand mansion at the northern end — the terminal point of the deodar avenue, which was, in his vision, a driveway at a vast scale.",
+    },
+    {
+      id: "mansion-2",
+      type: "archive",
+      archiveStatus: "ghost",
+      archiveNote:
+        "No plans, drawings, or correspondence about the planned mansion have been located in any archive. The vision left no trace except the trees.",
+    },
+    {
+      id: "mansion-3",
+      type: "text",
+      align: "left",
+      body: "The mansion was never built. Woodbury's real estate ambitions didn't survive the economic downturns of the 1890s. The driveway became a public street. The street became a tradition. The tradition is still there, a century and a half later — outlasting the plan that produced it.",
+    },
+  ],
+};
+
+const archiveChapter: Chapter = {
+  id: "archive-keeps-erases",
+  chapterLabel: "07 — What the Archive Keeps and Erases",
+  title: "What the Archive Keeps and Erases",
+  theme: "light",
+  beats: [
+    {
+      id: "archive-1",
+      type: "text",
+      align: "left",
+      label: "07 — What the Archive Keeps",
+      body: "The archive of Christmas Tree Lane is rich. Postcards, newspaper photographs, family pictures from holiday light displays, real estate promotional materials, civic celebration records, ceremony documentation stretching across 140 years.",
+    },
+    {
+      id: "archive-2",
+      type: "text",
+      align: "left",
+      body: "The archive does not include the laborers who planted the trees. Not their names. Not their photographs. Not their wages. Not any account of their experience of the work.",
+    },
+    {
+      id: "archive-3",
+      type: "quote",
+      align: "center",
+      headline: "The archive did not set out to erase anyone.\nIt simply recorded what it considered worth keeping.",
+    },
+    {
+      id: "archive-4",
+      type: "text",
+      align: "left",
+      body: "That decision — made a hundred and forty years ago, in the ordinary acts of documentation and non-documentation — is still the shape of the silence we encountered. The record-keeping was thorough about property. It was indifferent to labor.",
+    },
+    {
+      id: "archive-5",
+      type: "researcher",
+      researcherName: "Hugo",
+      body: "I was surprised about how a large part of the Altadena Historical Society's archive was about land and ownership. There are plenty of pictures of the ranches, their owners and families — nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.",
+    },
+  ],
+};
+
+const sphinx: Chapter = {
+  id: "sphinx-ranch",
+  chapterLabel: "08 — The Sphinx Ranch Journals",
+  title: "The Sphinx Ranch Journals",
+  theme: "light",
+  beats: [
+    {
+      id: "sphinx-1",
+      type: "text",
+      align: "left",
+      label: "08 — The Sphinx Ranch Journals",
+      headline: "At the Huntington Library, the Sphinx Ranch journals run from 1878 to 1883.",
+      body: "They belong to the collection of Benjamin Eaton — whose name now marks the fire that burned through Altadena in January 2025.",
+    },
+    {
+      id: "sphinx-2",
+      type: "text",
+      align: "left",
+      body: "The journals are meticulous. Weather conditions daily. Rainfall amounts. Harvest yields. Equipment purchases. Water usage. Visitors' names. Livestock conditions. Inventories of tools.",
+    },
+    {
+      id: "sphinx-3",
+      type: "quote",
+      align: "left",
+      headline: "They do not record labor.",
+    },
+    {
+      id: "sphinx-4",
+      type: "archive",
+      archiveStatus: "partial",
+      archiveNote:
+        "Sphinx Ranch journals, 1878–1883, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations but name no workers.",
+    },
+    {
+      id: "sphinx-5",
+      type: "text",
+      align: "left",
+      body: "The absence is consistent. The journals record everything the owner considered worth recording. Labor was not among those things. We came hoping for a name. We found a picture of how the archive works instead.",
+    },
+  ],
+};
+
+const closest: Chapter = {
+  id: "closest-images",
+  chapterLabel: "09 — The Closest Images We Found",
+  title: "The Closest Images We Found",
+  theme: "dark-sticky",
+  image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
+  imageAlt: "Christmas Tree Lane looking north toward the San Gabriel Mountains",
+  imageCredit: "Security Pacific National Bank Collection — Los Angeles Public Library",
+  overlayOpacity: 0.68,
+  beats: [
+    {
+      id: "closest-1",
+      type: "text",
+      align: "left",
+      label: "09 — The Closest Images We Found",
+      headline: "We did not find photographs of the workers who planted the deodars.",
+      body: "No such photographs appear to exist in any archive we consulted.",
+    },
+    {
+      id: "closest-2",
+      type: "text",
+      align: "left",
+      body: "We looked for the closest images we could find. Chinese agricultural laborers in the San Gabriel foothills, around 1885. Grape picking at foothill ranches. Photographs from roughly the same period, the same region, the same kind of work.",
+    },
+    {
+      id: "closest-3",
+      type: "archive",
+      archiveStatus: "partial",
+      archiveNote:
+        "These photographs show Chinese agricultural laborers in the San Gabriel foothills, c. 1885. No direct connection to Christmas Tree Lane confirmed. They document presence, not this specific event.",
+    },
+    {
+      id: "closest-4",
+      type: "quote",
+      align: "center",
+      headline: "We looked for the closest images we could find.\nWe wanted to see.\nWe could not.\nWe found something near to the thing instead.",
+    },
+  ],
+};
+
+const trees: Chapter = {
+  id: "trees-remain",
+  chapterLabel: "10 — The Trees Remain",
+  title: "The Trees Remain",
+  theme: "dark-sticky",
+  image: "/images/christmas-tree-lane/ctl-usc-1931.webp",
+  imageAlt: "Christmas Tree Lane, 1931",
+  imageCredit: "USC Libraries — 1931",
+  overlayOpacity: 0.42,
+  beats: [
+    {
+      id: "trees-1",
+      type: "quote",
+      align: "center",
+      label: "10 — The Trees Remain",
+      headline: "The trees remain.",
+    },
+    {
+      id: "trees-2",
+      type: "text",
+      align: "left",
+      body: "They survived the Eaton Fire of January 2025. We drove up Santa Rosa Avenue ten days after. The street was passable. The structures around it were in various states of ruin. The deodars were there.",
+    },
+    {
+      id: "trees-3",
+      type: "archive",
+      archiveStatus: "field-note",
+      archiveNote:
+        "Field note, January 2025. Post-fire visit. The canopy was largely intact. The head of the Christmas Tree Lane Association said the trees hadn't burned and it wasn't clear why.",
+    },
+    {
+      id: "trees-4",
+      type: "text",
+      align: "left",
+      body: "Cedrus deodara evolved in a landscape with periodic fire. Its thick bark and deep roots are adapted to outlast surface fires. The tree was selected from one fire-ecology and planted into another — without anyone planning it, the adaptation traveled with the tree.",
+    },
+    {
+      id: "trees-5",
+      type: "text",
+      align: "left",
+      body: "The trees hold a different kind of archive. Their rings record droughts, wet years, cold snaps — 140 years of the San Gabriel foothill climate, preserved without anyone deciding what to keep. No one selected which years mattered.",
+    },
+  ],
+};
+
+const outro: Chapter = {
+  id: "our-archive",
+  chapterLabel: "11 — Our Archive, and Yours to Come",
+  title: "Our Archive, and Yours to Come",
+  theme: "light",
+  beats: [
+    {
+      id: "outro-1",
+      type: "text",
+      align: "center",
+      label: "11 — Our Archive",
+      headline: "Many of our questions remain unanswered.",
+      body: "Some may have no answers left. Some might — and for those, we might need you.",
+    },
+    {
+      id: "outro-2",
+      type: "text",
+      align: "center",
+      body: "If you have photographs, letters, or memories of the Chinese or Spanish labor communities of the San Gabriel foothills in the 1880s, they matter.\n\nIf you have documents about the Black community of Altadena, they matter.\n\nIf you have anything that belongs in this archive and isn't yet there, we want to hear from you.",
+    },
+    {
+      id: "outro-3",
+      type: "quote",
+      align: "center",
+      headline: "Your question is as valid as ours was.\nStart somewhere small, and follow what nags at you.",
+    },
+  ],
+};
+
+// ── Story sequence ────────────────────────────────────────────────────────────
+
+export const storyItems: StoryItem[] = [
+  { kind: "chapter", data: thesis },
+  { kind: "chapter", data: ctl },
+  { kind: "chapter", data: deodar },
+  { kind: "portal", slug: "the-mountains" },
+  { kind: "portal", slug: "plants-that-were-there-first" },
+  { kind: "chapter", data: imagined },
+  { kind: "portal", slug: "imagined-altadenas" },
+  { kind: "chapter", data: seeds },
+  { kind: "portal", slug: "land-and-claims" },
+  { kind: "chapter", data: planting },
+  { kind: "chapter", data: mansion },
+  { kind: "chapter", data: archiveChapter },
+  { kind: "portal", slug: "black-community-archive-silence" },
+  { kind: "chapter", data: sphinx },
+  { kind: "chapter", data: closest },
+  { kind: "chapter", data: trees },
+  { kind: "portal", slug: "fire-water-foothills" },
+  { kind: "chapter", data: outro },
+  { kind: "portal", slug: "archive-process" },
 ];

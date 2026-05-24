@@ -1,7 +1,7 @@
 import { Link } from "wouter";
-import { essays } from "../data/essays";
+import { subthreads } from "../data/subthreads";
 
-export default function EssaysIndexPage() {
+export default function SubthreadsIndexPage() {
   return (
     <div style={{ minHeight: "100svh", background: "hsl(40 30% 94%)" }}>
       {/* Mini header */}
@@ -27,7 +27,6 @@ export default function EssaysIndexPage() {
               fontSize: "0.88rem",
               fontStyle: "italic",
               color: "hsl(30 10% 22%)",
-              textDecoration: "none",
               cursor: "pointer",
             }}
           >
@@ -42,11 +41,10 @@ export default function EssaysIndexPage() {
               letterSpacing: "0.1em",
               textTransform: "uppercase",
               color: "hsl(0 55% 42%)",
-              textDecoration: "none",
               cursor: "pointer",
             }}
           >
-            ← Main Story
+            ← Main Thread
           </span>
         </Link>
       </div>
@@ -56,7 +54,8 @@ export default function EssaysIndexPage() {
         style={{
           maxWidth: "880px",
           margin: "0 auto",
-          padding: "clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 3rem) clamp(2rem, 4vw, 3rem)",
+          padding:
+            "clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 3rem) clamp(2rem, 4vw, 3rem)",
           borderBottom: "1px solid hsl(30 10% 82%)",
         }}
       >
@@ -70,7 +69,7 @@ export default function EssaysIndexPage() {
             marginBottom: "1.2rem",
           }}
         >
-          Handling the Record — Essays
+          Handling the Record — Subthreads
         </p>
         <h1
           style={{
@@ -94,11 +93,13 @@ export default function EssaysIndexPage() {
             maxWidth: "560px",
           }}
         >
-          The main story carries the central argument. These essays pull deeper threads — land, imagination, silence, fire, labor, and what it feels like to search an archive.
+          The main thread carries the central argument. These subthreads pull
+          deeper — land, imagination, silence, fire, ecology, and what it feels
+          like to search an archive.
         </p>
       </div>
 
-      {/* Essay list */}
+      {/* Subthread list */}
       <div
         style={{
           maxWidth: "880px",
@@ -106,8 +107,8 @@ export default function EssaysIndexPage() {
           padding: "0 clamp(1.5rem, 5vw, 3rem)",
         }}
       >
-        {essays.map((essay, i) => (
-          <Link key={essay.id} href={`/essays/${essay.slug}`}>
+        {subthreads.map((subthread, i) => (
+          <Link key={subthread.id} href={`/subthreads/${subthread.slug}`}>
             <div
               style={{
                 display: "flex",
@@ -119,13 +120,13 @@ export default function EssaysIndexPage() {
               }}
             >
               {/* Thumbnail */}
-              {essay.openingImage && (
+              {subthread.openingImage && (
                 <div
                   style={{
                     flexShrink: 0,
                     width: "clamp(80px, 14vw, 140px)",
                     aspectRatio: "3/4",
-                    backgroundImage: `url('${essay.openingImage}')`,
+                    backgroundImage: `url('${subthread.openingImage}')`,
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                     filter: "grayscale(15%)",
@@ -145,11 +146,12 @@ export default function EssaysIndexPage() {
                     marginBottom: "0.5rem",
                   }}
                 >
-                  {essay.threadLabel}
+                  {subthread.threadLabel}
                 </p>
                 <h2
                   style={{
-                    fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                    fontFamily:
+                      "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
                     fontSize: "clamp(1.5rem, 3.5vw, 2.8rem)",
                     fontWeight: 300,
                     lineHeight: 1.1,
@@ -158,9 +160,9 @@ export default function EssaysIndexPage() {
                     marginBottom: "0.75rem",
                   }}
                 >
-                  {essay.title}
+                  {subthread.title}
                 </h2>
-                {essay.subtitle && (
+                {subthread.subtitle && (
                   <p
                     style={{
                       fontFamily: "'Playfair Display', Georgia, serif",
@@ -171,7 +173,7 @@ export default function EssaysIndexPage() {
                       marginBottom: "0.75rem",
                     }}
                   >
-                    {essay.subtitle}
+                    {subthread.subtitle}
                   </p>
                 )}
                 <p
@@ -183,7 +185,7 @@ export default function EssaysIndexPage() {
                     maxWidth: "480px",
                   }}
                 >
-                  {essay.summary}
+                  {subthread.summary}
                 </p>
                 <p
                   style={{
@@ -195,7 +197,7 @@ export default function EssaysIndexPage() {
                     marginTop: "1.2rem",
                   }}
                 >
-                  Read essay →
+                  Enter subthread →
                 </p>
               </div>
 
@@ -218,7 +220,6 @@ export default function EssaysIndexPage() {
         ))}
       </div>
 
-      {/* Footer space */}
       <div style={{ height: "clamp(3rem, 6svh, 5rem)" }} />
     </div>
   );

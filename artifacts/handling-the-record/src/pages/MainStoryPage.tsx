@@ -1,77 +1,91 @@
+import { useEffect } from "react";
 import HeroSection from "../components/HeroSection";
-import ScrollyScene from "../components/ScrollyScene";
-import EssayPortal from "../components/EssayPortal";
+import StickyChapter from "../components/StickyChapter";
+import LightChapter from "../components/LightChapter";
+import SubthreadPortal from "../components/SubthreadPortal";
 import SourcesSection from "../components/SourcesSection";
 import ContributeSection from "../components/ContributeSection";
 import AboutSection from "../components/AboutSection";
-import { storyScenes } from "../data/scrollyScenes";
-import { essays } from "../data/essays";
+import { storyItems } from "../data/chapters";
+import { subthreads } from "../data/subthreads";
 
 export default function MainStoryPage() {
-  const essayMap = Object.fromEntries(essays.map((e) => [e.slug, e]));
+  const subthreadMap = Object.fromEntries(subthreads.map((s) => [s.slug, s]));
+
+  // Restore scroll position when returning from a subthread
+  useEffect(() => {
+    const y = sessionStorage.getItem("mainScrollY");
+    if (y) {
+      sessionStorage.removeItem("mainScrollY");
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: Number(y), behavior: "auto" });
+      });
+    }
+  }, []);
 
   return (
-    <div style={{ background: "hsl(40 30% 94%)" }}>
-      {/* ── Story scroll container ── */}
-      <div
-        id="story-scroll"
+    <div
+      id="main-story"
+      style={{ background: "hsl(40 30% 94%)" }}
+    >
+      {/* Hero — full viewport, scroll past naturally */}
+      <HeroSection />
+
+      {/* Story chapters + subthread portals */}
+      {storyItems.map((item) => {
+        if (item.kind === "chapter") {
+          if (item.data.theme === "dark-sticky") {
+            return <StickyChapter key={item.data.id} chapter={item.data} />;
+          }
+          return <LightChapter key={item.data.id} chapter={item.data} />;
+        }
+
+        if (item.kind === "portal") {
+          const subthread = subthreadMap[item.slug];
+          if (!subthread) return null;
+          return (
+            <SubthreadPortal
+              key={item.slug}
+              slug={item.slug}
+              subthread={subthread}
+            />
+          );
+        }
+
+        return null;
+      })}
+
+      {/* Appendix sections */}
+      <div id="sources">
+        <SourcesSection />
+      </div>
+      <div id="contribute">
+        <ContributeSection />
+      </div>
+      <div id="about">
+        <AboutSection />
+      </div>
+
+      <footer
         style={{
-          height: "100svh",
-          overflowY: "scroll",
-          overflowX: "hidden",
-          scrollSnapType: "y mandatory",
-          scrollBehavior: "smooth",
-          scrollbarWidth: "none",
+          borderTop: "1px solid hsl(30 10% 82%)",
+          padding: "2rem 0",
+          textAlign: "center",
+          background: "hsl(40 25% 93%)",
         }}
       >
-        {/* Hero — first snap point */}
-        <HeroSection />
-
-        {/* Story scenes + essay portals */}
-        {storyScenes.map((scene) => {
-          if (
-            scene.type === "portal" &&
-            scene.essaySlug &&
-            essayMap[scene.essaySlug]
-          ) {
-            return (
-              <EssayPortal
-                key={scene.id}
-                essay={essayMap[scene.essaySlug]}
-              />
-            );
-          }
-          return <ScrollyScene key={scene.id} scene={scene} />;
-        })}
-      </div>
-
-      {/* ── Appendix — normal scroll below story ── */}
-      <div style={{ background: "hsl(40 30% 94%)" }}>
-        <SourcesSection />
-        <ContributeSection />
-        <AboutSection />
-
-        <footer
+        <p
           style={{
-            borderTop: "1px solid hsl(30 10% 82%)",
-            padding: "2rem 0",
-            textAlign: "center",
-            background: "hsl(40 25% 93%)",
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.65rem",
+            color: "hsl(30 10% 52%)",
+            letterSpacing: "0.08em",
           }}
         >
-          <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.65rem",
-              color: "hsl(30 10% 52%)",
-              letterSpacing: "0.08em",
-            }}
-          >
-            Handling the Record &nbsp;—&nbsp; UCLA Urban Humanities &nbsp;—&nbsp;{" "}
-            {new Date().getFullYear()}
-          </p>
-        </footer>
-      </div>
+          Handling the Record &nbsp;—&nbsp; UCLA Urban Humanities &nbsp;—&nbsp;{" "}
+          {new Date().getFullYear()}
+        </p>
+      </footer>
     </div>
   );
 }

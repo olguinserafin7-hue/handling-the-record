@@ -6,8 +6,6 @@ export default function HeroSection() {
       id="story"
       style={{
         height: "100svh",
-        scrollSnapAlign: "start",
-        scrollSnapStop: "always",
         position: "relative",
         width: "100%",
         display: "flex",

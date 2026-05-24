@@ -1,8 +1,8 @@
 import { Router, Route, Switch } from "wouter";
 import Nav from "./components/Nav";
 import MainStoryPage from "./pages/MainStoryPage";
-import EssaysIndexPage from "./pages/EssaysIndexPage";
-import EssayPage from "./pages/EssayPage";
+import SubthreadsIndexPage from "./pages/SubthreadsIndexPage";
+import SubthreadPage from "./pages/SubthreadPage";
 
 function App() {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -12,8 +12,8 @@ function App() {
       <Nav />
       <Switch>
         <Route path="/" component={MainStoryPage} />
-        <Route path="/essays" component={EssaysIndexPage} />
-        <Route path="/essays/:slug" component={EssayPage} />
+        <Route path="/subthreads" component={SubthreadsIndexPage} />
+        <Route path="/subthreads/:slug" component={SubthreadPage} />
       </Switch>
     </Router>
   );

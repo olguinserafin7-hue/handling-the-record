@@ -1,15 +1,15 @@
 import { Link, useRoute } from "wouter";
-import { essays } from "../data/essays";
-import type { EssaySection } from "../data/essays";
+import { subthreads } from "../data/subthreads";
+import type { SubthreadSection } from "../data/subthreads";
 
 const ARCHIVE_BADGE = {
-  ghost:        { label: "[Ghost]",         color: "hsl(0 40% 55%)" },
+  ghost:        { label: "[Ghost]",         color: "hsl(0 40% 48%)" },
   confirmed:    { label: "[Confirmed]",     color: "hsl(140 32% 42%)" },
   partial:      { label: "[Partial Trace]", color: "hsl(35 55% 45%)" },
-  "field-note": { label: "[Field Note]",   color: "hsl(210 28% 55%)" },
+  "field-note": { label: "[Field Note]",   color: "hsl(210 28% 52%)" },
 };
 
-function Section({ section }: { section: EssaySection }) {
+function Section({ section }: { section: SubthreadSection }) {
   const col: React.CSSProperties = {
     maxWidth: "680px",
     margin: "0 auto",
@@ -30,7 +30,12 @@ function Section({ section }: { section: EssaySection }) {
               marginTop: i > 0 ? "1.4rem" : 0,
             }}
           >
-            {para}
+            {para.split("\n").map((line, li, arr) => (
+              <span key={li}>
+                {line}
+                {li < arr.length - 1 && <br />}
+              </span>
+            ))}
           </p>
         ))}
       </div>
@@ -50,7 +55,7 @@ function Section({ section }: { section: EssaySection }) {
         <blockquote
           style={{
             fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(1.5rem, 3.5vw, 2.8rem)",
+            fontSize: "clamp(1.4rem, 3.2vw, 2.6rem)",
             fontWeight: 300,
             fontStyle: "italic",
             lineHeight: 1.25,
@@ -73,47 +78,6 @@ function Section({ section }: { section: EssaySection }) {
             }}
           >
             — {section.attribution}
-          </p>
-        )}
-      </div>
-    );
-  }
-
-  if (section.type === "image") {
-    return (
-      <div
-        style={{
-          maxWidth: "880px",
-          margin: "clamp(2rem, 4svh, 3.5rem) auto",
-          padding: "0 clamp(1.5rem, 5vw, 3rem)",
-        }}
-      >
-        {section.imagePath && (
-          <img
-            src={section.imagePath}
-            alt={section.imageCaption ?? ""}
-            style={{
-              width: "100%",
-              display: "block",
-              filter: "grayscale(8%)",
-            }}
-          />
-        )}
-        {(section.imageCaption || section.imageAuthor || section.imageDate || section.imageInstitution) && (
-          <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.62rem",
-              color: "hsl(30 10% 48%)",
-              lineHeight: 1.55,
-              marginTop: "0.6rem",
-              fontStyle: "italic",
-            }}
-          >
-            {section.imageAuthor && <span>{section.imageAuthor} — </span>}
-            {section.imageCaption && <span>{section.imageCaption}</span>}
-            {section.imageDate && <span> — {section.imageDate}</span>}
-            {section.imageInstitution && <span> — {section.imageInstitution}</span>}
           </p>
         )}
       </div>
@@ -172,7 +136,7 @@ function Section({ section }: { section: EssaySection }) {
             marginBottom: "0.7rem",
           }}
         >
-          {section.researcherName}'s note
+          {section.researcherName}&apos;s note
         </p>
         <div
           style={{
@@ -204,12 +168,12 @@ function Section({ section }: { section: EssaySection }) {
   return null;
 }
 
-export default function EssayPage() {
-  const [, params] = useRoute("/essays/:slug");
+export default function SubthreadPage() {
+  const [, params] = useRoute("/subthreads/:slug");
   const slug = params?.slug ?? "";
-  const essay = essays.find((e) => e.slug === slug);
+  const subthread = subthreads.find((s) => s.slug === slug);
 
-  if (!essay) {
+  if (!subthread) {
     return (
       <div
         style={{
@@ -230,9 +194,9 @@ export default function EssayPage() {
             color: "hsl(30 10% 28%)",
           }}
         >
-          Essay not found.
+          Subthread not found.
         </p>
-        <Link href="/essays">
+        <Link href="/subthreads">
           <span
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
@@ -243,7 +207,7 @@ export default function EssayPage() {
               cursor: "pointer",
             }}
           >
-            ← Back to Essays
+            ← Back to Subthreads
           </span>
         </Link>
       </div>
@@ -275,7 +239,6 @@ export default function EssayPage() {
               fontSize: "0.88rem",
               fontStyle: "italic",
               color: "hsl(30 10% 22%)",
-              textDecoration: "none",
               cursor: "pointer",
             }}
           >
@@ -290,23 +253,29 @@ export default function EssayPage() {
               letterSpacing: "0.1em",
               textTransform: "uppercase",
               color: "hsl(0 55% 42%)",
-              textDecoration: "none",
               cursor: "pointer",
             }}
           >
-            ← Main Story
+            ← Return to main thread
           </span>
         </Link>
       </div>
 
-      {/* Opening hero */}
-      {essay.openingImage && (
-        <div style={{ position: "relative", width: "100%", height: "60svh", overflow: "hidden" }}>
+      {/* Opening image */}
+      {subthread.openingImage && (
+        <div
+          style={{
+            position: "relative",
+            width: "100%",
+            height: "60svh",
+            overflow: "hidden",
+          }}
+        >
           <div
             style={{
               position: "absolute",
               inset: 0,
-              backgroundImage: `url('${essay.openingImage}')`,
+              backgroundImage: `url('${subthread.openingImage}')`,
               backgroundSize: "cover",
               backgroundPosition: "center",
               filter: "grayscale(12%)",
@@ -320,8 +289,9 @@ export default function EssayPage() {
                 "linear-gradient(to bottom, rgba(10,8,5,0.18) 0%, rgba(10,8,5,0.72) 100%)",
             }}
           />
-          {/* Opening image caption */}
-          {(essay.openingImageCaption || essay.openingImageAuthor || essay.openingImageInstitution) && (
+          {(subthread.openingImageCaption ||
+            subthread.openingImageAuthor ||
+            subthread.openingImageInstitution) && (
             <div
               style={{
                 position: "absolute",
@@ -338,13 +308,21 @@ export default function EssayPage() {
                   lineHeight: 1.5,
                 }}
               >
-                {essay.openingImageAuthor && <span>{essay.openingImageAuthor} — </span>}
-                {essay.openingImageCaption && <span style={{ fontStyle: "italic" }}>{essay.openingImageCaption}</span>}
-                {essay.openingImageDate && <span> — {essay.openingImageDate}</span>}
-                {essay.openingImageInstitution && (
+                {subthread.openingImageAuthor && (
+                  <span>{subthread.openingImageAuthor} — </span>
+                )}
+                {subthread.openingImageCaption && (
+                  <span style={{ fontStyle: "italic" }}>
+                    {subthread.openingImageCaption}
+                  </span>
+                )}
+                {subthread.openingImageDate && (
+                  <span> — {subthread.openingImageDate}</span>
+                )}
+                {subthread.openingImageInstitution && (
                   <>
                     <br />
-                    <span>{essay.openingImageInstitution}</span>
+                    <span>{subthread.openingImageInstitution}</span>
                   </>
                 )}
               </p>
@@ -353,12 +331,13 @@ export default function EssayPage() {
         </div>
       )}
 
-      {/* Essay header */}
+      {/* Subthread header */}
       <div
         style={{
           maxWidth: "680px",
           margin: "0 auto",
-          padding: "clamp(3rem, 5svh, 4.5rem) clamp(1.5rem, 5vw, 3rem) clamp(2rem, 3svh, 3rem)",
+          padding:
+            "clamp(3rem, 5svh, 4.5rem) clamp(1.5rem, 5vw, 3rem) clamp(2rem, 3svh, 3rem)",
           borderBottom: "1px solid hsl(30 10% 82%)",
         }}
       >
@@ -372,7 +351,7 @@ export default function EssayPage() {
             marginBottom: "1rem",
           }}
         >
-          {essay.threadLabel} — Handling the Record
+          {subthread.threadLabel} — Handling the Record
         </p>
         <h1
           style={{
@@ -383,12 +362,11 @@ export default function EssayPage() {
             letterSpacing: "-0.025em",
             color: "hsl(30 10% 10%)",
             marginBottom: "1.2rem",
-            whiteSpace: "pre-line",
           }}
         >
-          {essay.title}
+          {subthread.title}
         </h1>
-        {essay.subtitle && (
+        {subthread.subtitle && (
           <p
             style={{
               fontFamily: "'Playfair Display', Georgia, serif",
@@ -399,7 +377,7 @@ export default function EssayPage() {
               marginBottom: "1.2rem",
             }}
           >
-            {essay.subtitle}
+            {subthread.subtitle}
           </p>
         )}
         <p
@@ -410,28 +388,40 @@ export default function EssayPage() {
             lineHeight: 1.6,
           }}
         >
-          {essay.summary}
+          {subthread.summary}
         </p>
       </div>
 
       {/* Rule */}
-      <div style={{ maxWidth: "680px", margin: "0 auto", padding: "0 clamp(1.5rem, 5vw, 3rem)" }}>
-        <div style={{ height: "1px", background: "hsl(30 10% 82%)", margin: "clamp(2rem, 4svh, 3rem) 0" }} />
-      </div>
-
-      {/* Essay body sections */}
-      {essay.sections.map((section, i) => (
-        <Section key={i} section={section} />
-      ))}
-
-      {/* Return to story */}
       <div
         style={{
           maxWidth: "680px",
           margin: "0 auto",
-          padding: "clamp(3rem, 6svh, 5rem) clamp(1.5rem, 5vw, 3rem)",
+          padding: "0 clamp(1.5rem, 5vw, 3rem)",
+        }}
+      >
+        <div
+          style={{
+            height: "1px",
+            background: "hsl(30 10% 82%)",
+            margin: "clamp(2rem, 4svh, 3rem) 0",
+          }}
+        />
+      </div>
+
+      {/* Body sections */}
+      {subthread.sections.map((section, i) => (
+        <Section key={i} section={section} />
+      ))}
+
+      {/* Return to main thread */}
+      <div
+        style={{
+          maxWidth: "680px",
+          margin: "clamp(2rem, 5svh, 4rem) auto 0",
+          padding:
+            "clamp(3rem, 6svh, 5rem) clamp(1.5rem, 5vw, 3rem)",
           borderTop: "1px solid hsl(30 10% 82%)",
-          marginTop: "clamp(2rem, 5svh, 4rem)",
         }}
       >
         <Link href="/">
@@ -446,7 +436,7 @@ export default function EssayPage() {
                 marginBottom: "0.5rem",
               }}
             >
-              Return to main story
+              Return to main thread
             </p>
             <p
               style={{
@@ -468,6 +458,7 @@ export default function EssayPage() {
         style={{
           borderTop: "1px solid hsl(30 10% 82%)",
           padding: "1.5rem 0",
+          marginTop: "clamp(2rem, 4svh, 3rem)",
           textAlign: "center",
           background: "hsl(40 25% 93%)",
         }}
