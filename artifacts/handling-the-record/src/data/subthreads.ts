@@ -3,7 +3,8 @@ export type SubthreadSectionType =
   | "pull-quote"
   | "image"
   | "archive-note"
-  | "researcher";
+  | "researcher"
+  | "heading";
 
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
@@ -101,50 +102,115 @@ export const subthreads: Subthread[] = [
     id: "imagined-altadenas",
     slug: "imagined-altadenas",
     title: "Imagined Altadenas",
-    subtitle: "Fantasy, fiction, and the landscape that kept being projected onto.",
+    subtitle:
+      "From Woodbury's imported landscape fantasy to Zane Grey's Western myth, Octavia Butler's speculative futures, and Martine Syms's later invocations of Altadena, this thread follows how the place has been repeatedly written, projected, and reimagined.",
     threadLabel: "Subthread B",
     summary:
-      "Altadena has repeatedly been imagined from elsewhere: through real estate fantasy, Western myth, speculative fiction, and disaster futures.",
-    openingImage: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
-    openingImageCaption: "Botanical illustration of deodar trees in the Himalaya",
-    openingImageAuthor: "Frederick William Alexander de Fabeck",
-    openingImageDate: "1864",
-    openingImageInstitution: "Bengal Rare Books Society of India",
-    portalImage: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
+      "Altadena has repeatedly been imagined from elsewhere: through real estate fantasy, Western myth, speculative fiction, disaster futures, and Black futurity.",
+    openingImage: "/images/imagined-altadenas/zane-grey-house-altadena.jpg",
+    openingImageCaption:
+      "Home of Zane Grey at 280 East Mariposa Street, Altadena, California",
+    openingImageInstitution: "USC Libraries",
+    portalImage: "/images/imagined-altadenas/zane-grey-house-altadena.jpg",
     sections: [
       {
         type: "text",
         content:
-          "The Woodbury brothers were not the only people to project an imagined elsewhere onto the Altadena foothills. The landscape attracted a particular kind of settler imagination — one that arrived with a picture already formed and proceeded to impose it.\n\nJohn P. Woodbury traveled to Italy, saw deodar cedars in a park, and imagined a California boulevard. His brother Frederick ordered the seeds and planted them. Both men imagined something that was not yet there and worked to make it real.",
+          "Woodbury's deodar-lined driveway was one kind of imagined Altadena: a landscape imported through travel, botanical networks, and real estate speculation. But it was not the last. Across the twentieth and twenty-first centuries, Altadena continued to become a place through which writers projected myths, futures, and claims about the West.",
+      },
+      {
+        type: "heading",
+        content: "Zane Grey and the Western Imaginary",
       },
       {
         type: "text",
         content:
-          "In 1907, novelist Zane Grey moved to a Mediterranean Revival-style home a few streets away from Christmas Tree Lane. Grey is known for popularizing the Western genre through novels that mythologized the American frontier. He wrote many of his most popular novels while living in Altadena — crafting imaginaries of individuals changed by the West's lawlessness and challenging conditions. What Grey did not write about was the labor that sustained the landscape he admired.",
+          "In 1907, novelist Zane Grey moved to a Mediterranean Revival-style house at 280 East Mariposa Street, a few streets away from Christmas Tree Lane. Grey is known for popularizing the Western genre through novels that mythologized the American frontier: unsettled land, moral conflict, individualistic cowboys, and stereotyped Indigenous peoples.\n\nGrey was born in Ohio, later lived in Pennsylvania, and eventually moved to California. He is often quoted as having written, \"In Altadena, I have found those qualities that make life worth living.\" Searching for the source of this line led us to Thomas H. Pauly's 2005 biography, Zane Grey: His Life, His Adventures, His Women, which draws on unpublished journals, letters, and family-held materials.",
       },
       {
-        type: "pull-quote",
-        quote:
-          "In Altadena, I have found those qualities that make life worth living.",
-        attribution:
-          "Attributed to Zane Grey. Traced to Thomas H. Pauly, Zane Grey: His Life, His Adventures, His Women (2005). [Provenance note] We traced this quote to a 2005 biography. The exact original source has not been independently confirmed.",
+        type: "image",
+        imagePath: "/images/imagined-altadenas/zane-grey-portrait-1925.jpg",
+        imageCaption: "Zane Grey, author of Western novels",
+        imageDate: "1925",
+        imageInstitution: "Wikimedia Commons",
       },
       {
         type: "text",
         content:
-          "Author Octavia Butler also lived in Altadena — in a home she bought for herself and her mother. Her 1993 novel Parable of the Sower is set in a dystopian 2020s California devastated by climate change. The novel begins in Robledo — a fictional version of Altadena. Butler wrote most of the book while living here. Her Altadena is not Grey's Altadena. Where Grey saw a proving ground for American individualism, Butler imagined Altadena as the last community — a neighborhood that survives because its residents build trust across racial and economic lines in a collapsing world.",
+          "Grey's writing turned to the recent past to construct a mythic West. In this sense, his Altadena was not simply a place where he lived. It was a setting through which the West could be imagined, romanticized, and made into narrative.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/imagined-altadenas/zane-grey-lees-ferry-1907.jpg",
+        imageCaption:
+          "\"A dangerous crossing\" — frontispiece illustration, The Last of the Plainsmen, Zane Grey",
+        imageDate: "1908, 2nd ed. 1911",
+        imageInstitution: "The Huntington Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/imagined-altadenas/zane-grey-house-altadena.jpg",
+        imageCaption:
+          "Home of Zane Grey at 280 East Mariposa Street, Altadena, California",
+        imageInstitution: "USC Libraries",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/imagined-altadenas/zane-grey-estate-eaton-fire-2025.jpg",
+        imageCaption: "The Zane Grey estate after the Eaton Fire, January 2025",
+        imageInstitution: "Wikimedia Commons",
+      },
+      {
+        type: "heading",
+        content: "Octavia Butler and Speculative Altadena",
+      },
+      {
+        type: "text",
+        content:
+          "Altadena was also home to Octavia Butler, whose imaginaries moved in a very different direction. Butler's science fiction explored race, gender, power, survival, and Black futurity. In 1995, she became the first science fiction writer to receive a MacArthur Fellowship.\n\nButler bought a home in Altadena for herself and her mother, who had supported her through years of writing and work. Her 1993 novel Parable of the Sower is set in a dystopian 2020s California shaped by climate instability, economic collapse, and social fragmentation. The novel begins in Robledo, a fictional version of Altadena, and follows its characters north through a California landscape of highways, fire, fear, and community-building.",
+      },
+      {
+        type: "text",
+        content:
+          "In a way, Parable of the Sower was one beginning of this project. Before the academic quarter began, our cohort read the novel as a way to think about care, space, disaster, information, and survival.\n\nButler left her papers to The Huntington, an expansive library, museum, garden, and archive near Altadena. These materials include manuscripts, notecards, photographs, essays, and drafts. Spending time with these materials reveals another kind of archive: not only what a place was, but what futures could be imagined from it.",
       },
       {
         type: "archive-note",
         archiveStatus: "confirmed",
         archiveNote:
-          "Octavia Butler's papers at the Huntington Library, San Marino. Her collection includes unpublished manuscripts, notecards, photographs, and essays.",
+          "Octavia E. Butler papers, The Huntington Library, San Marino. Collection includes manuscripts, notecards, photographs, and unpublished drafts.",
+      },
+      {
+        type: "heading",
+        content: "Martine Syms and Later Futures",
+      },
+      {
+        type: "text",
+        content:
+          "Butler's influence can be traced in later works on disaster, community, and the environment, including Solitude by Martine Syms, who is also from Altadena. Syms's 2015 work ends with the protagonist, Junie, reading aloud to a group of community members, beginning with a nod to Altadena's \"qualities that make life worth living.\"",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/imagined-altadenas/martine-syms-zane-grey-quote.png",
+        imageCaption: "Passage from Martine Syms, Solitude, 2015",
+      },
+      {
+        type: "text",
+        content:
+          "If Grey's Altadena helped produce a mythic West, and Butler's Altadena helped generate speculative futures, Syms's work returns to the gaps between memory, place, and representation. Together, these figures show Altadena as a landscape repeatedly imagined through literature, race, futurity, and disaster.",
       },
       {
         type: "pull-quote",
         quote:
-          "Every imagined landscape requires labor. The labor required to build the Christmas Tree Lane of the real estate imagination was provided by workers the imagination did not include.",
-        attribution: "Project research note",
+          "Take a moment to read or visit Solitude. What threads here return to Butler's work? What futures does Syms imagine from Altadena?",
+        attribution: "Reader prompt",
+      },
+      {
+        type: "text",
+        content:
+          "This subthread does not leave the deodars behind. It returns to them differently. Woodbury's dream of an Italianate driveway was one imagined Altadena. Zane Grey, Octavia Butler, and Martine Syms reveal others. The question is not only what Altadena was, but who was allowed to imagine it, who was erased by those imaginaries, and what futures remain possible.",
       },
     ],
   },

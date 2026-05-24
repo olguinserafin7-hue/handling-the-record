@@ -167,33 +167,20 @@ const imagined: Chapter = {
       type: "text",
       align: "left",
       label: "03 — An Imagined Landscape",
-      headline: "Sometime in the early 1880s, a California real estate developer named John P. Woodbury traveled to Italy.",
-      body: "He encountered deodar cedars in a park — transplanted from the Himalaya into a Mediterranean garden — and saw something else entirely: a California boulevard.",
+      headline: "Sometime in the early 1880s, California real estate developer John P. Woodbury traveled to Italy and encountered deodar cedars in a park.",
+      body: "The exact location is not recorded in any archive — one of the small ghosts of this story. What we know is that some of the oldest deodars still standing in Italy grow in the Parco di Pratolino near Florence and at Villa Mattioli in Lesmo, Lombardy. We have photographs of both. We do not know whether these were the trees Woodbury saw.",
     },
     {
       id: "imagined-2",
-      type: "archive",
-      archiveStatus: "ghost",
-      archiveNote:
-        "The exact park where Woodbury encountered deodars is not recorded in any archive we consulted. This small lacuna — one imagination, one tree, one moment — stands at the origin of the entire story.",
+      type: "text",
+      align: "left",
+      body: "What matters is the act of projection. Facing trees from the Himalayas, transplanted into an Italian garden, Woodbury imagined something else: a California boulevard, a grand driveway, and a mansion at the end of it. He wrote to his brother Frederick. He had a vision to transpose.",
     },
     {
       id: "imagined-3",
-      type: "text",
-      align: "left",
-      body: "Facing those trees from the Himalayas, transplanted into an Italian garden, Woodbury saw a grand driveway, a mansion at the end of it, an approach worthy of his California ambitions. He wrote to his brother Frederick. He had a vision to transpose.",
-    },
-    {
-      id: "imagined-4",
       type: "quote",
       align: "left",
       headline: "This gesture — imagining an elsewhere onto a landscape already inhabited — runs through Altadena's history.",
-    },
-    {
-      id: "imagined-5",
-      type: "text",
-      align: "left",
-      body: "Zane Grey imagined Altadena as a frontier proving ground. Octavia Butler imagined it as the last surviving neighborhood. Real estate developers imagined it as Italian hillside or Swiss Alps. Each imagination required labor that the imagined landscape didn't include.",
     },
   ],
 };

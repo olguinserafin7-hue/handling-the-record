@@ -165,6 +165,82 @@ function Section({ section }: { section: SubthreadSection }) {
     );
   }
 
+  if (section.type === "heading") {
+    return (
+      <div
+        style={{
+          maxWidth: "680px",
+          margin: "clamp(3rem, 5svh, 4rem) auto 0.5rem",
+          padding: "0 clamp(1.5rem, 5vw, 3rem)",
+        }}
+      >
+        <div
+          style={{
+            height: "1px",
+            background: "hsl(30 10% 82%)",
+            marginBottom: "2rem",
+          }}
+        />
+        <h3
+          style={{
+            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+            fontSize: "clamp(1.4rem, 2.8vw, 2.2rem)",
+            fontWeight: 300,
+            lineHeight: 1.1,
+            letterSpacing: "-0.01em",
+            color: "hsl(30 10% 14%)",
+          }}
+        >
+          {section.content}
+        </h3>
+      </div>
+    );
+  }
+
+  if (section.type === "image" && section.imagePath) {
+    return (
+      <div
+        style={{
+          maxWidth: "820px",
+          margin: "clamp(1rem, 2svh, 1.5rem) auto",
+          padding: "0 clamp(1.5rem, 5vw, 3rem)",
+        }}
+      >
+        <img
+          src={section.imagePath}
+          alt={section.imageCaption ?? ""}
+          style={{ display: "block", width: "100%", filter: "grayscale(8%)" }}
+        />
+        {(section.imageCaption || section.imageInstitution) && (
+          <div
+            style={{
+              marginTop: "0.5rem",
+              borderTop: "1px solid hsl(30 10% 84%)",
+              paddingTop: "0.45rem",
+            }}
+          >
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.6rem",
+                color: "hsl(30 10% 50%)",
+                lineHeight: 1.55,
+                fontStyle: "italic",
+              }}
+            >
+              {section.imageAuthor && <span>{section.imageAuthor} — </span>}
+              {section.imageCaption && <span>{section.imageCaption}</span>}
+              {section.imageDate && <span> — {section.imageDate}</span>}
+              {section.imageInstitution && (
+                <span style={{ display: "block" }}>{section.imageInstitution}</span>
+              )}
+            </p>
+          </div>
+        )}
+      </div>
+    );
+  }
+
   return null;
 }
 
