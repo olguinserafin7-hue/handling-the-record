@@ -6,7 +6,7 @@ export type SceneType =
   | "title-card"
   | "archive"
   | "researcher"
-  | "thread";
+  | "portal";
 
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
@@ -28,7 +28,7 @@ export interface StoryScene {
   archiveStatus?: ArchiveStatus;
   archiveNote?: string;
   researcherName?: string;
-  threadId?: string;
+  essaySlug?: string;
 }
 
 export const storyScenes: StoryScene[] = [
@@ -121,9 +121,6 @@ export const storyScenes: StoryScene[] = [
     overlayOpacity: 0.82,
   },
 
-  // ── Side thread: Land and Its Claims ─────────────────────────
-  { id: "thread-land-claims", type: "thread", theme: "dark", alignment: "left", threadId: "land-claims" },
-
   // ── 02 A Tree From the Himalaya ──────────────────────────────
   {
     id: "02-a",
@@ -185,8 +182,14 @@ export const storyScenes: StoryScene[] = [
     overlayOpacity: 0.5,
   },
 
-  // ── Side thread: Imagined Altadenas ──────────────────────────
-  { id: "thread-imagined-altadenas", type: "thread", theme: "dark", alignment: "left", threadId: "imagined-altadenas" },
+  // ── Portal: Imagined Altadenas ────────────────────────────────
+  {
+    id: "portal-imagined-altadenas",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "imagined-altadenas",
+  },
 
   // ── 03 An Imagined Landscape From Italy ──────────────────────
   {
@@ -246,6 +249,15 @@ export const storyScenes: StoryScene[] = [
     archiveNote: "USDA seed distribution correspondence documented. Frederick Woodbury's house on Madison Avenue, Altadena.",
   },
 
+  // ── Portal: Land and Its Claims ───────────────────────────────
+  {
+    id: "portal-land-and-claims",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "land-and-claims",
+  },
+
   // ── 05 The Planting, 1885 (same BG = sticky visual) ──────────
   {
     id: "05-a",
@@ -295,8 +307,14 @@ export const storyScenes: StoryScene[] = [
     overlayOpacity: 0.78,
   },
 
-  // ── Side thread: Fire, Water, and the Non-Human Landscape ─────
-  { id: "thread-fire-landscape", type: "thread", theme: "dark", alignment: "left", threadId: "fire-landscape" },
+  // ── Portal: The Sphinx Ranch Journals ────────────────────────
+  {
+    id: "portal-sphinx-ranch-journals",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "sphinx-ranch-journals",
+  },
 
   // ── 06 The Mansion That Was Never Built ──────────────────────
   {
@@ -361,8 +379,14 @@ export const storyScenes: StoryScene[] = [
     body: "I was surprised about how a large part of the Altadena Historical Society's archive was about land and ownership. There are plenty of pictures of the ranches, their owners and families — nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.",
   },
 
-  // ── Side thread: Black Altadena ───────────────────────────────
-  { id: "thread-black-altadena", type: "thread", theme: "dark", alignment: "left", threadId: "black-altadena" },
+  // ── Portal: The Black Community and the Archive's Silence ─────
+  {
+    id: "portal-black-altadena",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "black-altadena-archive-silence",
+  },
 
   // ── 08 The Sphinx Ranch Journals ─────────────────────────────
   {
@@ -426,8 +450,14 @@ export const storyScenes: StoryScene[] = [
     overlayOpacity: 0.7,
   },
 
-  // ── Side thread: Positionality ────────────────────────────────
-  { id: "thread-positionality", type: "thread", theme: "dark", alignment: "left", threadId: "positionality" },
+  // ── Portal: The Closest Images We Found ──────────────────────
+  {
+    id: "portal-closest-images",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "closest-images",
+  },
 
   // ── 10 The Trees Remain ───────────────────────────────────────
   {
@@ -467,6 +497,15 @@ export const storyScenes: StoryScene[] = [
     overlayOpacity: 0.75,
   },
 
+  // ── Portal: Fire, Water, and the Non-Human Landscape ─────────
+  {
+    id: "portal-fire-water-landscape",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "fire-water-landscape",
+  },
+
   // ── 11 Our Archive, and Yours to Come ────────────────────────
   {
     id: "11-a",
@@ -490,5 +529,14 @@ export const storyScenes: StoryScene[] = [
     alignment: "center",
     headline: "Your question is as valid as ours was.",
     body: "Start somewhere small, and follow what nags at you.",
+  },
+
+  // ── Portal: Our Experience With the Archive ───────────────────
+  {
+    id: "portal-archive-process",
+    type: "portal",
+    theme: "dark",
+    alignment: "left",
+    essaySlug: "archive-process",
   },
 ];

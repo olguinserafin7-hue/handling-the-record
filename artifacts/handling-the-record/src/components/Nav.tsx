@@ -1,62 +1,26 @@
-import { useRef, useEffect, useState } from "react";
+import { Link, useLocation } from "wouter";
 
 export default function Nav() {
-  const [darkMode, setDarkMode] = useState(true);
+  const [location] = useLocation();
 
-  useEffect(() => {
-    const container = document.getElementById("story-scroll");
-    if (!container) return;
+  // Hide global nav on essay pages — they have their own mini-header
+  const isEssayPage =
+    location.startsWith("/essays/") || location === "/essays";
+  if (isEssayPage) return null;
 
-    const onScroll = () => {
-      // Approximate: first ~2 scenes are dark, then light, alternating.
-      // Simple heuristic: always slightly visible backdrop.
-      setDarkMode(container.scrollTop < container.clientHeight * 0.5);
-    };
+  const isMainPage = location === "/" || location === "";
 
-    container.addEventListener("scroll", onScroll, { passive: true });
-    return () => container.removeEventListener("scroll", onScroll);
-  }, []);
-
-  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+  const handleStoryScroll = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    targetId: string
+  ) => {
     e.preventDefault();
-    const id = href.replace("#", "");
-
-    // Sources, contribute, about are outside the story scroll container
-    const outsideIds = ["sources", "contribute", "about"];
-    if (outsideIds.includes(id)) {
-      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-      return;
-    }
-
-    // Inside story scroll container
-    const container = document.getElementById("story-scroll");
-    if (!container) return;
-
-    if (id === "story") {
-      container.scrollTo({ top: 0, behavior: "smooth" });
-      return;
-    }
-
-    // Find the element and scroll to it within the container
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
+    if (targetId === "story") {
+      document.getElementById("story-scroll")?.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth" });
     }
   };
-
-  const links = [
-    { label: "Story",      href: "#story" },
-    { label: "Threads",    href: "#thread-land-claims" },
-    { label: "Sources",    href: "#sources" },
-    { label: "Contribute", href: "#contribute" },
-    { label: "About",      href: "#about" },
-  ];
-
-  const navBg = darkMode
-    ? "rgba(10, 8, 5, 0.55)"
-    : "rgba(245, 240, 232, 0.88)";
-  const navTextColor = darkMode ? "rgba(216, 209, 196, 0.72)" : "hsl(30 10% 40%)";
-  const logoColor = darkMode ? "#e8e0d0" : "hsl(30 10% 18%)";
 
   return (
     <nav
@@ -71,52 +35,125 @@ export default function Nav() {
         alignItems: "center",
         justifyContent: "space-between",
         padding: "0 clamp(1.2rem, 3vw, 2.5rem)",
-        background: navBg,
+        background: "rgba(10, 8, 5, 0.55)",
         backdropFilter: "blur(10px)",
         WebkitBackdropFilter: "blur(10px)",
-        borderBottom: darkMode
-          ? "1px solid rgba(255,255,255,0.06)"
-          : "1px solid rgba(30,20,10,0.08)",
-        transition: "background 0.4s ease, border-color 0.4s ease",
+        borderBottom: "1px solid rgba(255,255,255,0.06)",
       }}
     >
-      <a
-        href="#story"
-        onClick={(e) => handleNavClick(e, "#story")}
-        style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
-          fontSize: "0.88rem",
-          fontStyle: "italic",
-          letterSpacing: "0.01em",
-          color: logoColor,
-          textDecoration: "none",
-          transition: "color 0.4s ease",
-        }}
-      >
-        Handling the Record
-      </a>
-
-      <div style={{ display: "flex", alignItems: "center", gap: "clamp(1rem, 2.5vw, 2rem)" }}>
-        {links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            onClick={(e) => handleNavClick(e, link.href)}
-            data-testid={`nav-link-${link.label.toLowerCase()}`}
+      {/* Logo */}
+      {isMainPage ? (
+        <a
+          href="#story"
+          onClick={(e) => handleStoryScroll(e, "story")}
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            fontSize: "0.88rem",
+            fontStyle: "italic",
+            letterSpacing: "0.01em",
+            color: "#e8e0d0",
+            textDecoration: "none",
+          }}
+        >
+          Handling the Record
+        </a>
+      ) : (
+        <Link href="/">
+          <span
             style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.65rem",
-              letterSpacing: "0.1em",
-              textTransform: "uppercase",
-              color: navTextColor,
-              textDecoration: "none",
-              transition: "color 0.3s ease",
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "0.88rem",
+              fontStyle: "italic",
+              letterSpacing: "0.01em",
+              color: "#e8e0d0",
+              cursor: "pointer",
             }}
           >
-            {link.label}
+            Handling the Record
+          </span>
+        </Link>
+      )}
+
+      {/* Nav links */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: "clamp(1rem, 2.5vw, 2rem)",
+        }}
+      >
+        {/* Main Story */}
+        {isMainPage ? (
+          <a
+            href="#story"
+            onClick={(e) => handleStoryScroll(e, "story")}
+            data-testid="nav-link-story"
+            style={linkStyle}
+          >
+            Main Story
           </a>
-        ))}
+        ) : (
+          <Link href="/">
+            <span data-testid="nav-link-story" style={{ ...linkStyle, cursor: "pointer" }}>
+              Main Story
+            </span>
+          </Link>
+        )}
+
+        {/* Essays — always router link */}
+        <Link href="/essays">
+          <span data-testid="nav-link-essays" style={{ ...linkStyle, cursor: "pointer" }}>
+            Essays
+          </span>
+        </Link>
+
+        {/* Appendix links — scroll on main page, navigate on other pages */}
+        {isMainPage ? (
+          <>
+            <a
+              href="#sources"
+              onClick={(e) => handleStoryScroll(e, "sources")}
+              data-testid="nav-link-sources"
+              style={linkStyle}
+            >
+              Sources
+            </a>
+            <a
+              href="#contribute"
+              onClick={(e) => handleStoryScroll(e, "contribute")}
+              data-testid="nav-link-contribute"
+              style={linkStyle}
+            >
+              Contribute
+            </a>
+            <a
+              href="#about"
+              onClick={(e) => handleStoryScroll(e, "about")}
+              data-testid="nav-link-about"
+              style={linkStyle}
+            >
+              About
+            </a>
+          </>
+        ) : (
+          <>
+            <Link href="/">
+              <span data-testid="nav-link-sources" style={{ ...linkStyle, cursor: "pointer" }}>
+                Sources
+              </span>
+            </Link>
+          </>
+        )}
       </div>
     </nav>
   );
 }
+
+const linkStyle: React.CSSProperties = {
+  fontFamily: "'IBM Plex Sans', sans-serif",
+  fontSize: "0.62rem",
+  letterSpacing: "0.1em",
+  textTransform: "uppercase",
+  color: "rgba(216, 209, 196, 0.72)",
+  textDecoration: "none",
+};

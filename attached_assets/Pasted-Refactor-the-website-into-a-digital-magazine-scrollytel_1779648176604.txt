@@ -1,0 +1,266 @@
+Refactor the website into a digital magazine / scrollytelling issue structure.
+
+The primary reference is the structure of The New York Times Magazine’s 1619 Project website: a main scrollytelling landing experience that introduces a central argument, then embeds links to deeper essays and sub-stories. Do not copy New York Times branding, masthead, logo, exact fonts, exact layouts, or content. Use only the structural idea: a serious editorial issue with a main spine and linked essays.
+
+PROJECT TITLE:
+Handling the Record
+
+SUBTITLE:
+Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
+
+CORE IDEA:
+The website should not be one endless article. It should feel like a digital magazine issue.
+
+There should be:
+1. A main scrollytelling spine
+2. Embedded essay portals within that spine
+3. Separate essay pages for deeper threads
+4. Return links from each essay back to the main story
+5. A final sources / archive index
+
+MAIN SCROLLYTELLING SPINE:
+The main vertical page should follow the central Christmas Tree Lane / deodar thread.
+
+The main spine should be paced through full-screen or near full-screen editorial scenes. Each scene should combine image, large serif text, and a small caption/source note.
+
+Main spine sequence:
+
+1. Opening Hero
+Image: open foothill / ranch / Christmas Tree Lane landscape
+Text:
+Handling the Record
+Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
+
+2. Thesis Beat
+Text:
+The trees were remembered.
+The workers were not.
+
+3. Entry: A Street We Did Not Know
+Introduce Christmas Tree Lane as a street lined with deodar cedars, a public landmark, and the beginning of the research.
+
+4. A Tree From the Himalaya
+Introduce Cedrus deodara and its movement through botanical and colonial networks.
+
+5. An Imagined Landscape
+Introduce Woodbury, Italy, transplantation, and landscape fantasy.
+
+6. The Seeds, 1883
+Introduce the USDA seed network and Frederick Woodbury’s germination of the trees.
+
+7. The Planting, 1885
+This is the central hinge.
+The laborers are described only once as being “of Chinese and Spanish descent.”
+The archive names landowners and the foreman more easily than it names workers.
+
+8. What the Archive Keeps
+Show landowners, ranches, property maps, family photographs, ceremonies, lights, and spectacle.
+
+9. What the Archive Loses
+Show the absence: no names, no photographs, no wage records, no full account of the workers.
+
+10. The Trees Remain
+Return to the Eaton Fire and the survival of the deodars as a silent archive.
+
+11. Our Archive, and Yours to Come
+End with open questions and invitation.
+
+EMBEDDED ESSAY PORTALS:
+At key points in the main spine, insert large editorial “essay portal” sections. These should look like magazine feature cards, not buttons.
+
+Each essay portal should include:
+- large image
+- large serif essay title
+- one-sentence summary
+- small label: PULL THIS THREAD
+- link to essay page
+- option to continue scrolling the main story
+
+Essay portals to create:
+
+1. Land and Its Claims
+Route: /essays/land-and-claims
+Place after “The Seeds, 1883.”
+Summary:
+Before the seeds arrived, the land had already been surveyed, claimed, divided, and converted into property.
+
+2. Imagined Altadenas
+Route: /essays/imagined-altadenas
+Place after “An Imagined Landscape.”
+Summary:
+Altadena has repeatedly been imagined from elsewhere: through real estate fantasy, Western myth, speculative fiction, and disaster futures.
+
+3. Fire, Water, and the Non-Human Landscape
+Route: /essays/fire-water-landscape
+Place before or after “The Trees Remain.”
+Summary:
+The same foothill ecology that made the fire possible also shaped the survival of the deodars.
+
+4. The Black Community and the Archive’s Silence
+Route: /essays/black-altadena-archive-silence
+Place after “What the Archive Loses.”
+Summary:
+The archival silence around Chinese labor opens onto a broader problem: what official and digital archives fail to preserve about Altadena’s Black community.
+
+5. The Sphinx Ranch Journals
+Route: /essays/sphinx-ranch-journals
+Place after “The Planting, 1885.”
+Summary:
+Nearby ranch journals offer partial traces of Chinese workers, but not definitive names for the deodar planters.
+
+6. The Closest Images We Found
+Route: /essays/closest-images
+Place after “The Sphinx Ranch Journals.”
+Summary:
+Photographs from nearby ranches become visual proxies: close to the story, but not proof.
+
+7. Our Experience With the Archive
+Route: /essays/archive-process
+Place near the beginning or end.
+Summary:
+The project is also about the experience of searching: boxes, folders, finding aids, handwriting, dead ends, and partial discoveries.
+
+ESSAY PAGE DESIGN:
+Each essay page should feel like a serious longform article.
+
+Essay pages should include:
+- sticky top mini-header with project title and “Back to Main Story”
+- large essay title
+- subtitle/deck
+- author/thread label if needed
+- large opening image
+- narrow readable text column
+- image breaks
+- archival captions
+- source notes
+- pull quotes
+- final “Return to Main Story” link
+
+Essay pages can scroll normally, but should still feel editorial and paced.
+
+HORIZONTAL SCROLL MODULES:
+For some essay portals or thread previews, create a horizontal scroll section.
+
+Horizontal module behavior:
+- full viewport height
+- black or off-white background
+- large portrait or archival image on left
+- text on right
+- each panel is 100vw wide
+- user can scroll horizontally or use arrows
+- include 3–5 panels per thread
+- after the module, return to the vertical main story
+
+Use horizontal scroll for:
+- Imagined Altadenas
+- Sphinx Ranch Journals
+- Closest Images We Found
+- Archive Process
+
+SCROLLING BEHAVIOR:
+The main spine should not feel like a normal article page.
+
+Use:
+- full-screen editorial scenes
+- scroll snapping for main scenes
+- sticky image/text scenes
+- slow fade transitions
+- large serif statements
+- controlled pacing
+
+Do not let one wheel scroll pass through large amounts of content. Each major idea should occupy its own scene.
+
+COMPONENTS TO CREATE:
+Create reusable components:
+
+- MainScrollyPage
+- ScrollyScene
+- EssayPortal
+- HorizontalThreadPreview
+- EssayPage
+- ArchiveImage
+- ArchiveCaption
+- SourceNote
+- PullQuote
+- ReturnToStoryLink
+- SourceIndex
+
+DATA STRUCTURE:
+Create editable data files:
+
+src/data/mainScenes.js
+src/data/essayPortals.js
+src/data/essays.js
+src/data/archiveItems.js
+src/data/sources.js
+
+Each main scene should include:
+id
+label
+headline
+body
+image
+caption
+source
+theme
+alignment
+essayLink optional
+
+Each essay portal should include:
+id
+title
+subtitle
+summary
+image
+route
+placement
+threadLabel
+
+Each essay should include:
+id
+route
+title
+subtitle
+thread
+openingImage
+sections
+images
+sources
+returnAnchor
+
+VISUAL STYLE:
+Serious editorial publication.
+Not a portfolio.
+Not a database.
+Not an app dashboard.
+
+Use:
+- black
+- warm ivory
+- charcoal
+- muted gray
+- restrained brown/red only for small labels
+- high-contrast serif typography
+- generous margins
+- large image fields
+- quiet captions
+- thin rules
+- no bright UI
+- no heavy cards
+- no drop shadows
+
+NAVIGATION:
+Use a discreet top navigation:
+Handling the Record
+Main Story
+Essays
+Sources
+Contribute
+About
+
+Also create an Essays index page:
+Route: /essays
+It should list all essay threads as quiet editorial links with thumbnail images.
+
+IMPORTANT:
+The main site should feel like a curated magazine issue. The main vertical scroll carries the central argument. The essay portals allow users to pull deeper threads if they want more context.

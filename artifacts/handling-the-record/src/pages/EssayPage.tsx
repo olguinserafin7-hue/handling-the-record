@@ -1,0 +1,488 @@
+import { Link, useRoute } from "wouter";
+import { essays } from "../data/essays";
+import type { EssaySection } from "../data/essays";
+
+const ARCHIVE_BADGE = {
+  ghost:        { label: "[Ghost]",         color: "hsl(0 40% 55%)" },
+  confirmed:    { label: "[Confirmed]",     color: "hsl(140 32% 42%)" },
+  partial:      { label: "[Partial Trace]", color: "hsl(35 55% 45%)" },
+  "field-note": { label: "[Field Note]",   color: "hsl(210 28% 55%)" },
+};
+
+function Section({ section }: { section: EssaySection }) {
+  const col: React.CSSProperties = {
+    maxWidth: "680px",
+    margin: "0 auto",
+    padding: "0 clamp(1.5rem, 5vw, 3rem)",
+  };
+
+  if (section.type === "text") {
+    return (
+      <div style={{ ...col, marginBottom: "clamp(1.8rem, 3svh, 2.5rem)" }}>
+        {section.content?.split("\n\n").map((para, i) => (
+          <p
+            key={i}
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
+              lineHeight: 1.88,
+              color: "hsl(30 10% 18%)",
+              marginTop: i > 0 ? "1.4rem" : 0,
+            }}
+          >
+            {para}
+          </p>
+        ))}
+      </div>
+    );
+  }
+
+  if (section.type === "pull-quote") {
+    return (
+      <div
+        style={{
+          maxWidth: "820px",
+          margin: "clamp(2.5rem, 5svh, 4rem) auto",
+          padding: "0 clamp(1.5rem, 8vw, 6rem)",
+          borderLeft: "2px solid hsl(0 55% 42%)",
+        }}
+      >
+        <blockquote
+          style={{
+            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+            fontSize: "clamp(1.5rem, 3.5vw, 2.8rem)",
+            fontWeight: 300,
+            fontStyle: "italic",
+            lineHeight: 1.25,
+            letterSpacing: "-0.01em",
+            color: "hsl(30 10% 14%)",
+            marginBottom: section.attribution ? "1rem" : 0,
+          }}
+        >
+          &ldquo;{section.quote}&rdquo;
+        </blockquote>
+        {section.attribution && (
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.68rem",
+              color: "hsl(30 10% 48%)",
+              letterSpacing: "0.03em",
+              fontStyle: "italic",
+              lineHeight: 1.6,
+            }}
+          >
+            — {section.attribution}
+          </p>
+        )}
+      </div>
+    );
+  }
+
+  if (section.type === "image") {
+    return (
+      <div
+        style={{
+          maxWidth: "880px",
+          margin: "clamp(2rem, 4svh, 3.5rem) auto",
+          padding: "0 clamp(1.5rem, 5vw, 3rem)",
+        }}
+      >
+        {section.imagePath && (
+          <img
+            src={section.imagePath}
+            alt={section.imageCaption ?? ""}
+            style={{
+              width: "100%",
+              display: "block",
+              filter: "grayscale(8%)",
+            }}
+          />
+        )}
+        {(section.imageCaption || section.imageAuthor || section.imageDate || section.imageInstitution) && (
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.62rem",
+              color: "hsl(30 10% 48%)",
+              lineHeight: 1.55,
+              marginTop: "0.6rem",
+              fontStyle: "italic",
+            }}
+          >
+            {section.imageAuthor && <span>{section.imageAuthor} — </span>}
+            {section.imageCaption && <span>{section.imageCaption}</span>}
+            {section.imageDate && <span> — {section.imageDate}</span>}
+            {section.imageInstitution && <span> — {section.imageInstitution}</span>}
+          </p>
+        )}
+      </div>
+    );
+  }
+
+  if (section.type === "archive-note") {
+    return (
+      <div style={{ ...col, marginBottom: "clamp(1.8rem, 3svh, 2.5rem)" }}>
+        <div
+          style={{
+            borderLeft: "2px solid hsl(0 55% 42%)",
+            paddingLeft: "1rem",
+          }}
+        >
+          {section.archiveStatus && (
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.6rem",
+                letterSpacing: "0.1em",
+                color: ARCHIVE_BADGE[section.archiveStatus].color,
+                marginBottom: "0.4rem",
+                fontStyle: "italic",
+              }}
+            >
+              {ARCHIVE_BADGE[section.archiveStatus].label}
+            </p>
+          )}
+          <p
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.75rem",
+              color: "hsl(30 10% 40%)",
+              lineHeight: 1.65,
+              fontStyle: "italic",
+            }}
+          >
+            {section.archiveNote}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (section.type === "researcher" && section.researcherName) {
+    return (
+      <div style={{ ...col, marginBottom: "clamp(1.8rem, 3svh, 2.5rem)" }}>
+        <p
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.6rem",
+            letterSpacing: "0.18em",
+            textTransform: "uppercase",
+            color: "hsl(0 55% 42%)",
+            marginBottom: "0.7rem",
+          }}
+        >
+          {section.researcherName}'s note
+        </p>
+        <div
+          style={{
+            background: "hsl(40 20% 89%)",
+            borderLeft: "1px solid hsl(30 10% 72%)",
+            padding: "1.4rem 1.8rem",
+          }}
+        >
+          {section.content?.split("\n\n").map((para, i) => (
+            <p
+              key={i}
+              style={{
+                fontFamily: "'Playfair Display', Georgia, serif",
+                fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
+                color: "hsl(30 10% 28%)",
+                lineHeight: 1.82,
+                fontStyle: "italic",
+                marginTop: i > 0 ? "1rem" : 0,
+              }}
+            >
+              {para}
+            </p>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
+  return null;
+}
+
+export default function EssayPage() {
+  const [, params] = useRoute("/essays/:slug");
+  const slug = params?.slug ?? "";
+  const essay = essays.find((e) => e.slug === slug);
+
+  if (!essay) {
+    return (
+      <div
+        style={{
+          minHeight: "100svh",
+          background: "hsl(40 30% 94%)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          flexDirection: "column",
+          gap: "1.5rem",
+        }}
+      >
+        <p
+          style={{
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
+            fontSize: "2rem",
+            fontWeight: 300,
+            color: "hsl(30 10% 28%)",
+          }}
+        >
+          Essay not found.
+        </p>
+        <Link href="/essays">
+          <span
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.7rem",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: "hsl(0 55% 42%)",
+              cursor: "pointer",
+            }}
+          >
+            ← Back to Essays
+          </span>
+        </Link>
+      </div>
+    );
+  }
+
+  return (
+    <div style={{ minHeight: "100svh", background: "hsl(40 30% 94%)" }}>
+      {/* Sticky mini header */}
+      <div
+        style={{
+          position: "sticky",
+          top: 0,
+          zIndex: 40,
+          height: "52px",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          padding: "0 clamp(1.2rem, 5vw, 3rem)",
+          background: "rgba(245, 240, 232, 0.92)",
+          backdropFilter: "blur(10px)",
+          borderBottom: "1px solid hsl(30 10% 82%)",
+        }}
+      >
+        <Link href="/">
+          <span
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "0.88rem",
+              fontStyle: "italic",
+              color: "hsl(30 10% 22%)",
+              textDecoration: "none",
+              cursor: "pointer",
+            }}
+          >
+            Handling the Record
+          </span>
+        </Link>
+        <Link href="/">
+          <span
+            style={{
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.65rem",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: "hsl(0 55% 42%)",
+              textDecoration: "none",
+              cursor: "pointer",
+            }}
+          >
+            ← Main Story
+          </span>
+        </Link>
+      </div>
+
+      {/* Opening hero */}
+      {essay.openingImage && (
+        <div style={{ position: "relative", width: "100%", height: "60svh", overflow: "hidden" }}>
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              backgroundImage: `url('${essay.openingImage}')`,
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              filter: "grayscale(12%)",
+            }}
+          />
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              background:
+                "linear-gradient(to bottom, rgba(10,8,5,0.18) 0%, rgba(10,8,5,0.72) 100%)",
+            }}
+          />
+          {/* Opening image caption */}
+          {(essay.openingImageCaption || essay.openingImageAuthor || essay.openingImageInstitution) && (
+            <div
+              style={{
+                position: "absolute",
+                bottom: "1.2rem",
+                right: "1.5rem",
+                textAlign: "right",
+              }}
+            >
+              <p
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.56rem",
+                  color: "rgba(216, 209, 196, 0.5)",
+                  lineHeight: 1.5,
+                }}
+              >
+                {essay.openingImageAuthor && <span>{essay.openingImageAuthor} — </span>}
+                {essay.openingImageCaption && <span style={{ fontStyle: "italic" }}>{essay.openingImageCaption}</span>}
+                {essay.openingImageDate && <span> — {essay.openingImageDate}</span>}
+                {essay.openingImageInstitution && (
+                  <>
+                    <br />
+                    <span>{essay.openingImageInstitution}</span>
+                  </>
+                )}
+              </p>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Essay header */}
+      <div
+        style={{
+          maxWidth: "680px",
+          margin: "0 auto",
+          padding: "clamp(3rem, 5svh, 4.5rem) clamp(1.5rem, 5vw, 3rem) clamp(2rem, 3svh, 3rem)",
+          borderBottom: "1px solid hsl(30 10% 82%)",
+        }}
+      >
+        <p
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.6rem",
+            letterSpacing: "0.22em",
+            textTransform: "uppercase",
+            color: "hsl(0 55% 42%)",
+            marginBottom: "1rem",
+          }}
+        >
+          {essay.threadLabel} — Handling the Record
+        </p>
+        <h1
+          style={{
+            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+            fontSize: "clamp(2.2rem, 6vw, 5rem)",
+            fontWeight: 300,
+            lineHeight: 1.02,
+            letterSpacing: "-0.025em",
+            color: "hsl(30 10% 10%)",
+            marginBottom: "1.2rem",
+            whiteSpace: "pre-line",
+          }}
+        >
+          {essay.title}
+        </h1>
+        {essay.subtitle && (
+          <p
+            style={{
+              fontFamily: "'Playfair Display', Georgia, serif",
+              fontSize: "clamp(1rem, 1.8vw, 1.25rem)",
+              fontStyle: "italic",
+              lineHeight: 1.55,
+              color: "hsl(30 10% 38%)",
+              marginBottom: "1.2rem",
+            }}
+          >
+            {essay.subtitle}
+          </p>
+        )}
+        <p
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.78rem",
+            color: "hsl(30 10% 48%)",
+            lineHeight: 1.6,
+          }}
+        >
+          {essay.summary}
+        </p>
+      </div>
+
+      {/* Rule */}
+      <div style={{ maxWidth: "680px", margin: "0 auto", padding: "0 clamp(1.5rem, 5vw, 3rem)" }}>
+        <div style={{ height: "1px", background: "hsl(30 10% 82%)", margin: "clamp(2rem, 4svh, 3rem) 0" }} />
+      </div>
+
+      {/* Essay body sections */}
+      {essay.sections.map((section, i) => (
+        <Section key={i} section={section} />
+      ))}
+
+      {/* Return to story */}
+      <div
+        style={{
+          maxWidth: "680px",
+          margin: "0 auto",
+          padding: "clamp(3rem, 6svh, 5rem) clamp(1.5rem, 5vw, 3rem)",
+          borderTop: "1px solid hsl(30 10% 82%)",
+          marginTop: "clamp(2rem, 5svh, 4rem)",
+        }}
+      >
+        <Link href="/">
+          <div style={{ cursor: "pointer" }}>
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.58rem",
+                letterSpacing: "0.2em",
+                textTransform: "uppercase",
+                color: "hsl(0 55% 42%)",
+                marginBottom: "0.5rem",
+              }}
+            >
+              Return to main story
+            </p>
+            <p
+              style={{
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
+                fontSize: "clamp(1.4rem, 3vw, 2.2rem)",
+                fontWeight: 300,
+                color: "hsl(30 10% 18%)",
+                letterSpacing: "-0.01em",
+              }}
+            >
+              Handling the Record ↗
+            </p>
+          </div>
+        </Link>
+      </div>
+
+      {/* Footer */}
+      <div
+        style={{
+          borderTop: "1px solid hsl(30 10% 82%)",
+          padding: "1.5rem 0",
+          textAlign: "center",
+          background: "hsl(40 25% 93%)",
+        }}
+      >
+        <p
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.6rem",
+            color: "hsl(30 10% 52%)",
+            letterSpacing: "0.08em",
+          }}
+        >
+          Handling the Record — UCLA Urban Humanities — {new Date().getFullYear()}
+        </p>
+      </div>
+    </div>
+  );
+}
