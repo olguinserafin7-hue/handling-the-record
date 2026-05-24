@@ -32,7 +32,7 @@ export default function AboutSection() {
       <h2
         className="mb-7 font-normal"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "clamp(1.5rem, 3.5vw, 2.1rem)",
           lineHeight: 1.2,
         }}
@@ -43,7 +43,7 @@ export default function AboutSection() {
       <div className="space-y-5">
         <p
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "1.0625rem",
             lineHeight: 1.88,
             color: "hsl(30 10% 20%)",
@@ -53,7 +53,7 @@ export default function AboutSection() {
         </p>
         <p
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "1.0625rem",
             lineHeight: 1.88,
             color: "hsl(30 10% 20%)",
@@ -63,7 +63,7 @@ export default function AboutSection() {
         </p>
         <p
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "1.0625rem",
             lineHeight: 1.88,
             color: "hsl(30 10% 20%)",

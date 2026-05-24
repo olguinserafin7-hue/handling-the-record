@@ -85,7 +85,7 @@ function LightBeat({ beat }: { beat: TextBeat }) {
             )}
             <p
               style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontSize: "clamp(0.9rem, 1.5vw, 1.08rem)",
                 color: "hsl(30 10% 35%)",
                 lineHeight: 1.78,
@@ -127,7 +127,7 @@ function LightBeat({ beat }: { beat: TextBeat }) {
               <p
                 key={i}
                 style={{
-                  fontFamily: "'Playfair Display', Georgia, serif",
+                  fontFamily: "'Cormorant Garamond', Georgia, serif",
                   fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
                   color: "hsl(30 10% 28%)",
                   lineHeight: 1.82,
@@ -184,7 +184,7 @@ function LightBeat({ beat }: { beat: TextBeat }) {
               <p
                 key={pi}
                 style={{
-                  fontFamily: "'Playfair Display', Georgia, serif",
+                  fontFamily: "'Cormorant Garamond', Georgia, serif",
                   fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
                   color: "hsl(30 10% 18%)",
                   lineHeight: 1.88,

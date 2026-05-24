@@ -83,7 +83,7 @@ function DarkBeat({ beat }: { beat: TextBeat }) {
           )}
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "clamp(0.88rem, 1.4vw, 1.05rem)",
               color: "rgba(210, 200, 185, 0.72)",
               lineHeight: 1.78,
@@ -138,7 +138,7 @@ function DarkBeat({ beat }: { beat: TextBeat }) {
                 <p
                   key={i}
                   style={{
-                    fontFamily: "'Playfair Display', Georgia, serif",
+                    fontFamily: "'Cormorant Garamond', Georgia, serif",
                     fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
                     color: "rgba(220, 210, 196, 0.78)",
                     lineHeight: 1.82,

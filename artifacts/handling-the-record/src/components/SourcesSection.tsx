@@ -90,7 +90,7 @@ export default function SourcesSection() {
       <h2
         className="mb-4 font-normal"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "clamp(1.5rem, 3.5vw, 2.1rem)",
           lineHeight: 1.2,
         }}
@@ -101,7 +101,7 @@ export default function SourcesSection() {
       <p
         className="mb-10"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "1.0625rem",
           lineHeight: 1.85,
           color: "hsl(30 10% 25%)",

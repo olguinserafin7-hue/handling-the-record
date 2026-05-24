@@ -102,7 +102,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
 
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
               color: "hsl(30 10% 38%)",
               lineHeight: 1.72,

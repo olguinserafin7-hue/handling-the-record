@@ -23,7 +23,7 @@ export default function SubthreadsIndexPage() {
         <Link href="/">
           <span
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "0.88rem",
               fontStyle: "italic",
               color: "hsl(30 10% 22%)",
@@ -86,7 +86,7 @@ export default function SubthreadsIndexPage() {
         </h1>
         <p
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
             lineHeight: 1.8,
             color: "hsl(30 10% 35%)",
@@ -165,7 +165,7 @@ export default function SubthreadsIndexPage() {
                 {subthread.subtitle && (
                   <p
                     style={{
-                      fontFamily: "'Playfair Display', Georgia, serif",
+                      fontFamily: "'Cormorant Garamond', Georgia, serif",
                       fontSize: "0.92rem",
                       fontStyle: "italic",
                       color: "hsl(30 10% 42%)",

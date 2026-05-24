@@ -210,7 +210,7 @@ function IntroPanel({
       </h2>
       <p
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "clamp(1rem, 1.4vw, 1.18rem)",
           lineHeight: 1.7,
           color: "hsl(40 25% 82%)",
@@ -320,7 +320,7 @@ function BeatText({ panel }: { panel: PullThreadPanel }) {
       {panel.body && (
         <p
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "clamp(0.95rem, 1.3vw, 1.1rem)",
             lineHeight: 1.7,
             color: "hsl(40 22% 80%)",

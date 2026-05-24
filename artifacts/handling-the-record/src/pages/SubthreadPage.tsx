@@ -25,7 +25,7 @@ function Section({ section }: { section: SubthreadSection }) {
           <p
             key={i}
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
               lineHeight: 1.88,
               color: "hsl(30 10% 18%)",
@@ -151,7 +151,7 @@ function Section({ section }: { section: SubthreadSection }) {
             <p
               key={i}
               style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
                 color: "hsl(30 10% 28%)",
                 lineHeight: 1.82,
@@ -329,7 +329,7 @@ export default function SubthreadPage() {
           href="/"
           onClick={handleReturnToMain}
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "0.88rem",
             fontStyle: "italic",
             color: "hsl(30 10% 22%)",
@@ -464,7 +464,7 @@ export default function SubthreadPage() {
         {subthread.subtitle && (
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "clamp(1rem, 1.8vw, 1.25rem)",
               fontStyle: "italic",
               lineHeight: 1.55,

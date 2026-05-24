@@ -66,9 +66,9 @@ export default function HeroSection() {
           style={{
             fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
             fontSize: "clamp(3rem, 7.5vw, 5.8rem)",
-            fontWeight: 300,
-            letterSpacing: "-0.025em",
-            lineHeight: 0.92,
+            fontWeight: 500,
+            letterSpacing: "-0.015em",
+            lineHeight: 0.98,
             color: "#f2ede4",
           }}
         >

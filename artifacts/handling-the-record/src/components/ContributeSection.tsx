@@ -46,7 +46,7 @@ export default function ContributeSection() {
       <h2
         className="mb-6 font-normal"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "clamp(1.5rem, 3.5vw, 2.1rem)",
           lineHeight: 1.2,
         }}
@@ -57,7 +57,7 @@ export default function ContributeSection() {
       <p
         className="mb-10"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "1.0625rem",
           lineHeight: 1.85,
           color: "hsl(30 10% 22%)",
@@ -90,7 +90,7 @@ export default function ContributeSection() {
             <p
               className="mb-3 font-normal"
               style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontSize: "1.1rem",
                 lineHeight: 1.4,
                 color: "hsl(30 10% 15%)",
@@ -117,7 +117,7 @@ export default function ContributeSection() {
       <p
         className="mb-6"
         style={{
-          fontFamily: "'Playfair Display', Georgia, serif",
+          fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: "1.0625rem",
           lineHeight: 1.85,
           color: "hsl(30 10% 22%)",
@@ -133,7 +133,7 @@ export default function ContributeSection() {
         >
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "1rem",
               color: "hsl(30 10% 25%)",
               lineHeight: 1.7,
@@ -228,7 +228,7 @@ export default function ContributeSection() {
               className="w-full bg-transparent px-3 py-2 text-foreground outline-none resize-vertical"
               style={{
                 border: "1px solid hsl(30 10% 78%)",
-                fontFamily: "'Playfair Display', Georgia, serif",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontSize: "0.9375rem",
                 lineHeight: 1.75,
                 borderRadius: "1px",
@@ -309,7 +309,7 @@ export default function ContributeSection() {
         <h3
           className="mb-6 font-normal"
           style={{
-            fontFamily: "'Playfair Display', Georgia, serif",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "clamp(1.3rem, 3vw, 1.8rem)",
             lineHeight: 1.25,
           }}
@@ -320,7 +320,7 @@ export default function ContributeSection() {
         <div className="space-y-5 mb-8">
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "1.0625rem",
               lineHeight: 1.85,
               color: "hsl(30 10% 22%)",
@@ -330,7 +330,7 @@ export default function ContributeSection() {
           </p>
           <p
             style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontSize: "1.0625rem",
               lineHeight: 1.85,
               color: "hsl(30 10% 22%)",

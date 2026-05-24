@@ -134,7 +134,7 @@ const logoStyle: React.CSSProperties = {
   alignItems: "center",
   height: "100%",
   lineHeight: 1,
-  fontFamily: "'Playfair Display', Georgia, serif",
+  fontFamily: "'Cormorant Garamond', Georgia, serif",
   fontSize: "0.92rem",
   fontStyle: "italic",
   letterSpacing: "0.01em",
