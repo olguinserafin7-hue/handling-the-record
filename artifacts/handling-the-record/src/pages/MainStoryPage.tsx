@@ -12,20 +12,38 @@ import { subthreads } from "../data/subthreads";
 export default function MainStoryPage() {
   const subthreadMap = Object.fromEntries(subthreads.map((s) => [s.slug, s]));
 
-  // Restore scroll position only when explicitly returning from a subthread
+  // Restore scroll position only when explicitly returning from a subthread.
+  // Images load asynchronously so the document height grows over time — keep
+  // re-asserting the target until the page is tall enough or we give up.
   useEffect(() => {
     if ("scrollRestoration" in history) {
       history.scrollRestoration = "manual";
     }
     const shouldRestore = sessionStorage.getItem("returnToMain");
     const savedY = sessionStorage.getItem("mainScrollY");
-    if (shouldRestore === "true" && savedY) {
-      sessionStorage.removeItem("returnToMain");
-      sessionStorage.removeItem("mainScrollY");
-      requestAnimationFrame(() => {
-        window.scrollTo({ top: Number(savedY), left: 0, behavior: "auto" });
-      });
-    }
+    if (shouldRestore !== "true" || !savedY) return;
+
+    sessionStorage.removeItem("returnToMain");
+    sessionStorage.removeItem("mainScrollY");
+
+    const target = Number(savedY);
+    const start = performance.now();
+    const TIMEOUT_MS = 4000;
+
+    let rafId = 0;
+    const tick = () => {
+      const maxY =
+        document.documentElement.scrollHeight - window.innerHeight;
+      window.scrollTo({ top: target, left: 0, behavior: "auto" });
+      const elapsed = performance.now() - start;
+      const reachedTarget = maxY >= target - 2;
+      const landed = Math.abs(window.scrollY - target) <= 2;
+      if ((reachedTarget && landed) || elapsed > TIMEOUT_MS) return;
+      rafId = requestAnimationFrame(tick);
+    };
+    rafId = requestAnimationFrame(tick);
+
+    return () => cancelAnimationFrame(rafId);
   }, []);
 
   return (
