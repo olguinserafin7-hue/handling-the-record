@@ -196,6 +196,20 @@
   }
 }
 
+/* Scroll restoration on subthread return.
+   Disables smooth-scroll and hides paint while we jump to the saved Y,
+   so the reader never sees the page race down from the top. */
+html.is-restoring-scroll,
+html.is-restoring-scroll * {
+  scroll-behavior: auto !important;
+}
+html.is-restoring-scroll body {
+  opacity: 0;
+}
+html.is-restoring-scroll body {
+  transition: opacity 120ms ease-out;
+}
+
 .font-label {
   font-family: 'IBM Plex Sans', sans-serif;
 }

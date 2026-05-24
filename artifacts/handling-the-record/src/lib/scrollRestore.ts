@@ -58,6 +58,12 @@ function clearAll(): void {
 /**
  * Call once on MainStoryPage mount. Returns a cleanup function.
  * No-op unless the user explicitly returned from a subthread.
+ *
+ * Restoration is INSTANT, not animated. The global `html { scroll-behavior:
+ * smooth }` would otherwise animate every programmatic scrollTo — even with
+ * `behavior: "auto"` — so we toggle an override class for the duration of
+ * the restore. The class also hides the body so the reader never sees the
+ * page sitting at scrollY=0 before we jump.
  */
 export function restoreMainThreadPosition(): () => void {
   let flag: string | null = null;
@@ -72,16 +78,27 @@ export function restoreMainThreadPosition(): () => void {
   }
   if (flag !== "true") return () => {};
 
-  // Consume immediately so a later interrupted reload doesn't re-trigger.
+  // Consume immediately so an interrupted reload doesn't re-trigger.
   clearAll();
 
   const target = savedYStr ? Number(savedYStr) : NaN;
   const hasY = Number.isFinite(target) && target > 0;
   const start = performance.now();
   const TIMEOUT_MS = 8000;
+  const root = document.documentElement;
+
+  // Begin restoration: disable smooth-scroll + hide paint immediately.
+  root.classList.add("is-restoring-scroll");
 
   let rafId = 0;
   let cancelled = false;
+  let finished = false;
+
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    root.classList.remove("is-restoring-scroll");
+  };
 
   const fallbackToSection = () => {
     if (!savedSection) return;
@@ -101,10 +118,13 @@ export function restoreMainThreadPosition(): () => void {
     const elapsed = performance.now() - start;
     const reachedTarget = maxY >= target - 2;
     const landed = hasY && Math.abs(window.scrollY - target) <= 2;
-    if (hasY && reachedTarget && landed) return;
+    if (hasY && reachedTarget && landed) {
+      finish();
+      return;
+    }
     if (elapsed > TIMEOUT_MS) {
-      // Exact-y restoration failed — fall back to the saved section anchor.
       if (!landed) fallbackToSection();
+      finish();
       return;
     }
     rafId = requestAnimationFrame(tick);
@@ -115,5 +135,6 @@ export function restoreMainThreadPosition(): () => void {
   return () => {
     cancelled = true;
     cancelAnimationFrame(rafId);
+    finish();
   };
 }

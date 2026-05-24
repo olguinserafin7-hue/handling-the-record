@@ -1,0 +1,106 @@
+Fix the return-to-main-thread scroll restoration so it jumps instantly instead of visibly scrolling from the top.
+
+CURRENT PROBLEM:
+When I return from a subthread to the main page, the site first loads at the top, then visibly scrolls very fast down to the saved spot. This feels jarring.
+
+DESIRED BEHAVIOR:
+When returning from a subthread, the main page should appear directly at the saved location. The user should not see the page animate or scroll from the top.
+
+TECHNICAL FIX:
+Use instant scroll restoration, not smooth scrolling.
+
+Find the main-page restore logic and replace any smooth behavior like this:
+
+window.scrollTo({
+  top: Number(savedY),
+  behavior: "smooth"
+});
+
+with:
+
+window.scrollTo({
+  top: Number(savedY),
+  left: 0,
+  behavior: "auto"
+});
+
+Also check for CSS smooth scrolling and disable it during restoration.
+
+If the site has:
+
+html {
+  scroll-behavior: smooth;
+}
+
+or
+
+body {
+  scroll-behavior: smooth;
+}
+
+then override it while restoring.
+
+IMPLEMENTATION APPROACH:
+
+1. Add a temporary class before restoring:
+
+document.documentElement.classList.add("is-restoring-scroll");
+
+2. CSS:
+
+html.is-restoring-scroll {
+  scroll-behavior: auto !important;
+}
+
+html.is-restoring-scroll * {
+  scroll-behavior: auto !important;
+}
+
+3. Restore immediately after the main page layout is ready:
+
+useEffect(() => {
+  const shouldRestore = sessionStorage.getItem("returnToMainThread");
+  const savedY = sessionStorage.getItem("mainThreadScrollY");
+
+  if (shouldRestore === "true" && savedY) {
+    document.documentElement.classList.add("is-restoring-scroll");
+
+    requestAnimationFrame(() => {
+      window.scrollTo({
+        top: Number(savedY),
+        left: 0,
+        behavior: "auto"
+      });
+
+      requestAnimationFrame(() => {
+        document.documentElement.classList.remove("is-restoring-scroll");
+        sessionStorage.removeItem("returnToMainThread");
+        sessionStorage.removeItem("mainThreadScrollY");
+        sessionStorage.removeItem("mainThreadSectionId");
+        sessionStorage.removeItem("mainThreadPanelId");
+      });
+    });
+  }
+}, []);
+
+4. Prevent visible top flash if possible:
+If the page still flashes at the top before jumping, add a short restoring state.
+
+Example:
+- when returnToMainThread is true, add class `restoring`
+- hide main page content with opacity: 0
+- restore scroll position
+- then set opacity back to 1
+
+CSS:
+body.restoring-main-thread {
+  opacity: 0;
+}
+
+Then remove the class immediately after restoration.
+
+5. Do not use smooth scrolling for subthread return.
+Smooth scrolling is okay for in-page nav links, but not for restoring the exact previous reading position.
+
+GOAL:
+Returning from a subthread should feel instant and invisible: the reader lands exactly where they left the main thread, without seeing the page race down from the top.
