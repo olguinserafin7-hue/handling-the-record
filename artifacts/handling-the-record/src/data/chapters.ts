@@ -65,7 +65,7 @@ const thesis: Chapter = {
 
 const ctl: Chapter = {
   id: "christmas-tree-lane",
-  chapterLabel: "01",
+  chapterLabel: "01 — A Street We Did Not Know",
   title: "A Street We Did Not Know",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
@@ -116,7 +116,7 @@ const ctl: Chapter = {
 
 const deodar: Chapter = {
   id: "deodar",
-  chapterLabel: "02",
+  chapterLabel: "02 — Wood of the Gods",
   title: "Wood of the Gods",
   theme: "dark-sticky",
   image: "/images/deodar-himalaya/de-fabeck-deodar-forest.png",
@@ -161,7 +161,7 @@ const deodar: Chapter = {
 
 const imagined: Chapter = {
   id: "imagined-landscape",
-  chapterLabel: "03",
+  chapterLabel: "03 — A Vision to Transpose",
   title: "A Vision to Transpose",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-scpnb-martin.jpg",
@@ -195,7 +195,7 @@ const imagined: Chapter = {
 
 const seeds: Chapter = {
   id: "seeds-1883",
-  chapterLabel: "04",
+  chapterLabel: "04 — The Seeds Arrive",
   title: "The Seeds Arrive",
   theme: "dark-sticky",
   image: "/images/seeds/woodbury-house-1883.webp",
@@ -235,7 +235,7 @@ const seeds: Chapter = {
 
 const planting: Chapter = {
   id: "planting-1885",
-  chapterLabel: "05",
+  chapterLabel: "05 — The Labor the Archive Failed to Hold",
   title: "The Labor the Archive Failed to Hold",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
@@ -286,7 +286,7 @@ const planting: Chapter = {
 
 const mansion: Chapter = {
   id: "mansion",
-  chapterLabel: "06",
+  chapterLabel: "06 — A Driveway to Nowhere",
   title: "A Driveway to Nowhere",
   theme: "light",
   beats: [
@@ -315,7 +315,7 @@ const mansion: Chapter = {
 
 const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
-  chapterLabel: "07",
+  chapterLabel: "07 — What the Archive Keeps",
   title: "What the Archive Keeps",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
@@ -401,7 +401,7 @@ const archiveChapter: Chapter = {
 
 const sphinx: Chapter = {
   id: "sphinx-ranch",
-  chapterLabel: "08",
+  chapterLabel: "08 — A Nearby Trace",
   title: "A Nearby Trace",
   theme: "dark-sticky",
   image: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
@@ -447,7 +447,7 @@ const sphinx: Chapter = {
 
 const closest: Chapter = {
   id: "closest-images",
-  chapterLabel: "09",
+  chapterLabel: "09 — The Closest Traces",
   title: "The Closest Traces",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
@@ -488,7 +488,7 @@ const closest: Chapter = {
 
 const trees: Chapter = {
   id: "trees-remain",
-  chapterLabel: "10",
+  chapterLabel: "10 — The Trees Remain",
   title: "The Trees Remain",
   theme: "dark-sticky",
   image: "/images/ctl-night/crowd-eaton-fire.webp",
@@ -533,7 +533,7 @@ const trees: Chapter = {
 
 const outro: Chapter = {
   id: "our-archive",
-  chapterLabel: "11",
+  chapterLabel: "11 — The Archive Is Unfinished",
   title: "The Archive Is Unfinished",
   theme: "light",
   beats: [
