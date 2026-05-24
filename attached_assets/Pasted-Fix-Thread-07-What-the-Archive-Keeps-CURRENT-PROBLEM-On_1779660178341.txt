@@ -1,0 +1,62 @@
+Fix Thread 07 / “What the Archive Keeps.”
+
+CURRENT PROBLEM:
+On the Thread 07 main page section, archive-process images are appearing on top of the black-and-white Christmas Tree Lane background image. This makes the main thread feel cluttered and visually confusing.
+
+GOAL:
+For the main page Thread 07 section, keep only the black-and-white Christmas Tree Lane image as the background. Remove the archive-process images from this main thread section.
+
+WHAT TO CHANGE:
+
+1. THREAD 07 MAIN PAGE
+Keep:
+- the black-and-white Christmas Tree Lane image as the full-bleed background
+- the Thread 07 text
+- the image caption/source note
+
+Remove from the main page Thread 07:
+- archive-process photos
+- photos of folders
+- photos of hands
+- photos of boxes
+- photos of documents
+- any layered archive-process image blocks on top of the Christmas Tree Lane background
+
+The main thread should remain clean and focused.
+
+2. MOVE ARCHIVE-PROCESS IMAGES TO SUBTHREAD
+Do not delete the archive-process images.
+
+Move all archive-process images to the subthread page:
+
+/subthreads/work-of-looking
+
+or wherever “The Work of Looking” subthread is located.
+
+These images belong in the subthread because they show the process of handling records: boxes, folders, labels, hands, tables, documents, and partial traces.
+
+3. THREAD 07 VISUAL STYLE
+Thread 07 should be simple:
+- full-bleed black-and-white Christmas Tree Lane image
+- subtle dark overlay for readability
+- text over image
+- quiet source caption
+- no image collage
+- no floating archive-process images
+
+4. THE WORK OF LOOKING SUBTHREAD
+Use the archive-process photos there in a sequence:
+- Entering the archive
+- Boxes and folders
+- Handling documents
+- Sorting traces
+- Encountering gaps
+- Returning to the main thread
+
+5. DO NOT DELETE CONTENT
+Do not delete image files or captions.
+Only move their display location.
+
+SUMMARY:
+Thread 07 main page = black-and-white Christmas Tree Lane background only.
+Archive-process images = The Work of Looking subthread only.

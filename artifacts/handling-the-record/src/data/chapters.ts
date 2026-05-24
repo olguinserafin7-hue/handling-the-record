@@ -337,42 +337,6 @@ const archiveChapter: Chapter = {
       body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences.",
     },
     {
-      id: "archive-img-boxes",
-      type: "image",
-      imagePath: "/images/archive-process/img_6730.webp",
-      imageAlt:
-        "Stacked archival document boxes on the floor of the Altadena Historical Society reading room, beneath wooden ceiling beams.",
-      imageCaption: "Archive boxes, Altadena Historical Society, 2026.",
-      imageCredit: "Project field photograph.",
-    },
-    {
-      id: "archive-img-label",
-      type: "image",
-      imagePath: "/images/archive-process/img_6751.webp",
-      imageAlt:
-        "Close-up of a handwritten Altadena Historical Society finding-aid label listing miscellaneous newspaper holdings from 1965 through 1983.",
-      imageCaption: "Folder label, Altadena Historical Society, 2026.",
-      imageCredit: "Project field photograph.",
-    },
-    {
-      id: "archive-img-folders",
-      type: "image",
-      imagePath: "/images/archive-process/img_6860.webp",
-      imageAlt:
-        "An open file drawer of hanging folders, hand-labelled by subject — Balian Children, Forest, Altadena Views, Arroyo Seco / Devil's Gate.",
-      imageCaption: "Subject folders, Altadena Historical Society, 2026.",
-      imageCredit: "Project field photograph.",
-    },
-    {
-      id: "archive-img-names",
-      type: "image",
-      imagePath: "/images/archive-process/img_6870.webp",
-      imageAlt:
-        "A file drawer of folders catalogued by surname — Zorthian, Thompson, Shaw, McNally — each name written by hand on the tab.",
-      imageCaption: "Folders catalogued by name, Altadena Historical Society, 2026.",
-      imageCredit: "Project field photograph.",
-    },
-    {
       id: "archive-2",
       type: "text",
       align: "left",
