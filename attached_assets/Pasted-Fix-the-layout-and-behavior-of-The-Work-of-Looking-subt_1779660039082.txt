@@ -1,0 +1,121 @@
+Fix the layout and behavior of “The Work of Looking” subthread so it matches the other subthreads.
+
+CURRENT PROBLEM:
+“The Work of Looking” subthread preview does not behave like the other subthreads. It appears as a static vertical block instead of moving horizontally through the main page sequence. It should match the existing subthread pattern: horizontal preview on the main page, then click into a dedicated subthread page, then return to the same spot in the main thread.
+
+GOAL:
+Make “The Work of Looking” behave exactly like the other subthreads.
+
+MAIN PAGE BEHAVIOR:
+In the main thread page, “The Work of Looking” should appear as a horizontal “Pull This Thread” module, matching the layout and behavior of the other subthread previews.
+
+Use this label:
+PULL THIS THREAD
+
+Title:
+The Work of Looking
+
+Subthread label:
+SUBTHREAD H
+
+Summary:
+Before any story could be written, the archive had to be entered, requested, handled, sorted, and often failed at. This thread follows the process of archival work itself: boxes, folders, labels, hands, photographs, notes, and gaps.
+
+Button/link:
+ENTER SUBTHREAD →
+
+Secondary cue:
+Continue main thread ↓
+
+LAYOUT ON MAIN PAGE:
+Use the same horizontal preview component as the other subthreads.
+
+The module should:
+- occupy a full viewport or near-full viewport
+- move horizontally while the user scrolls vertically, like the other subthread previews
+- include 3–4 panels
+- end with a panel that says “Continue on the full page → Enter subthread”
+- then return to the vertical main thread
+
+Suggested panels:
+1. Entering the Archive
+2. Boxes, Folders, Labels
+3. Handling and Sorting
+4. Enter Subthread
+
+Use the uploaded archive-process photos for these panels.
+
+Do not make this subthread preview a plain vertical article block.
+
+SUBTHREAD PAGE:
+Create or update the dedicated page:
+
+/subthreads/work-of-looking
+
+This page should use the same design format as the other subthread pages:
+- sticky top header
+- “← Return to Main Thread” link
+- full-width hero image
+- subthread label
+- title
+- deck
+- longform text
+- archival/process images with captions
+- final “Return to Main Thread” link at the bottom
+
+SUBTHREAD PAGE TITLE:
+The Work of Looking
+
+DECK:
+Before any story could be written, the archive had to be entered, requested, handled, sorted, and often failed at.
+
+CONTENT STRUCTURE:
+Use the archive-process content and photos in this order:
+
+1. Entering
+Text should describe entering the archive as a physical and procedural act.
+
+2. Requesting
+Text should describe finding aids, boxes, folders, and the way archival material arrives through systems of classification.
+
+3. Handling
+Text should focus on hands, documents, fragile materials, reading rooms, and the care required to work with records.
+
+4. Sorting
+Text should describe comparing images, notes, captions, names, dates, and possible connections.
+
+5. Failure
+Text should describe empty searches, missing names, incomplete records, source gaps, and the fact that the archive did not preserve everything equally.
+
+6. Partial Traces
+Text should describe the fragments that did appear and how they shaped the story.
+
+7. Returning
+Text should end with the idea that archival work is unfinished and that the viewer can return to the main thread.
+
+RETURN BEHAVIOR:
+When the user clicks “Enter Subthread” from the horizontal preview, save the exact scroll position on the main page.
+
+When the user clicks “Return to Main Thread” from the subthread page, restore them to the same point where they entered the subthread.
+
+Do not return them to the top of the homepage.
+
+Use the same sessionStorage return-position logic already used for other subthreads.
+
+IMPORTANT CONSISTENCY RULES:
+- Do not call it “Archive Process” in the visible public label unless needed internally.
+- Use “The Work of Looking” as the visible title.
+- Use “SUBTHREAD H” as the subthread label to match the convention of the other subthreads.
+- Make it visually and behaviorally consistent with the other subthreads.
+- Preserve the main vertical story flow after the horizontal preview ends.
+
+VISUAL STYLE:
+Keep the same editorial design:
+- warm ivory background
+- black / charcoal text
+- high-contrast serif typography
+- small uppercase sans-serif labels
+- muted red only for “PULL THIS THREAD”
+- thin rules
+- no cards or heavy shadows
+- archival captions under images

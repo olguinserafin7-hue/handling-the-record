@@ -572,7 +572,7 @@ export const storyItems: StoryItem[] = [
   { kind: "chapter", data: planting },
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
-  { kind: "portal", slug: "the-work-of-looking" },
+  { kind: "pullThread", slug: "the-work-of-looking" },
   { kind: "chapter", data: sphinx },
   { kind: "pullThread", slug: "black-community-archive-silence" },
   { kind: "chapter", data: closest },

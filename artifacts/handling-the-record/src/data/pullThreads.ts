@@ -88,6 +88,44 @@ export const pullThreads: Record<string, PullThreadModule> = {
     ],
   },
 
+  "the-work-of-looking": {
+    slug: "the-work-of-looking",
+    eyebrow: "Pull this thread",
+    title: "The Work of Looking",
+    summary:
+      "Before any story could be written, the archive had to be entered, requested, handled, sorted, and often failed at. This thread follows the process of archival work itself: boxes, folders, labels, hands, photographs, notes, and gaps.",
+    panels: [
+      {
+        id: "work-intro",
+        kind: "intro",
+      },
+      {
+        id: "work-boxes",
+        kind: "beat",
+        eyebrow: "Boxes, folders, labels",
+        title: "The archive arrives as a system of containers",
+        body: "Before any document could be read, it had to be located — inside a labelled box, inside a folder ordered by subject or name. The archive does not present itself as a story. It presents itself as a system of classification that someone, decades ago, decided was the right way to keep the past.",
+        image: "/images/archive-process/img_6730.webp",
+        imageAlt: "Stacked archive storage boxes at the Altadena Historical Society",
+        caption: "Archive storage — Altadena Historical Society, 2026",
+      },
+      {
+        id: "work-handling",
+        kind: "beat",
+        eyebrow: "Handling and sorting",
+        title: "Reading the record with both hands",
+        body: "Working in the reading room means slowing down. Pamphlets, photographs, and directories are fragile; the order they are returned to is part of the record itself. Each session ends with the same question: what was here, what was missing, and what could not yet be told.",
+        image: "/images/archive-process/img_6751.webp",
+        imageAlt: "Close-up of an archive folder label",
+        caption: "Folder label, subject file — 2026",
+      },
+      {
+        id: "work-outro",
+        kind: "outro",
+      },
+    ],
+  },
+
   "black-community-archive-silence": {
     slug: "black-community-archive-silence",
     eyebrow: "Pull this thread",
