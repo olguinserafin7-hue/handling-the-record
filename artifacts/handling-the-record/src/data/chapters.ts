@@ -34,7 +34,7 @@ export type StoryItem =
 const thesis: Chapter = {
   id: "thesis",
   chapterLabel: "",
-  title: "Thesis",
+  title: "Ten Weeks of Archives",
   theme: "light",
   beats: [
     {
@@ -62,7 +62,7 @@ const thesis: Chapter = {
 const ctl: Chapter = {
   id: "christmas-tree-lane",
   chapterLabel: "01",
-  title: "Christmas Tree Lane",
+  title: "A Street We Did Not Know",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
   imageAlt: "Christmas Tree Lane — Santa Rosa Avenue looking north",
@@ -113,7 +113,7 @@ const ctl: Chapter = {
 const deodar: Chapter = {
   id: "deodar",
   chapterLabel: "02",
-  title: "A Tree From the Himalaya",
+  title: "Wood of the Gods",
   theme: "dark-sticky",
   image: "/images/deodar-himalaya/de-fabeck-deodar-forest.png",
   imageAlt: "Deodar forest in the Himalaya, watercolor by Frederick William Alexander de Fabeck",
@@ -158,7 +158,7 @@ const deodar: Chapter = {
 const imagined: Chapter = {
   id: "imagined-landscape",
   chapterLabel: "03",
-  title: "An Imagined Landscape From Italy",
+  title: "A Vision to Transpose",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-scpnb-martin.jpg",
   imageAlt:
@@ -192,7 +192,7 @@ const imagined: Chapter = {
 const seeds: Chapter = {
   id: "seeds-1883",
   chapterLabel: "04",
-  title: "The Seeds, 1883",
+  title: "The Seeds Arrive",
   theme: "dark-sticky",
   image: "/images/seeds/woodbury-house-1883.webp",
   imageAlt: "Frederick Woodbury's house, exterior looking northeast",
@@ -232,7 +232,7 @@ const seeds: Chapter = {
 const planting: Chapter = {
   id: "planting-1885",
   chapterLabel: "05",
-  title: "The Planting, 1885",
+  title: "The Labor the Archive Failed to Hold",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
   imageAlt: "Christmas Tree Lane, 1953",
@@ -283,7 +283,7 @@ const planting: Chapter = {
 const mansion: Chapter = {
   id: "mansion",
   chapterLabel: "06",
-  title: "The Mansion That Was Never Built",
+  title: "A Driveway to Nowhere",
   theme: "light",
   beats: [
     {
@@ -312,7 +312,7 @@ const mansion: Chapter = {
 const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
   chapterLabel: "07",
-  title: "What the Archive Keeps and Erases",
+  title: "What the Archive Keeps",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
   imageAlt:
@@ -356,7 +356,7 @@ const archiveChapter: Chapter = {
 const sphinx: Chapter = {
   id: "sphinx-ranch",
   chapterLabel: "08",
-  title: "The Sphinx Ranch Journals",
+  title: "A Nearby Trace",
   theme: "dark-sticky",
   image: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
   imageAlt:
@@ -402,7 +402,7 @@ const sphinx: Chapter = {
 const closest: Chapter = {
   id: "closest-images",
   chapterLabel: "09",
-  title: "The Closest Images We Found",
+  title: "The Closest Traces",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
   imageAlt:
@@ -488,7 +488,7 @@ const trees: Chapter = {
 const outro: Chapter = {
   id: "our-archive",
   chapterLabel: "11",
-  title: "Our Archive, and Yours to Come",
+  title: "The Archive Is Unfinished",
   theme: "light",
   beats: [
     {
