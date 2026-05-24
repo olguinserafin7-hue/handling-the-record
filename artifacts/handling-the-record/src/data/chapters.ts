@@ -114,9 +114,9 @@ const deodar: Chapter = {
   chapterLabel: "02 — Main Thread",
   title: "A Tree From the Himalaya",
   theme: "dark-sticky",
-  image: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
-  imageAlt: "Botanical illustration of deodar trees in the Himalaya, 1864",
-  imageCredit: "Frederick William Alexander de Fabeck — Bengal Rare Books Society of India — 1864",
+  image: "/images/deodar-himalaya/de-fabeck-deodar-forest.png",
+  imageAlt: "Deodar forest in the Himalaya, watercolor by Frederick William Alexander de Fabeck",
+  imageCredit: "Frederick William Alexander de Fabeck (1830–1912) — Bengal Rare Books Society of India",
   overlayOpacity: 0.45,
   beats: [
     {
