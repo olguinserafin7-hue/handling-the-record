@@ -191,7 +191,12 @@ const seeds: Chapter = {
   id: "seeds-1883",
   chapterLabel: "04 — Main Thread",
   title: "The Seeds, 1883",
-  theme: "light",
+  theme: "dark-sticky",
+  image: "/images/seeds/woodbury-house-1883.webp",
+  imageAlt: "Frederick Woodbury's house, exterior looking northeast",
+  imageCredit:
+    "Frederick Woodbury's house, exterior looking northeast, c. 1883 — Source pending / archive folder",
+  overlayOpacity: 0.55,
   beats: [
     {
       id: "seeds-1",
