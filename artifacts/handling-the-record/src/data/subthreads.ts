@@ -48,10 +48,12 @@ export const subthreads: Subthread[] = [
     threadLabel: "Subthread A",
     summary:
       "The San Gabriel Mountains shaped every aspect of the foothill economy — its water, its fire, its agricultural possibility, and the conditions that required labor.",
-    openingImage: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
-    openingImageCaption: "Santa Rosa Avenue looking north toward the San Gabriel range",
-    openingImageInstitution: "Security Pacific National Bank Collection — Los Angeles Public Library",
-    portalImage: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
+    openingImage: "/images/the-mountains-mt-wilson-clouds.jpg",
+    openingImageCaption: "Clouds — \"The Silver Lining\" — Mt. Wilson",
+    openingImageAuthor: "Kindis",
+    openingImageDate: "c. 1898",
+    openingImageInstitution: "USC Libraries",
+    portalImage: "/images/the-mountains-mt-wilson-clouds.jpg",
     sections: [
       {
         type: "text",
