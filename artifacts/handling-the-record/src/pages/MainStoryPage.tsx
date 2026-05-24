@@ -12,13 +12,18 @@ import { subthreads } from "../data/subthreads";
 export default function MainStoryPage() {
   const subthreadMap = Object.fromEntries(subthreads.map((s) => [s.slug, s]));
 
-  // Restore scroll position when returning from a subthread
+  // Restore scroll position only when explicitly returning from a subthread
   useEffect(() => {
-    const y = sessionStorage.getItem("mainScrollY");
-    if (y) {
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+    const shouldRestore = sessionStorage.getItem("returnToMain");
+    const savedY = sessionStorage.getItem("mainScrollY");
+    if (shouldRestore === "true" && savedY) {
+      sessionStorage.removeItem("returnToMain");
       sessionStorage.removeItem("mainScrollY");
       requestAnimationFrame(() => {
-        window.scrollTo({ top: Number(y), behavior: "auto" });
+        window.scrollTo({ top: Number(savedY), left: 0, behavior: "auto" });
       });
     }
   }, []);

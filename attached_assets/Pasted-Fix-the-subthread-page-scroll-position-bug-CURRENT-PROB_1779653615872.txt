@@ -1,0 +1,71 @@
+Fix the subthread page scroll position bug.
+
+CURRENT PROBLEM:
+When I click “Enter subthread,” the subthread page opens, but it starts at the bottom of the page. I then have to scroll upward to read the subthread from the beginning.
+
+DESIRED BEHAVIOR:
+When entering any subthread page, the page must always start at the top.
+
+When returning from a subthread to the main page, the main page should restore the user to the exact point where they clicked the subthread.
+
+So:
+- Main page → subthread page: start subthread at top
+- Subthread page → main page: return to previous main-page scroll position
+
+TECHNICAL FIX:
+Do not globally restore scroll position on every route.
+Only restore saved scroll position when returning to the main page.
+
+On subthread route load:
+window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+
+In React, add this behavior in the subthread page component:
+
+useEffect(() => {
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+}, []);
+
+Also check whether any browser scroll restoration or saved sessionStorage value is being applied to subthread pages. If so, prevent it.
+
+Use:
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+
+SAVE MAIN PAGE POSITION:
+When clicking a subthread link from the main page, save the current main page scroll position:
+
+sessionStorage.setItem("mainScrollY", String(window.scrollY));
+sessionStorage.setItem("returnToMain", "true");
+
+Then navigate to the subthread.
+
+RESTORE MAIN PAGE ONLY:
+On the main page component, restore scroll only if returnToMain is true:
+
+useEffect(() => {
+  const shouldRestore = sessionStorage.getItem("returnToMain");
+  const savedY = sessionStorage.getItem("mainScrollY");
+
+  if (shouldRestore === "true" && savedY) {
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: Number(savedY), left: 0, behavior: "auto" });
+      sessionStorage.removeItem("returnToMain");
+      sessionStorage.removeItem("mainScrollY");
+    });
+  }
+}, []);
+
+IMPORTANT:
+Do not use the saved main page scroll position on subthread pages.
+Subthread pages should always begin at the top.
+Only the main page should restore the previous scroll position.
+
+Also make sure the “Return to main thread” link on each subthread sets:
+
+sessionStorage.setItem("returnToMain", "true");
+
+before navigating back to the main page.
+
+GOAL:
+Entering a subthread starts at the beginning of that subthread. Returning to the main story restores the exact place where the user left.

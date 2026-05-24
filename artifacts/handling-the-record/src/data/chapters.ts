@@ -60,7 +60,7 @@ const thesis: Chapter = {
 
 const ctl: Chapter = {
   id: "christmas-tree-lane",
-  chapterLabel: "01 — Christmas Tree Lane",
+  chapterLabel: "01 — Main Thread",
   title: "Christmas Tree Lane",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
@@ -72,7 +72,6 @@ const ctl: Chapter = {
       id: "ctl-1",
       type: "text",
       align: "left",
-      label: "01 — Christmas Tree Lane",
       headline: "We came to this project through a street of trees.",
       body: "Santa Rosa Avenue in Altadena, California. One-half mile of deodar cedars. 135 years old.",
     },
@@ -112,7 +111,7 @@ const ctl: Chapter = {
 
 const deodar: Chapter = {
   id: "deodar",
-  chapterLabel: "02 — A Tree From the Himalaya",
+  chapterLabel: "02 — Main Thread",
   title: "A Tree From the Himalaya",
   theme: "dark-sticky",
   image: "/images/deodar-himalaya/illustration-de-fabeck-1864.jpeg",
@@ -124,7 +123,6 @@ const deodar: Chapter = {
       id: "deodar-1",
       type: "text",
       align: "left",
-      label: "02 — A Tree From the Himalaya",
       headline: "Cedrus deodara.",
       body: "The name is Sanskrit: deva-dāru — wood of the gods. The tree is native to the western Himalaya, from Afghanistan through Pakistan and northern India.",
     },
@@ -158,7 +156,7 @@ const deodar: Chapter = {
 
 const imagined: Chapter = {
   id: "imagined-landscape",
-  chapterLabel: "03 — An Imagined Landscape From Italy",
+  chapterLabel: "03 — Main Thread",
   title: "An Imagined Landscape From Italy",
   theme: "light",
   beats: [
@@ -166,7 +164,6 @@ const imagined: Chapter = {
       id: "imagined-1",
       type: "text",
       align: "left",
-      label: "03 — An Imagined Landscape",
       headline: "Sometime in the early 1880s, California real estate developer John P. Woodbury traveled to Italy and encountered deodar cedars in a park.",
       body: "The exact location is not recorded in any archive — one of the small ghosts of this story. What we know is that some of the oldest deodars still standing in Italy grow in the Parco di Pratolino near Florence and at Villa Mattioli in Lesmo, Lombardy. We have photographs of both. We do not know whether these were the trees Woodbury saw.",
     },
@@ -187,7 +184,7 @@ const imagined: Chapter = {
 
 const seeds: Chapter = {
   id: "seeds-1883",
-  chapterLabel: "04 — The Seeds, 1883",
+  chapterLabel: "04 — Main Thread",
   title: "The Seeds, 1883",
   theme: "light",
   beats: [
@@ -195,7 +192,6 @@ const seeds: Chapter = {
       id: "seeds-1",
       type: "text",
       align: "left",
-      label: "04 — The Seeds, 1883",
       headline: "In 1883, Frederick Woodbury ordered deodar seedlings through the USDA.",
       body: "The paperwork exists. The correspondence exists. The seeds were ordered, shipped, germinated, and grown into seedlings over two years.",
     },
@@ -223,7 +219,7 @@ const seeds: Chapter = {
 
 const planting: Chapter = {
   id: "planting-1885",
-  chapterLabel: "05 — The Planting, 1885",
+  chapterLabel: "05 — Main Thread",
   title: "The Planting, 1885",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
@@ -235,7 +231,6 @@ const planting: Chapter = {
       id: "planting-1",
       type: "text",
       align: "left",
-      label: "05 — The Planting, 1885",
       headline: "In 1885, seedlings were planted along Santa Rosa Avenue.",
       body: "One hundred and thirty-five deodar cedars. Half a mile of trees.",
     },
@@ -275,7 +270,7 @@ const planting: Chapter = {
 
 const mansion: Chapter = {
   id: "mansion",
-  chapterLabel: "06 — The Mansion That Was Never Built",
+  chapterLabel: "06 — Main Thread",
   title: "The Mansion That Was Never Built",
   theme: "light",
   beats: [
@@ -283,7 +278,6 @@ const mansion: Chapter = {
       id: "mansion-1",
       type: "text",
       align: "left",
-      label: "06 — The Mansion",
       headline: "Frederick Woodbury acquired 600 acres of foothill land along what is now Santa Rosa Avenue.",
       body: "The plan was a grand mansion at the northern end — the terminal point of the deodar avenue, which was, in his vision, a driveway at a vast scale.",
     },
@@ -305,7 +299,7 @@ const mansion: Chapter = {
 
 const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
-  chapterLabel: "07 — What the Archive Keeps and Erases",
+  chapterLabel: "07 — Main Thread",
   title: "What the Archive Keeps and Erases",
   theme: "light",
   beats: [
@@ -313,7 +307,6 @@ const archiveChapter: Chapter = {
       id: "archive-1",
       type: "text",
       align: "left",
-      label: "07 — What the Archive Keeps",
       body: "The archive of Christmas Tree Lane is rich. Postcards, newspaper photographs, family pictures from holiday light displays, real estate promotional materials, civic celebration records, ceremony documentation stretching across 140 years.",
     },
     {
@@ -345,7 +338,7 @@ const archiveChapter: Chapter = {
 
 const sphinx: Chapter = {
   id: "sphinx-ranch",
-  chapterLabel: "08 — The Sphinx Ranch Journals",
+  chapterLabel: "08 — Main Thread",
   title: "The Sphinx Ranch Journals",
   theme: "light",
   beats: [
@@ -353,7 +346,6 @@ const sphinx: Chapter = {
       id: "sphinx-1",
       type: "text",
       align: "left",
-      label: "08 — The Sphinx Ranch Journals",
       headline: "At the Huntington Library, the Sphinx Ranch journals run from 1878 to 1883.",
       body: "They belong to the collection of Benjamin Eaton — whose name now marks the fire that burned through Altadena in January 2025.",
     },
@@ -387,7 +379,7 @@ const sphinx: Chapter = {
 
 const closest: Chapter = {
   id: "closest-images",
-  chapterLabel: "09 — The Closest Images We Found",
+  chapterLabel: "09 — Main Thread",
   title: "The Closest Images We Found",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
@@ -399,7 +391,6 @@ const closest: Chapter = {
       id: "closest-1",
       type: "text",
       align: "left",
-      label: "09 — The Closest Images We Found",
       headline: "We did not find photographs of the workers who planted the deodars.",
       body: "No such photographs appear to exist in any archive we consulted.",
     },
@@ -427,7 +418,7 @@ const closest: Chapter = {
 
 const trees: Chapter = {
   id: "trees-remain",
-  chapterLabel: "10 — The Trees Remain",
+  chapterLabel: "10 — Main Thread",
   title: "The Trees Remain",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1931.webp",
@@ -439,7 +430,6 @@ const trees: Chapter = {
       id: "trees-1",
       type: "quote",
       align: "center",
-      label: "10 — The Trees Remain",
       headline: "The trees remain.",
     },
     {
@@ -472,7 +462,7 @@ const trees: Chapter = {
 
 const outro: Chapter = {
   id: "our-archive",
-  chapterLabel: "11 — Our Archive, and Yours to Come",
+  chapterLabel: "11 — Main Thread",
   title: "Our Archive, and Yours to Come",
   theme: "light",
   beats: [
@@ -480,7 +470,6 @@ const outro: Chapter = {
       id: "outro-1",
       type: "text",
       align: "center",
-      label: "11 — Our Archive",
       headline: "Many of our questions remain unanswered.",
       body: "Some may have no answers left. Some might — and for those, we might need you.",
     },

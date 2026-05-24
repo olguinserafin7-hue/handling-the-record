@@ -1,0 +1,81 @@
+Fix the readability of small chapter labels and other overlaid text on image panels.
+
+CURRENT PROBLEM:
+Some section labels — especially the small chapter label in the top-left corner, like “02 — A TREE FROM THE HIMALAYA” — are too faint and hard to read when placed over busy or light-toned images.
+
+GOAL:
+Make all overlaid titles, labels, and captions clearly legible while preserving the quiet New York Times–style editorial aesthetic.
+
+WHAT TO CHANGE:
+
+1. Increase contrast for small overlaid labels
+- Raise opacity substantially.
+- Do not let the label blend into the image.
+- Use a warmer off-white / ivory or muted editorial red only if it remains clearly readable.
+- Avoid ultra-thin low-contrast text.
+
+2. Add a subtle backing treatment behind overlaid text
+For small labels in the top-left or top corners, give them one of these treatments:
+- a very subtle translucent dark background strip, OR
+- a soft gradient fade behind the text, OR
+- a small blurred dark backing,
+so the text remains readable without looking like a button.
+
+Preferred treatment:
+- a soft horizontal fade behind the label
+- background: rgba(0,0,0,0.28) to rgba(0,0,0,0.0)
+- very restrained, editorial, not heavy
+
+3. Improve typography for small labels
+- Increase letter spacing slightly
+- Increase font weight slightly
+- Keep all caps if already used
+- Make font size slightly larger
+- Maintain refined editorial feel, but prioritize readability
+
+4. Add a subtle text shadow only where needed
+For text over images, use a very restrained shadow such as:
+text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+Do not use heavy glow.
+
+5. Use a contrast-aware overlay system
+If a panel image is bright or visually busy behind the text, automatically add a stronger overlay in that region.
+If the image is already dark, keep the overlay lighter.
+The point is that the text should remain readable regardless of image brightness.
+
+6. Reposition labels if needed
+If a label sits directly over a visually noisy part of the image, shift it slightly inward or downward.
+Do not let text sit directly on top of branches, bark texture, or high-detail areas if it hurts legibility.
+
+7. Apply this to all image-based panels
+Not just this chapter.
+Use the same readability logic for:
+- chapter number labels
+- section titles
+- overlay captions
+- lower-corner image credits
+- any small editorial metadata placed on images
+
+VISUAL DIRECTION:
+Keep the restrained NYT Magazine / 1619 editorial look.
+Do not make labels look like app UI or big buttons.
+The fix should feel elegant and nearly invisible, but the text should be easy to read immediately.
+
+IMPLEMENTATION SUGGESTION:
+Create reusable styles/components for:
+- chapter label overlays
+- image credit overlays
+- text-on-image panels
+
+Example styling direction:
+- position: absolute
+- z-index above image overlay
+- subtle dark gradient backing
+- improved contrast
+- slightly larger font
+- small text-shadow
+- max-width and safe padding from edges
+
+For example, the top-left chapter label should feel crisp and intentional, not ghosted into the image.
+
+Also review all existing panels and tune any other overlay text that is too faint.

@@ -1,4 +1,5 @@
-import { Link, useRoute } from "wouter";
+import { useEffect } from "react";
+import { Link, useRoute, useLocation } from "wouter";
 import { subthreads } from "../data/subthreads";
 import type { SubthreadSection } from "../data/subthreads";
 
@@ -246,8 +247,23 @@ function Section({ section }: { section: SubthreadSection }) {
 
 export default function SubthreadPage() {
   const [, params] = useRoute("/subthreads/:slug");
+  const [, navigate] = useLocation();
   const slug = params?.slug ?? "";
   const subthread = subthreads.find((s) => s.slug === slug);
+
+  // Always start subthread pages at the top
+  useEffect(() => {
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  }, [slug]);
+
+  const handleReturnToMain = (e: React.MouseEvent) => {
+    e.preventDefault();
+    sessionStorage.setItem("returnToMain", "true");
+    navigate("/");
+  };
 
   if (!subthread) {
     return (
@@ -308,33 +324,35 @@ export default function SubthreadPage() {
           borderBottom: "1px solid hsl(30 10% 82%)",
         }}
       >
-        <Link href="/">
-          <span
-            style={{
-              fontFamily: "'Playfair Display', Georgia, serif",
-              fontSize: "0.88rem",
-              fontStyle: "italic",
-              color: "hsl(30 10% 22%)",
-              cursor: "pointer",
-            }}
-          >
-            Handling the Record
-          </span>
-        </Link>
-        <Link href="/">
-          <span
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.65rem",
-              letterSpacing: "0.1em",
-              textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
-              cursor: "pointer",
-            }}
-          >
-            ← Return to main thread
-          </span>
-        </Link>
+        <a
+          href="/"
+          onClick={handleReturnToMain}
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            fontSize: "0.88rem",
+            fontStyle: "italic",
+            color: "hsl(30 10% 22%)",
+            cursor: "pointer",
+            textDecoration: "none",
+          }}
+        >
+          Handling the Record
+        </a>
+        <a
+          href="/"
+          onClick={handleReturnToMain}
+          style={{
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.65rem",
+            letterSpacing: "0.1em",
+            textTransform: "uppercase",
+            color: "hsl(0 55% 42%)",
+            cursor: "pointer",
+            textDecoration: "none",
+          }}
+        >
+          ← Return to main thread
+        </a>
       </div>
 
       {/* Opening image */}

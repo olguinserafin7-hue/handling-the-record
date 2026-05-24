@@ -199,39 +199,65 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
         />
         {/* Chapter label — top left */}
         {chapter.chapterLabel && (
-          <p
+          <div
             style={{
               position: "absolute",
-              top: "5.5rem",
-              left: "clamp(1.5rem, 6vw, 5rem)",
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.55rem",
-              letterSpacing: "0.2em",
-              textTransform: "uppercase",
-              color: "rgba(216, 209, 196, 0.32)",
+              top: "5rem",
+              left: 0,
               zIndex: 1,
+              paddingLeft: "clamp(1.5rem, 6vw, 5rem)",
+              paddingRight: "clamp(3rem, 10vw, 8rem)",
+              paddingTop: "0.55rem",
+              paddingBottom: "0.55rem",
+              background:
+                "linear-gradient(to right, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.0) 100%)",
             }}
           >
-            {chapter.chapterLabel}
-          </p>
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.6rem",
+                fontWeight: 500,
+                letterSpacing: "0.22em",
+                textTransform: "uppercase",
+                color: "rgba(238, 232, 220, 0.92)",
+                textShadow: "0 1px 3px rgba(0,0,0,0.4)",
+              }}
+            >
+              {chapter.chapterLabel}
+            </p>
+          </div>
         )}
         {/* Image credit — bottom right */}
         {chapter.imageCredit && (
-          <p
+          <div
             style={{
               position: "absolute",
-              bottom: "1rem",
-              right: "1.2rem",
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.5rem",
-              color: "rgba(216, 209, 196, 0.25)",
-              textAlign: "right",
+              bottom: 0,
+              right: 0,
               zIndex: 1,
-              maxWidth: "360px",
+              paddingRight: "1.2rem",
+              paddingLeft: "clamp(3rem, 10vw, 8rem)",
+              paddingTop: "0.6rem",
+              paddingBottom: "0.9rem",
+              background:
+                "linear-gradient(to left, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0.0) 100%)",
+              textAlign: "right",
             }}
           >
-            {chapter.imageCredit}
-          </p>
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.5rem",
+                color: "rgba(230, 224, 212, 0.78)",
+                textShadow: "0 1px 2px rgba(0,0,0,0.35)",
+                maxWidth: "360px",
+                marginLeft: "auto",
+              }}
+            >
+              {chapter.imageCredit}
+            </p>
+          </div>
         )}
       </div>
 

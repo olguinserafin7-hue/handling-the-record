@@ -1,0 +1,97 @@
+Fix duplicate section labels and repeated titles throughout the site.
+
+CURRENT PROBLEM:
+Some pages show redundant labels/titles, for example:
+- “03 — AN IMAGINED LANDSCAPE FROM ITALY” appears at the top of the page
+- then another red label appears below: “03 — AN IMAGINED LANDSCAPE”
+
+This feels repetitive and clutters the page.
+
+GOAL:
+Each section should have only one clear section label and one clear title hierarchy.
+
+RULE:
+Do not show the same chapter number/title twice in the same visual scene.
+
+For text-based editorial pages:
+Use this structure only:
+
+1. Small kicker label:
+03 — MAIN THREAD
+
+2. Main title:
+An Imagined Landscape From Italy
+
+3. Optional deck / large opening sentence:
+Sometime in the early 1880s, California real estate developer John P. Woodbury traveled to Italy and encountered deodar cedars in a park.
+
+4. Body text below.
+
+Do NOT also show:
+03 — AN IMAGINED LANDSCAPE FROM ITALY
+and
+03 — AN IMAGINED LANDSCAPE
+
+Choose one label system and apply it consistently.
+
+PREFERRED STRUCTURE:
+For main thread sections:
+
+Small label:
+03 — MAIN THREAD
+
+Large title:
+An Imagined Landscape From Italy
+
+For subthread portals:
+
+Small label:
+PULL THIS THREAD
+
+Large title:
+Imagined Altadenas
+
+For archive notes:
+
+Small label:
+ARCHIVE NOTE
+
+For source captions:
+
+Small caption only, no repeated title.
+
+IMPLEMENTATION:
+Audit all components and data fields that render labels:
+- ScrollyScene
+- MainChapter
+- SectionHeader
+- ChapterIntro
+- TextPanel
+- HorizontalMainSpine
+- SubthreadPage
+- ArchiveCaption
+
+Check whether both `label` and `chapter` or both `sectionTitle` and `headline` are being displayed at the same time.
+
+If a section has:
+label: "03 — AN IMAGINED LANDSCAPE FROM ITALY"
+and
+title: "An Imagined Landscape From Italy"
+
+Then render only:
+label: "03 — MAIN THREAD"
+title: "An Imagined Landscape From Italy"
+
+Do not repeat the full title in the small label.
+
+STYLE:
+Keep the small label quiet and editorial:
+- uppercase
+- letter-spaced
+- muted red or gray
+- small size
+- never visually competing with the title
+
+Make the main title the clear visual anchor.
+
+Apply this fix globally so every section has a clean hierarchy with no duplicate headings.
