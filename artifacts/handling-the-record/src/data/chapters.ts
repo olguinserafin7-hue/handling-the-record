@@ -61,7 +61,7 @@ const thesis: Chapter = {
 
 const ctl: Chapter = {
   id: "christmas-tree-lane",
-  chapterLabel: "01 — Main Thread",
+  chapterLabel: "01",
   title: "Christmas Tree Lane",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
@@ -112,7 +112,7 @@ const ctl: Chapter = {
 
 const deodar: Chapter = {
   id: "deodar",
-  chapterLabel: "02 — Main Thread",
+  chapterLabel: "02",
   title: "A Tree From the Himalaya",
   theme: "dark-sticky",
   image: "/images/deodar-himalaya/de-fabeck-deodar-forest.png",
@@ -157,7 +157,7 @@ const deodar: Chapter = {
 
 const imagined: Chapter = {
   id: "imagined-landscape",
-  chapterLabel: "03 — Main Thread",
+  chapterLabel: "03",
   title: "An Imagined Landscape From Italy",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-scpnb-martin.jpg",
@@ -191,7 +191,7 @@ const imagined: Chapter = {
 
 const seeds: Chapter = {
   id: "seeds-1883",
-  chapterLabel: "04 — Main Thread",
+  chapterLabel: "04",
   title: "The Seeds, 1883",
   theme: "dark-sticky",
   image: "/images/seeds/woodbury-house-1883.webp",
@@ -231,7 +231,7 @@ const seeds: Chapter = {
 
 const planting: Chapter = {
   id: "planting-1885",
-  chapterLabel: "05 — Main Thread",
+  chapterLabel: "05",
   title: "The Planting, 1885",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
@@ -282,7 +282,7 @@ const planting: Chapter = {
 
 const mansion: Chapter = {
   id: "mansion",
-  chapterLabel: "06 — Main Thread",
+  chapterLabel: "06",
   title: "The Mansion That Was Never Built",
   theme: "light",
   beats: [
@@ -311,7 +311,7 @@ const mansion: Chapter = {
 
 const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
-  chapterLabel: "07 — Main Thread",
+  chapterLabel: "07",
   title: "What the Archive Keeps and Erases",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
@@ -355,7 +355,7 @@ const archiveChapter: Chapter = {
 
 const sphinx: Chapter = {
   id: "sphinx-ranch",
-  chapterLabel: "08 — Main Thread",
+  chapterLabel: "08",
   title: "The Sphinx Ranch Journals",
   theme: "dark-sticky",
   image: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
@@ -401,7 +401,7 @@ const sphinx: Chapter = {
 
 const closest: Chapter = {
   id: "closest-images",
-  chapterLabel: "09 — Main Thread",
+  chapterLabel: "09",
   title: "The Closest Images We Found",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
@@ -442,7 +442,7 @@ const closest: Chapter = {
 
 const trees: Chapter = {
   id: "trees-remain",
-  chapterLabel: "10 — Main Thread",
+  chapterLabel: "10",
   title: "The Trees Remain",
   theme: "dark-sticky",
   image: "/images/ctl-night/crowd-eaton-fire.webp",
@@ -487,7 +487,7 @@ const trees: Chapter = {
 
 const outro: Chapter = {
   id: "our-archive",
-  chapterLabel: "11 — Main Thread",
+  chapterLabel: "11",
   title: "Our Archive, and Yours to Come",
   theme: "light",
   beats: [
