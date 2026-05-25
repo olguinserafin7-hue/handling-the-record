@@ -164,9 +164,9 @@ const imagined: Chapter = {
   chapterLabel: "03 — A Vision to Transpose",
   title: "A Vision to Transpose",
   theme: "dark-sticky",
-  image: "/images/christmas-tree-lane/ctl-scpnb-martin.jpg",
+  image: "/images/christmas-tree-lane/ctl-scpnb-martin-touring-car.webp",
   imageAlt:
-    "A touring car drives down Christmas Tree Lane between two unbroken walls of mature deodar cedars receding into mist.",
+    "An open touring car with several passengers paused on Christmas Tree Lane, framed by two unbroken walls of mature deodar cedars that recede into the distance toward the San Gabriel foothills.",
   imageCredit:
     "Frederick W. Martin — Security Pacific National Bank Collection",
   overlayOpacity: 0.45,
