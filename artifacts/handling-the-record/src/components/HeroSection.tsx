@@ -12,7 +12,7 @@ export default function HeroSection() {
         flexDirection: "column",
         justifyContent: "flex-end",
         paddingBottom: "clamp(3rem, 6svh, 5rem)",
-        backgroundImage: "url('/images/hero/altadena-foothill-1880s.png')",
+        backgroundImage: "url('/images/hero/altadena-foothill-mountains.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center top",
         backgroundRepeat: "no-repeat",
