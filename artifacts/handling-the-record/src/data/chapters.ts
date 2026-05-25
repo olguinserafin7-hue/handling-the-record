@@ -84,7 +84,7 @@ const ctl: Chapter = {
       id: "ctl-2",
       type: "text",
       align: "left",
-      body: "In January 2025, the Eaton Fire burned through this neighborhood. When we drove up the avenue ten days later, the deodars were still standing.",
+      body: "In January 2025, the Eaton Fire burned through this neighborhood. The deodars held the line — their canopy remained largely intact, sheltering the community of houses beneath them while structures on the surrounding blocks burned.",
     },
     {
       id: "ctl-3",
@@ -471,7 +471,7 @@ const trees: Chapter = {
       id: "trees-2",
       type: "text",
       align: "left",
-      body: "They survived the Eaton Fire of January 2025. We drove up Santa Rosa Avenue ten days after. The street was passable. The structures around it were in various states of ruin. The deodars were there.",
+      body: "They survived the Eaton Fire of January 2025 — and the houses beneath them did too. While structures on the surrounding blocks were left in various states of ruin, the deodar canopy held, and the community along Santa Rosa Avenue was sheltered beneath it.",
     },
     {
       id: "trees-3",
