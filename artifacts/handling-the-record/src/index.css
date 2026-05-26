@@ -254,3 +254,25 @@ html.is-restoring-scroll body {
   outline: 1px dotted rgba(255, 255, 255, 0.7);
   outline-offset: 3px;
 }
+
+.linked-story-beat {
+  font-size: clamp(1.35rem, 2vw, 2.4rem);
+  line-height: 1.38;
+  letter-spacing: -0.01em;
+  max-width: 920px;
+}
+.linked-story-beat .inline-thread-link {
+  color: inherit;
+  font-style: italic;
+  text-decoration: none;
+  cursor: pointer;
+}
+.linked-story-beat .inline-thread-link:hover,
+.linked-story-beat .inline-thread-link:focus-visible {
+  opacity: 0.82;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: currentColor;
+}

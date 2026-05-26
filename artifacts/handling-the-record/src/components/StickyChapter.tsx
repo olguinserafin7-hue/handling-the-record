@@ -240,6 +240,7 @@ function DarkBeat({
               ) : (
                 <p
                   key={i}
+                  className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
                   style={
                     beat.editorial
                       ? {
@@ -251,6 +252,15 @@ function DarkBeat({
                           color: "#f2ede4",
                           lineHeight: 1.28,
                           maxWidth: "850px",
+                        }
+                      : beat.inlineThreadLink
+                      ? {
+                          fontFamily: "'Cormorant Garamond', Georgia, serif",
+                          fontSize: "clamp(1.35rem, 2vw, 2.4rem)",
+                          color: "rgba(232, 222, 208, 0.92)",
+                          lineHeight: 1.38,
+                          letterSpacing: "-0.01em",
+                          maxWidth: "920px",
                         }
                       : {
                           fontFamily: "'Cormorant Garamond', Georgia, serif",

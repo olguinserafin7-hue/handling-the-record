@@ -231,6 +231,7 @@ function LightBeat({
             {beat.body.split("\n\n").map((para, pi) => (
               <p
                 key={pi}
+                className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
                 style={
                   beat.editorial
                     ? {
@@ -242,6 +243,16 @@ function LightBeat({
                         color: "hsl(30 10% 12%)",
                         lineHeight: 1.28,
                         maxWidth: "850px",
+                        marginTop: pi > 0 ? "1.6rem" : 0,
+                      }
+                    : beat.inlineThreadLink
+                    ? {
+                        fontFamily: "'Cormorant Garamond', Georgia, serif",
+                        fontSize: "clamp(1.35rem, 2vw, 2.4rem)",
+                        color: "hsl(30 10% 14%)",
+                        lineHeight: 1.38,
+                        letterSpacing: "-0.01em",
+                        maxWidth: "920px",
                         marginTop: pi > 0 ? "1.6rem" : 0,
                       }
                     : {

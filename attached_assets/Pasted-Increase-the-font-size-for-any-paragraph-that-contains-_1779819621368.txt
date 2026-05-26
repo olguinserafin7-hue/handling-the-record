@@ -1,0 +1,62 @@
+Increase the font size for any paragraph that contains an embedded inline thread link.
+
+CURRENT ISSUE:
+Paragraphs with embedded links, such as “Himalayas,” “irrigation channels,” or other inline subthread links, sometimes feel too small. Since these linked words are important narrative gateways, the whole paragraph should read as a larger editorial beat.
+
+GOAL:
+Any paragraph containing an inline thread link should be styled larger than normal body copy.
+
+CHANGE:
+Create a class for paragraphs that contain embedded thread links, such as:
+
+.linked-story-beat
+
+Apply it to any paragraph containing:
+- inline-thread-link
+- Himalayas link
+- irrigation channels link
+- what already lived here link
+- any future inline subthread link
+
+SUGGESTED CSS:
+
+.linked-story-beat {
+  font-size: clamp(1.35rem, 2vw, 2.4rem);
+  line-height: 1.38;
+  letter-spacing: -0.01em;
+  max-width: 920px;
+}
+
+.linked-story-beat .inline-thread-link {
+  color: inherit;
+  font-style: italic;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.linked-story-beat .inline-thread-link:hover {
+  opacity: 0.82;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: currentColor;
+}
+
+IMPORTANT:
+Do not make every paragraph on the site huge.
+Only increase paragraphs that contain embedded inline thread links.
+
+Do not use red link styling.
+Do not use default blue links.
+Do not add visible underlines unless the user hovers/focuses.
+Keep the links subtle and editorial.
+
+APPLY TO EXISTING LINKED PARAGRAPHS:
+- The “Himalayas” paragraph in 02 — Wood of the Gods
+- The “irrigation channels” paragraph in 04 — The Seeds Arrive
+- Any paragraph with “what already lived here” if linked to What Lives Here
+- Any future paragraph containing inline subthread links
+
+FINAL EFFECT:
+Linked paragraphs should feel like important scrollytelling beats: larger, slower, and more intentional, while the embedded link remains quiet and discoverable.
