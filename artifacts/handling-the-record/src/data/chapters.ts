@@ -6,6 +6,12 @@ export interface InlineThreadLink {
   tooltip?: string;
 }
 
+export interface InlineExternalLink {
+  word: string;
+  href: string;
+  ariaLabel?: string;
+}
+
 export interface TextBeat {
   id: string;
   type: "text" | "quote" | "archive" | "researcher" | "image";
@@ -15,6 +21,7 @@ export interface TextBeat {
   align?: "left" | "center";
   editorial?: boolean;
   inlineThreadLink?: InlineThreadLink;
+  inlineExternalLink?: InlineExternalLink;
   archiveStatus?: ArchiveStatus;
   archiveNote?: string;
   researcherName?: string;
@@ -367,6 +374,11 @@ const archiveChapter: Chapter = {
       type: "text",
       align: "left",
       body: "At the Altadena Historical Society, the shelves hold a history of the \u201cGolden Years\u201d of Altadena. The story begins with the Spanish rancho, as if it all began there. Then come property maps, subdivision plans, portraits of landowners, ranch houses, family interiors, and Christmas ceremonies.",
+      inlineExternalLink: {
+        word: "Altadena Historical Society",
+        href: "https://www.altadenahistoricalsociety.org/",
+        ariaLabel: "Altadena Historical Society website",
+      },
     },
     {
       id: "archive-4",

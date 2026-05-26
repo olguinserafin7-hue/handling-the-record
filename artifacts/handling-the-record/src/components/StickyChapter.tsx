@@ -4,6 +4,7 @@ import type {
   TextBeat,
   ArchiveStatus,
   InlineThreadLink,
+  InlineExternalLink,
 } from "../data/chapters";
 import { saveMainThreadPosition } from "../lib/scrollRestore";
 
@@ -42,6 +43,40 @@ function renderBodyWithInlineLink(
     nodes.push(part);
   });
   return nodes;
+}
+
+function renderBodyWithExternalLink(
+  node: React.ReactNode,
+  link: InlineExternalLink | undefined,
+): React.ReactNode {
+  if (!link) return node;
+  const wrap = (text: string, keyPrefix: string): React.ReactNode => {
+    const idx = text.lastIndexOf(link.word);
+    if (idx === -1) return text;
+    return (
+      <>
+        {text.slice(0, idx)}
+        <a
+          key={`${keyPrefix}-ext`}
+          className="inline-thread-link"
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={link.ariaLabel}
+        >
+          {link.word}
+        </a>
+        {text.slice(idx + link.word.length)}
+      </>
+    );
+  };
+  if (typeof node === "string") return wrap(node, "str");
+  if (Array.isArray(node)) {
+    return node.map((n, i) =>
+      typeof n === "string" ? <span key={i}>{wrap(n, `arr-${i}`)}</span> : n,
+    );
+  }
+  return node;
 }
 
 function DarkBeat({
@@ -270,10 +305,13 @@ function DarkBeat({
                         }
                   }
                 >
-                  {renderBodyWithInlineLink(
-                    line,
-                    beat.inlineThreadLink,
-                    handleInlineNavigate,
+                  {renderBodyWithExternalLink(
+                    renderBodyWithInlineLink(
+                      line,
+                      beat.inlineThreadLink,
+                      handleInlineNavigate,
+                    ),
+                    beat.inlineExternalLink,
                   )}
                 </p>
               )
