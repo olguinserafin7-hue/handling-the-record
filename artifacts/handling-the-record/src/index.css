@@ -236,16 +236,21 @@ html.is-restoring-scroll body {
 }
 
 .inline-thread-link {
-  color: #9d3b32;
+  color: inherit;
+  font-style: italic;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 180ms ease, text-decoration-color 180ms ease;
+}
+.inline-thread-link:hover {
+  opacity: 0.82;
   text-decoration: underline;
   text-decoration-style: dotted;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(157, 59, 50, 0.85);
-  cursor: pointer;
-  transition: color 0.18s ease, text-decoration-color 0.18s ease;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
 }
-.inline-thread-link:hover {
-  color: #7f2f28;
-  text-decoration-color: #7f2f28;
+.inline-thread-link:focus-visible {
+  outline: 1px dotted rgba(255, 255, 255, 0.7);
+  outline-offset: 3px;
 }
