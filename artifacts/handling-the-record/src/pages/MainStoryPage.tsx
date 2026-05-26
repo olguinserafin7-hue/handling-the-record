@@ -4,7 +4,7 @@ import StickyChapter from "../components/StickyChapter";
 import LightChapter from "../components/LightChapter";
 import SubthreadPortal from "../components/SubthreadPortal";
 import HorizontalPullThread from "../components/HorizontalPullThread";
-import GuidedPrompt from "../components/GuidedPrompt";
+import MethodInterlude from "../components/MethodInterlude";
 import SourcesSection from "../components/SourcesSection";
 import ContributeSection from "../components/ContributeSection";
 import AboutSection from "../components/AboutSection";
@@ -46,9 +46,9 @@ export default function MainStoryPage() {
           );
         }
 
-        if (item.kind === "prompt") {
+        if (item.kind === "interlude") {
           return (
-            <GuidedPrompt key={`prompt-${idx}`} {...item.data} />
+            <MethodInterlude key={`interlude-${idx}`} {...item.data} />
           );
         }
 

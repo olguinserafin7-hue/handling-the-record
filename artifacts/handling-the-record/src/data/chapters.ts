@@ -33,14 +33,16 @@ export type StoryItem =
   | { kind: "portal"; slug: string }
   | { kind: "pullThread"; slug: string }
   | {
-      kind: "prompt";
+      kind: "interlude";
       data: {
         title: string;
-        body?: string;
-        question?: string;
-        link?: { label: string; href: string };
+        body: string;
+        question: string;
         label?: string;
-        variant?: "inset" | "invitation";
+        layout?: "A" | "B";
+        image?: string;
+        imageAlt?: string;
+        imageCaption?: string;
       };
     };
 
@@ -540,12 +542,11 @@ export const storyItems: StoryItem[] = [
   { kind: "chapter", data: thesis },
   { kind: "chapter", data: ctl },
   {
-    kind: "prompt",
+    kind: "interlude",
     data: {
-      label: "Method Note",
-      variant: "inset",
+      layout: "A",
       title: "Start Somewhere Small",
-      body: "This is how the project began: not with certainty, but with a question that would not leave us alone. Archival research rarely begins differently. It begins with a street, a tree, a name, a photograph, a place you pass without fully understanding.",
+      body: "This is how the project began: not with certainty, but with a question that would not leave us alone. Archival research often begins with something small — a street, a tree, a name, a photograph, a place you pass without fully understanding.",
       question:
         "What place, object, name, or story in your own community would you want to follow?",
     },
@@ -559,37 +560,61 @@ export const storyItems: StoryItem[] = [
   { kind: "pullThread", slug: "land-and-claims" },
   { kind: "chapter", data: planting },
   {
-    kind: "prompt",
+    kind: "interlude",
     data: {
-      label: "Method Note",
-      variant: "inset",
+      layout: "B",
       title: "What the Archive Makes Visible",
-      body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. The gap we found in the labor record was not an oversight to correct; it was the shape the archive took.",
+      body: "The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs. The absence of the laborers was not an oversight to correct; it was the shape the archive had been built to take.",
       question:
-        "Search for the missing term. What happens when nothing appears?",
+        "What does this archive make easy to find? What does it make difficult to find?",
+      image: "/images/archive-process/img_6858.webp",
+      imageAlt:
+        "Cabinet drawers and large-format photo boxes at the Altadena Historical Society, labelled by subject and decade.",
+      imageCaption:
+        "Cabinet drawers and large-format photo boxes — labelled by subject and decade. Altadena Historical Society.",
     },
   },
 
   // ACT III — THE GAP BECOMES THE ARGUMENT
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
+  {
+    kind: "interlude",
+    data: {
+      layout: "B",
+      title: "Handling the Record",
+      body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. To see the gap, we had to handle the record itself — to feel its weight, to read its labels, to encounter what it had been built to keep.",
+      question:
+        "What changes when history is encountered as a physical object?",
+      image: "/images/archive-process/img_6873.webp",
+      imageAlt:
+        "An archive box label — collection numbers added, partially obscured, and revised over time.",
+      imageCaption:
+        "An archive box label — collection numbers added, partially obscured, and revised. Altadena Historical Society.",
+    },
+  },
   { kind: "pullThread", slug: "the-work-of-looking" },
   { kind: "pullThread", slug: "black-community-archive-silence" },
+  {
+    kind: "interlude",
+    data: {
+      layout: "A",
+      title: "When Nothing Appears",
+      body: "Sometimes the search returned nothing. No names. No photographs. No wage records. But absence was not empty; it became evidence of what the archive had not been built to hold.",
+      question: "What happens when the missing term produces no result?",
+    },
+  },
   { kind: "chapter", data: sphinx },
   { kind: "chapter", data: closest },
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
   {
-    kind: "prompt",
+    kind: "interlude",
     data: {
-      label: "Reader Invitation",
-      variant: "invitation",
-      title: "Your Question Is As Valid As Ours Was",
-      body: "What we found is incomplete. That incompleteness is part of the record. This project began with a tree and a question; it led us to more questions than answers. Start somewhere small, and follow what nags at you.",
-      link: {
-        label: "How to visit an archive",
-        href: "/subthreads/the-work-of-looking#how-to-visit-an-archive",
-      },
+      layout: "A",
+      title: "The Archive Is Unfinished",
+      body: "This project began with a tree and a question. It led us to more questions than answers. The archive remains unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
+      question: "What record could you add?",
     },
   },
 ];

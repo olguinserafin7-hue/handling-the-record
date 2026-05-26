@@ -1,0 +1,121 @@
+Make the archive method notes more substantial and integrated.
+
+CURRENT PROBLEM:
+The method notes currently feel like small buffer sections between major story chapters. They do not feel important enough, even though “Handling the Record” is one of the central ideas of the website.
+
+GOAL:
+Turn the method notes into full-page or near-full-page editorial interludes. They should feel like part of the main scrollytelling experience, not like small side notes.
+
+CONCEPT:
+The website has two intertwined stories:
+1. The story of Christmas Tree Lane and the deodars.
+2. The story of how we handled the archive: entering, searching, requesting, reading, failing, and following fragments.
+
+The method notes should make that second story visible.
+
+DESIGN CHANGE:
+Create a reusable component called MethodInterlude.
+
+Each MethodInterlude should:
+- take up 85vh to 100vh
+- have generous margins
+- include a small uppercase label: METHOD NOTE
+- include a large serif title
+- include one short body paragraph
+- include one italic reader prompt or question
+- optionally include one archive-process image
+- feel quiet, serious, and editorial
+
+Do not make method notes small horizontal strips.
+Do not make them look like classroom worksheets.
+Do not use bright red body text.
+Do not use card shadows or app-like boxes.
+
+VISUAL OPTIONS:
+Alternate between these two layouts:
+
+Option A — Text-led full page:
+- warm ivory background
+- centered or slightly right-aligned text column
+- thin vertical rule on the left
+- large serif title
+- one short paragraph
+- one italic prompt
+
+Option B — Image + method:
+- archive-process image on the left
+- method text on the right
+- full-height or near-full-height section
+- image should show hands, folders, boxes, labels, finding aids, or documents
+- use quiet captions
+
+METHOD INTERLUDES TO CREATE:
+
+1. Start Somewhere Small
+Place after “A Street We Did Not Know.”
+
+Text:
+This is how the project began: not with certainty, but with a question that would not leave us alone. Archival research often begins with something small — a street, a tree, a name, a photograph, a place you pass without fully understanding.
+
+Prompt:
+What place, object, name, or story in your own community would you want to follow?
+
+2. What the Archive Makes Visible
+Place after “The Labor the Archive Failed to Hold.”
+
+Text:
+The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs.
+
+Prompt:
+What does this archive make easy to find? What does it make difficult to find?
+
+3. Handling the Record
+Place before or after “What the Archive Keeps.”
+
+Text:
+The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. To see the gap, we had to handle the record itself.
+
+Prompt:
+What changes when history is encountered as a physical object?
+
+4. When Nothing Appears
+Place before “A Nearby Trace” or before “The Closest Traces.”
+
+Text:
+Sometimes the search returned nothing. No names. No photographs. No wage records. But absence was not empty; it became evidence of what the archive had not been built to hold.
+
+Prompt:
+What happens when the missing term produces no result?
+
+5. The Archive Is Unfinished
+Place near the end before Sources / Contribute.
+
+Text:
+This project began with a tree and a question. It led us to more questions than answers. The archive remains unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.
+
+Prompt:
+What record could you add?
+
+STYLE:
+Use the same editorial typography as the rest of the site:
+- serif titles
+- charcoal body text
+- small sans-serif uppercase labels
+- warm ivory background
+- muted red only for the small “METHOD NOTE” label
+- thin rules
+- no bright blocks
+- no app UI
+
+PACING:
+These method interludes should slow the reader down.
+Use min-height: 85vh or 100vh.
+Do not let them collapse into small buffers.
+Give them enough space to feel like intentional pauses in the story.
+
+IMAGE USE:
+Use archive-process photos only in these method interludes and in “The Work of Looking” subthread.
+Do not overlay archive-process images on top of Christmas Tree Lane story images.
+
+FINAL EFFECT:
+The method notes should feel like a second spine running through the website. They should connect the viewer’s experience of reading the site to our experience of handling the archive.
