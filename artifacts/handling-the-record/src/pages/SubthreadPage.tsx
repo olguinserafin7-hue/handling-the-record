@@ -192,6 +192,67 @@ function Section({ section }: { section: SubthreadSection }) {
     );
   }
 
+  if (section.type === "book-covers" && section.bookCovers?.length) {
+    return (
+      <div
+        style={{
+          ...col,
+          marginTop: "clamp(1.2rem, 2svh, 1.8rem)",
+          marginBottom: "clamp(1.8rem, 3svh, 2.5rem)",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "flex-end",
+            gap: "clamp(0.8rem, 2vw, 1.6rem)",
+            flexWrap: "wrap",
+          }}
+        >
+          {section.bookCovers.map((cover) => (
+            <figure
+              key={cover.src}
+              style={{
+                margin: 0,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                width: "clamp(96px, 14vw, 140px)",
+              }}
+            >
+              <img
+                src={cover.src}
+                alt={cover.title}
+                loading="lazy"
+                style={{
+                  display: "block",
+                  width: "100%",
+                  height: "auto",
+                  filter: "grayscale(35%) contrast(0.94)",
+                  boxShadow: "0 2px 10px rgba(40, 30, 20, 0.18)",
+                }}
+              />
+              <figcaption
+                style={{
+                  marginTop: "0.55rem",
+                  fontFamily: "'Cormorant Garamond', Georgia, serif",
+                  fontStyle: "italic",
+                  fontSize: "0.78rem",
+                  color: "hsl(30 10% 42%)",
+                  textAlign: "center",
+                  lineHeight: 1.4,
+                }}
+              >
+                {cover.title}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   if (section.type === "heading") {
     return (
       <div

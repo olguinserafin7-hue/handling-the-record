@@ -4,7 +4,13 @@ export type SubthreadSectionType =
   | "image"
   | "archive-note"
   | "researcher"
-  | "heading";
+  | "heading"
+  | "book-covers";
+
+export interface BookCover {
+  src: string;
+  title: string;
+}
 
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
@@ -28,6 +34,7 @@ export interface SubthreadSection {
   archiveNote?: string;
   researcherName?: string;
   inlineExternalLink?: InlineExternalLink;
+  bookCovers?: BookCover[];
 }
 
 export interface Subthread {
@@ -398,6 +405,23 @@ export const subthreads: Subthread[] = [
         type: "text",
         content:
           "Altadena was also home to Octavia Butler, whose imaginaries moved in a very different direction. Butler's science fiction explored race, gender, power, survival, and Black futurity. In 1995, she became the first science fiction writer to receive a MacArthur Fellowship.\n\nButler bought a home in Altadena for herself and her mother, who had supported her through years of writing and work. Her 1993 novel Parable of the Sower is set in a dystopian 2020s California shaped by climate instability, economic collapse, and social fragmentation. The novel begins in Robledo, a fictional version of Altadena, and follows its characters north through a California landscape of highways, fire, fear, and community-building.",
+      },
+      {
+        type: "book-covers",
+        bookCovers: [
+          {
+            src: "/images/imagined-altadenas/butler-kindred.jpg",
+            title: "Kindred (1979)",
+          },
+          {
+            src: "/images/imagined-altadenas/butler-mind-of-my-mind.jpg",
+            title: "Mind of My Mind (1977)",
+          },
+          {
+            src: "/images/imagined-altadenas/butler-parable-of-the-sower.jpg",
+            title: "Parable of the Sower (1993)",
+          },
+        ],
       },
       {
         type: "text",
