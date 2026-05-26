@@ -1366,6 +1366,89 @@ export const subthreads: Subthread[] = [
     ],
   },
   {
+    id: "closest-images",
+    slug: "closest-images",
+    title: "The Closest Images We Found",
+    subtitle:
+      "Fair Oaks Ranch, Chinese agricultural labor, and the contour of an archival absence.",
+    threadLabel: "Subthread \u2014",
+    category: "Archive Process",
+    summary:
+      "Photographs from Fair Oaks Ranch offer the nearest visual evidence we found of Chinese agricultural laborers in the San Gabriel foothills during the same period as the deodar planting on Christmas Tree Lane.",
+    openingImage:
+      "/images/fair-oaks/cranks-ranch-grape-picking.png",
+    openingImageCaption:
+      "Grape Picking, Cranks\u2019 Ranch \u2014 a foothill vineyard scene from the 1880s, the same kind of operation and labor Fair Oaks Ranch was photographed performing.",
+    openingImageDate: "1880s",
+    openingImageInstitution: "The Huntington Library Collections",
+    portalImage: "/images/fair-oaks/cranks-ranch-grape-picking.png",
+    sections: [
+      { type: "heading", content: "The Same Foothills, the Same Decade" },
+      {
+        type: "text",
+        content:
+          "The Fair Oaks Ranch was another property in the same San Gabriel foothills, from the same era, tied to the same kind of hard agricultural labor. It left photographs: workers picking grapes, drying apricots in the sun.",
+      },
+      {
+        type: "text",
+        content:
+          "And then these: Chinese men at work, or standing and facing the camera with the particular stillness of someone who knows they are being photographed and is uncertain what for. The adobe house where they would sleep.",
+      },
+
+      { type: "heading", content: "What the Photographs Show" },
+      {
+        type: "image",
+        imagePath: "/images/fair-oaks/fair-oaks-grape-picking-1.png",
+        imageCaption:
+          "Fair Oaks Ranch \u2014 Chinese picking grapes. A worker stands facing the camera at the edge of the vine row, baskets and tools around him.",
+        imageDate: "c. 1885",
+        imageInstitution: "The Huntington Library Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fair-oaks/fair-oaks-grape-picking-2.png",
+        imageCaption:
+          "Fair Oaks Ranch \u2014 Chinese picking grapes. A worker stands beside a loaded wagon at the edge of the vineyard, the San Gabriel foothills rising behind.",
+        imageDate: "c. 1885",
+        imageInstitution: "The Huntington Library Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fair-oaks/fair-oaks-adobe-house.png",
+        imageCaption:
+          "Fair Oaks Ranch \u2014 Adobe house of Chinese help. Cyanotype reproduction from the Crank papers; the original print is dated 1894 with notes added in 1936.",
+        imageDate: "c. 1894",
+        imageInstitution: "The Huntington Library Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fair-oaks/fair-oaks-chinese-man-adobe.png",
+        imageCaption:
+          "Fair Oaks Ranch \u2014 Chinese man before adobe house. Cyanotype reproduction from the Crank papers; the original print is dated 1894 with notes added in 1936.",
+        imageDate: "c. 1894",
+        imageInstitution: "The Huntington Library Collections",
+      },
+
+      { type: "heading", content: "A Nearby Presence" },
+      {
+        type: "text",
+        content:
+          "Just as with the \u201CChinamen\u201D mentioned in the Sphinx Ranch journals, we do not know if these men are connected in any direct way to the people who planted the deodars. But they are the closest images we found: Chinese agricultural laborers in the San Gabriel foothills in the 1880s.",
+      },
+      {
+        type: "text",
+        content:
+          "They are the contour of an archival absence: documents that prove a presence the archive was not designed to hold.",
+      },
+      {
+        type: "archive-note",
+        archiveStatus: "partial",
+        archiveNote:
+          "Five photographs of Chinese agricultural labor in the San Gabriel foothills, c. 1880s\u20131890s. Huntington Library Collections (Cranks\u2019 Ranch and Fair Oaks Ranch / Crank papers). No direct connection to Christmas Tree Lane confirmed. They document a nearby presence, not the planting itself.",
+      },
+    ],
+  },
+  {
     id: "sphinx-ranch-journals",
     slug: "sphinx-ranch-journals",
     title: "The Sphinx Ranch Journals",

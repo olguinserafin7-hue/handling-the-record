@@ -1,0 +1,100 @@
+Create a new subthread for “The Closest Images We Found” / Fair Oaks Ranch and embed it as an inline link in the main thread.
+
+MAIN THREAD TARGET:
+09 — The Closest Traces
+
+CURRENT TEXT IN MAIN THREAD:
+We looked for the closest images we could find.
+We wanted to see.
+We could not.
+We found something near to the thing instead.
+
+CHANGE:
+Make the words “closest images” an inline clickable subthread link.
+
+Link target:
+/subthreads/closest-images
+
+If you prefer a clearer slug, use:
+/subthreads/fair-oaks-ranch
+
+Use whichever route you create, but make sure the link works.
+
+STYLE FOR INLINE LINK:
+Use the same subtle inline-thread-link style as the other embedded links:
+- inherit text color
+- italic or very subtle emphasis
+- no red by default
+- no blue default link
+- no underline by default
+- dotted underline only on hover/focus
+- cursor pointer
+
+RETURN BEHAVIOR:
+When the user clicks “closest images,” save the current main-thread scroll position.
+When the user clicks “Return to main thread” from the subthread, return them to 09 — The Closest Traces, not the top of the homepage.
+
+NEW SUBTHREAD PAGE:
+Create a dedicated subthread page titled:
+
+The Closest Images We Found
+
+Optional subtitle:
+Fair Oaks Ranch, Chinese agricultural labor, and the contour of an archival absence
+
+SUBTHREAD TEXT:
+Use this text, cleaned slightly for public-facing tone:
+
+The Fair Oaks Ranch was another property in the same San Gabriel foothills, from the same era, tied to the same kind of hard agricultural labor. It left photographs: workers picking grapes, drying apricots in the sun.
+
+And then these: Chinese men at work, or standing and facing the camera with the particular stillness of someone who knows they are being photographed and is uncertain what for. The adobe house where they would sleep.
+
+Just as with the “Chinamen” mentioned in the Sphinx Ranch Journal, we do not know if these men are connected in any direct way to the people who planted the deodars. But they are the closest images we found: Chinese agricultural laborers in the San Gabriel foothills in the 1880s.
+
+They are the contour of an archival absence: documents that prove a presence the archive was not designed to hold.
+
+ARCHIVE ITEMS:
+Add the following archive items as captions/source notes:
+
+- Grape Picking, Cranks’ Ranch — 1880s — The Huntington Library Collections.
+- Fair Oaks Ranch Chinese picking grapes — c. 1885 — The Huntington Library Collections.
+- Fair Oaks Ranch Chinese picking grapes — c. 1885 — The Huntington Library Collections.
+- Fair Oaks Ranch, Adobe house of Chinese help — c. 1885 — The Huntington Library Collections.
+- Fair Oaks Ranch Chinese man before adobe house — c. 1885 — The Huntington Library Collections.
+
+IMAGES:
+Use the photos I upload for this subthread.
+Place them as an archival image sequence, not as random thumbnails.
+
+Preferred layout:
+1. A strong full-width or large opening image from Fair Oaks Ranch.
+2. A two-column image/text sequence for the grape-picking and adobe-house images.
+3. Captions beneath each image.
+4. Use object-fit: contain when the whole photograph matters.
+5. Use object-fit: cover only if the crop is intentional and does not cut off important evidence.
+
+DESIGN:
+Keep the same editorial style:
+- warm ivory background
+- serif title and body
+- small uppercase labels
+- thin rules
+- quiet captions
+- no app-like cards
+- no heavy shadows
+- no default blue links
+
+SUBTHREAD INDEX:
+Add this to the Subthreads index.
+
+Index title:
+The Closest Images We Found
+
+Index summary:
+Photographs from Fair Oaks Ranch offer the nearest visual evidence we found of Chinese agricultural laborers in the San Gabriel foothills during the same period as the deodar planting.
+
+IMPORTANT:
+Do not paste the full subthread text into the main homepage.
+Keep the main thread short and paced.
+Only embed the subthread through the words “closest images” in 09 — The Closest Traces.
+Do not overstate the evidence. Make clear these images are nearby traces, not proof of who planted Christmas Tree Lane.

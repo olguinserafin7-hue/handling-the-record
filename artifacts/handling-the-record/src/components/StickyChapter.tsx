@@ -99,6 +99,16 @@ function DarkBeat({
   };
 
   if (beat.type === "quote") {
+    const headlineContent = beat.headline
+      ? renderBodyWithExternalLink(
+          renderBodyWithInlineLink(
+            beat.headline,
+            beat.inlineThreadLink,
+            handleInlineNavigate,
+          ),
+          beat.inlineExternalLink,
+        )
+      : null;
     return (
       <div
         style={{
@@ -122,6 +132,7 @@ function DarkBeat({
             </p>
           )}
           <h2
+            className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
             style={{
               fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
               fontSize: "clamp(2rem, 5.5vw, 4.8rem)",
@@ -133,7 +144,7 @@ function DarkBeat({
               textAlign: beat.align === "center" ? "center" : "left",
             }}
           >
-            {beat.headline}
+            {headlineContent}
           </h2>
         </div>
       </div>

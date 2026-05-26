@@ -1,1 +1,1 @@
-- [Bulk font-size passes need direction-check](typography-bulk-bumps.md) — when bumping many fontSizes, never trust an inline guess about what a string represents — read its surrounding JSX or you will downsize body text thinking it's a back-link.
+- [Sticky beat inline links](sticky-beat-inline-links.md) — every beat-type branch in StickyChapter must call the inline-link helpers itself; new branches silently drop links.

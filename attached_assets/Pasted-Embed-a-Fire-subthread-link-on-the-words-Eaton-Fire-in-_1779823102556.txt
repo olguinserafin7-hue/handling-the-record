@@ -1,0 +1,116 @@
+Embed a Fire subthread link on the words “Eaton Fire” in the main thread, and create/update the dedicated Fire subthread page.
+
+MAIN THREAD TARGET:
+10 — The Trees Remain
+
+CURRENT SENTENCE:
+They survived the Eaton Fire of January 2025 — and the houses beneath them did too.
+
+CHANGE:
+Make only the words “Eaton Fire” an inline clickable subthread link.
+
+LINK TARGET:
+/subthreads/fire
+
+STYLE:
+Use the same subtle inline-thread-link style used elsewhere:
+- inherit text color
+- italic or very slight emphasis
+- no red by default
+- no blue default link
+- no underline by default
+- dotted underline only on hover/focus
+- cursor pointer
+
+RETURN BEHAVIOR:
+When the user clicks “Eaton Fire,” save the current main-thread scroll position.
+When the user clicks “Return to main thread” from the Fire subthread, return them to 10 — The Trees Remain, not the top of the homepage.
+
+NEW / UPDATED SUBTHREAD PAGE:
+Create or update the page:
+
+/subthreads/fire
+
+TITLE:
+Fire
+
+SUBTITLE:
+Recurring catastrophe, chaparral time, and the limits of the archive
+
+BODY STRUCTURE:
+
+1. Fire Was Not Background
+
+Text:
+We came to Altadena thinking about trees. The fire was in the background: a catastrophe that had already happened, the context that surrounded our project from the start. But the more we looked through the photographs in the archive, the clearer it became that fire was not background at all. It was at the core of Altadena’s history: recurring, structural, and difficult to contain within a single event.
+
+2. Photographs That Keep Returning
+
+Text:
+In one photograph from 1935, a chimney stands where a house used to be — a sight newly familiar after January 2025. Two unknown women stand in the aftermath, their backs to the camera or their faces turned away. The archive does not record their names.
+
+In another image from the same month, men from the Pasadena Water Department are on their way to fight the fire in Eaton Canyon. The photographs from 1924, 1935, 1959, 1993, 2009, and 2025 record something that reminds us of the limit of our power. They are terrifying and fascinating, and they keep returning.
+
+ARCHIVE ITEMS:
+- A Short History of Fire — Altadena Heritage.
+- Fire survey, Eaton Wash Dam — 1954 — University of Southern California Digital Library.
+- Forest fire, Altadena, California — October 1935 — Los Angeles Daily News Negatives — University of California, Los Angeles Special Collections.
+- View of the San Gabriel fire from Mount Wilson at five o’clock in the morning — 1924 — University of Southern California Digital Library.
+- Spreading mustard seeds, acting quickly to prevent possible flood damage in the Altadena brush fire region — 1935 — Herald Examiner Collection — Los Angeles Public Library.
+- Men from the Pasadena Water Department on their way to fire in Eaton Canyon below Mt. Wilson Toll Road, Altadena — 1935 — Los Angeles Times Photographic Collection — UCLA Library Digital Collections.
+- Flames head toward firemen — 1959 — Valley Times Collection — Los Angeles Public Library.
+- Luis Sinco — Station Fire — 2009 — Los Angeles Times.
+- Aftermath of forest fire, Altadena, California — October 1935 — Los Angeles Daily News Negatives — UCLA Special Collections.
+- Chimney survives fire — 1935 — Herald Examiner Collection — Los Angeles Public Library.
+- Home destroyed by forest fire, Altadena, California — October 1935 — Los Angeles Daily News Negatives — UCLA Special Collections.
+- Two unknown women in the aftermath of a forest fire, Altadena, California — October 1935 — Los Angeles Daily News Negatives — UCLA Special Collections.
+
+3. Fire Ecology
+
+Text:
+The Forest Service implemented total suppression in the early twentieth century: every fire out. For decades, the chaparral accumulated fuel.
+
+Chamise, Adenostoma fasciculatum, the most abundant shrub in Southern California chaparral, produces highly flammable resins in its leaves. It carries fire quickly through the brush, then resprouts from the root crown. The chamise does not simply endure fire. It uses it. Ceanothus seeds lie dormant in the soil for decades, waiting for the heat and smoke that will open them. Manzanita stores energy underground through every dry season and every fire, patient in a way that exceeds our vocabulary for patience.
+
+These plants evolved with fire cycles of roughly thirty to one hundred years: time enough to mature, produce seeds, and rebuild their reserves. When fires arrive too frequently, the plants cannot complete their cycle. Chaparral converts to non-native grassland. Something that took thousands of years to develop can disappear within a generation. The archive has no photograph of that conversion. It happens too slowly and too quickly at once.
+
+ARCHIVE ITEMS:
+- Herman Schultheis — San Gabriel Mountains from Upland — Herman J Schultheis Collection — Los Angeles Public Library.
+- Mountain slope on the edge of a city, Altadena — [s.d.] — University of Southern California Digital Library.
+- Mountain peaks showing scrub vegetation in the foreground, Altadena — [s.d.] — University of Southern California Digital Library.
+- Chaparral Regeneration Sequence, Tunnel Rock Fire — 1960 — National Park Service Digital Assets.
+- Albert E. Wieslander — Chamise type burn of 1931 — Wieslander Vegetation Type Mapping Collection — UC Berkeley.
+- Michael Charters — Ceanothus leucodermis — Southern California Wildflowers / USDA.
+- Larry C. Oglesby — Bigberry manzanita close up, San Gabriel Mountains — 1977 — The Claremont Colleges Library Special Collections.
+
+IMAGES:
+Use the uploaded fire-related images for this subthread.
+Preferred layout:
+- large archival fire image as hero
+- image sequence of 1924 / 1935 / 1959 / 2009 / 2025 if available
+- document or ecology images placed near the fire ecology section
+- captions under each image
+- object-fit: contain for documents and archival photos where cropping would remove evidence
+
+STYLE:
+Keep the same serious editorial style:
+- warm ivory background
+- serif body text
+- small uppercase labels
+- thin rules
+- quiet captions
+- no app-like cards
+- no default blue links
+- no heavy shadows
+
+SUBTHREAD INDEX:
+Add Fire to the Subthreads index.
+
+Index summary:
+Fire was not background to Altadena’s story. This thread follows recurring fire, archival photographs of disaster, chaparral ecology, suppression policy, and the landscape’s altered cycles of return.
+
+IMPORTANT:
+Do not show “Hugo’s subthread” as public text.
+Do not add the full Fire text to the main homepage.
+Only embed the subthread through the words “Eaton Fire” in 10 — The Trees Remain.
+Keep the main thread paced and uncluttered.

@@ -526,6 +526,11 @@ const closest: Chapter = {
       type: "quote",
       align: "center",
       headline: "We looked for the closest images we could find.\nWe wanted to see.\nWe could not.\nWe found something near to the thing instead.",
+      inlineThreadLink: {
+        word: "closest images",
+        slug: "closest-images",
+        tooltip: "Open The Closest Images We Found subthread",
+      },
     },
   ],
 };
