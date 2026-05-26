@@ -1920,17 +1920,6 @@ export const subthreads: Subthread[] = [
     ],
   },
   {
-    id: "tongva-map-1962",
-    slug: "tongva-map-1962",
-    title: "The 1962 Tongva Map",
-    threadLabel: "Subthread —",
-    category: "Indigenous Knowledge",
-    status: "in-preparation",
-    summary:
-      "A single cartographic source — its making, its inheritances, and what it does and does not place in the San Gabriel foothills.",
-    sections: [],
-  },
-  {
     id: "poppies",
     slug: "poppies",
     title: "Poppies",

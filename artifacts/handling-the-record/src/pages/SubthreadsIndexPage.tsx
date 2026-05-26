@@ -12,7 +12,6 @@ const INDEX_ORDER = [
   "imaginaries-and-utopias",
   "the-work-of-looking",
   "black-community-archive-silence",
-  "tongva-map-1962",
   "fire-water-foothills",
   "poppies",
   "archive-process",
