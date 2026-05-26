@@ -47,7 +47,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.3 }}
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
             fontWeight: 400,
@@ -82,7 +82,7 @@ export default function HeroSection() {
           transition={{ duration: 0.9, delay: 0.75 }}
           style={{
             fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(1rem, 2.2vw, 1.4rem)",
+            fontSize: "clamp(1.0625rem, 2.2vw, 1.4rem)",
             fontStyle: "italic",
             fontWeight: 400,
             color: "#e0d8cb",
@@ -100,7 +100,7 @@ export default function HeroSection() {
           transition={{ duration: 0.9, delay: 0.95 }}
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.85rem",
+            fontSize: "1rem",
             fontWeight: 300,
             color: "#9e9488",
             lineHeight: 1.8,

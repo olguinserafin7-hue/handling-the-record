@@ -20,7 +20,7 @@ export default function AboutSection() {
         className="mb-4"
         style={{
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.65rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.18em",
           textTransform: "uppercase",
           color: "hsl(0 55% 42%)",

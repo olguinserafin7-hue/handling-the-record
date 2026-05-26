@@ -33,7 +33,7 @@ export default function ContributeSection() {
         className="mb-4"
         style={{
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.65rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.18em",
           textTransform: "uppercase",
           color: "hsl(0 55% 42%)",
@@ -54,7 +54,7 @@ export default function ContributeSection() {
               className="mb-1"
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.62rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
                 color: "hsl(0 55% 42%)",
@@ -77,8 +77,8 @@ export default function ContributeSection() {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.82rem",
-                color: "hsl(30 10% 40%)",
+                fontSize: "1rem",
+                color: "hsl(30 10% 38%)",
                 lineHeight: 1.65,
               }}
             >
@@ -126,7 +126,7 @@ export default function ContributeSection() {
                 htmlFor="contrib-name"
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.7rem",
+                  fontSize: "0.72rem",
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
                   color: "hsl(30 10% 45%)",
@@ -155,7 +155,7 @@ export default function ContributeSection() {
                 htmlFor="contrib-affiliation"
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.7rem",
+                  fontSize: "0.72rem",
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
                   color: "hsl(30 10% 45%)",
@@ -186,7 +186,7 @@ export default function ContributeSection() {
               htmlFor="contrib-knowledge"
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.7rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.1em",
                 textTransform: "uppercase",
                 color: "hsl(30 10% 45%)",
@@ -217,7 +217,7 @@ export default function ContributeSection() {
               htmlFor="contrib-email"
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.7rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.1em",
                 textTransform: "uppercase",
                 color: "hsl(30 10% 45%)",

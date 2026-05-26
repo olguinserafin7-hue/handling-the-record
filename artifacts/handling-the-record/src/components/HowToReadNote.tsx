@@ -57,7 +57,7 @@ export default function HowToReadNote() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.62rem",
+            fontSize: "0.72rem",
             fontWeight: 500,
             letterSpacing: "0.28em",
             textTransform: "uppercase",
@@ -130,8 +130,8 @@ export default function HowToReadNote() {
             style={{
               fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontStyle: "italic",
-              fontSize: "clamp(1rem, 1.4vw, 1.15rem)",
-              lineHeight: 1.6,
+              fontSize: "clamp(1.125rem, 1.4vw, 1.25rem)",
+              lineHeight: 1.7,
               color: "hsl(30 10% 30%)",
               margin: "0 0 0.9rem",
             }}

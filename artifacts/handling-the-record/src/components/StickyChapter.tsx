@@ -76,7 +76,7 @@ function DarkBeat({
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.58rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
                 color: "hsl(0 55% 55%)",
@@ -132,7 +132,7 @@ function DarkBeat({
               style={{
                 marginTop: "0.85rem",
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.62rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.06em",
                 color: "rgba(220, 210, 196, 0.72)",
                 fontStyle: "italic",
@@ -174,7 +174,7 @@ function DarkBeat({
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.58rem",
+                fontSize: "0.72rem",
                 color: ARCHIVE_BADGE[beat.archiveStatus].color,
                 fontStyle: "italic",
                 letterSpacing: "0.05em",
@@ -187,9 +187,9 @@ function DarkBeat({
           <p
             style={{
               fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(0.88rem, 1.4vw, 1.05rem)",
-              color: "rgba(210, 200, 185, 0.72)",
-              lineHeight: 1.78,
+              fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
+              color: "rgba(210, 200, 185, 0.78)",
+              lineHeight: 1.75,
               fontStyle: "italic",
             }}
           >
@@ -207,7 +207,7 @@ function DarkBeat({
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.58rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.22em",
               textTransform: "uppercase",
               color: "hsl(0 55% 55%)",
@@ -245,7 +245,7 @@ function DarkBeat({
                       ? {
                           fontFamily:
                             "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                          fontSize: "clamp(1.65rem, 2.4vw, 3rem)",
+                          fontSize: "clamp(1.75rem, 3vw, 3.6rem)",
                           fontWeight: 400,
                           letterSpacing: "-0.01em",
                           color: "#f2ede4",
@@ -254,7 +254,7 @@ function DarkBeat({
                         }
                       : {
                           fontFamily: "'Cormorant Garamond', Georgia, serif",
-                          fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
+                          fontSize: "clamp(1.125rem, 1.5vw, 1.3rem)",
                           color: "rgba(220, 210, 196, 0.78)",
                           lineHeight: 1.82,
                         }
@@ -336,7 +336,7 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.6rem",
+                fontSize: "0.72rem",
                 fontWeight: 500,
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
@@ -368,8 +368,8 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.5rem",
-                color: "rgba(230, 224, 212, 0.78)",
+                fontSize: "0.72rem",
+                color: "rgba(230, 224, 212, 0.85)",
                 textShadow: "0 1px 2px rgba(0,0,0,0.35)",
                 maxWidth: "360px",
                 marginLeft: "auto",

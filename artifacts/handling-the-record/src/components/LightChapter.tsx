@@ -79,7 +79,7 @@ function LightBeat({
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.58rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
                 color: "hsl(0 55% 42%)",
@@ -121,7 +121,7 @@ function LightBeat({
               <p
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.58rem",
+                  fontSize: "0.72rem",
                   color: ARCHIVE_BADGE[beat.archiveStatus].color,
                   fontStyle: "italic",
                   letterSpacing: "0.05em",
@@ -134,9 +134,9 @@ function LightBeat({
             <p
               style={{
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "clamp(0.9rem, 1.5vw, 1.08rem)",
-                color: "hsl(30 10% 35%)",
-                lineHeight: 1.78,
+                fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
+                color: "hsl(30 10% 30%)",
+                lineHeight: 1.75,
                 fontStyle: "italic",
               }}
             >
@@ -155,7 +155,7 @@ function LightBeat({
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.58rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.18em",
               textTransform: "uppercase",
               color: "hsl(0 55% 42%)",
@@ -176,9 +176,9 @@ function LightBeat({
                 key={i}
                 style={{
                   fontFamily: "'Cormorant Garamond', Georgia, serif",
-                  fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
-                  color: "hsl(30 10% 28%)",
-                  lineHeight: 1.82,
+                  fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
+                  color: "hsl(30 10% 25%)",
+                  lineHeight: 1.78,
                   fontStyle: "italic",
                   marginTop: i > 0 ? "1rem" : 0,
                 }}
@@ -200,7 +200,7 @@ function LightBeat({
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.58rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.22em",
               textTransform: "uppercase",
               color: "hsl(0 55% 42%)",
@@ -236,7 +236,7 @@ function LightBeat({
                     ? {
                         fontFamily:
                           "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                        fontSize: "clamp(1.65rem, 2.4vw, 3rem)",
+                        fontSize: "clamp(1.75rem, 3vw, 3.6rem)",
                         fontWeight: 400,
                         letterSpacing: "-0.01em",
                         color: "hsl(30 10% 12%)",
@@ -246,9 +246,9 @@ function LightBeat({
                       }
                     : {
                         fontFamily: "'Cormorant Garamond', Georgia, serif",
-                        fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
-                        color: "hsl(30 10% 18%)",
-                        lineHeight: 1.88,
+                        fontSize: "clamp(1.125rem, 1.5vw, 1.3rem)",
+                        color: "hsl(30 10% 15%)",
+                        lineHeight: 1.8,
                         marginTop: pi > 0 ? "1.4rem" : 0,
                       }
                 }
@@ -297,7 +297,7 @@ export default function LightChapter({ chapter }: LightChapterProps) {
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.55rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.2em",
               textTransform: "uppercase",
               color: "hsl(30 10% 60%)",

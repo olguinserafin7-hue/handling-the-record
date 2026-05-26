@@ -76,7 +76,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.55rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.15em",
               textTransform: "uppercase",
               color: "hsl(30 10% 55%)",
@@ -103,7 +103,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
           <p
             style={{
               fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
+              fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
               color: "hsl(30 10% 38%)",
               lineHeight: 1.72,
               maxWidth: "480px",
@@ -144,7 +144,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.58rem",
+                fontSize: "0.72rem",
                 color: "hsl(30 10% 58%)",
                 letterSpacing: "0.05em",
               }}

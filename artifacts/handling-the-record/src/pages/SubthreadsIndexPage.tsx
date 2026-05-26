@@ -66,7 +66,7 @@ export default function SubthreadsIndexPage() {
           <span
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.65rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
               color: "#9d3b32",
@@ -91,7 +91,7 @@ export default function SubthreadsIndexPage() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.62rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
             color: "#9d3b32",
@@ -183,7 +183,7 @@ export default function SubthreadsIndexPage() {
                   <p
                     style={{
                       fontFamily: "'IBM Plex Sans', sans-serif",
-                      fontSize: "0.58rem",
+                      fontSize: "0.72rem",
                       letterSpacing: "0.22em",
                       textTransform: "uppercase",
                       color: "#9d3b32",
@@ -211,7 +211,7 @@ export default function SubthreadsIndexPage() {
                   <p
                     style={{
                       fontFamily: "'Cormorant Garamond', Georgia, serif",
-                      fontSize: "0.92rem",
+                      fontSize: "1rem",
                       fontStyle: "italic",
                       color: "hsl(30 10% 42%)",
                       lineHeight: 1.55,
@@ -224,9 +224,9 @@ export default function SubthreadsIndexPage() {
                 <p
                   style={{
                     fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.78rem",
-                    color: "hsl(30 10% 40%)",
-                    lineHeight: 1.6,
+                    fontSize: "0.95rem",
+                    color: "hsl(30 10% 35%)",
+                    lineHeight: 1.65,
                     maxWidth: "480px",
                   }}
                 >
@@ -235,7 +235,7 @@ export default function SubthreadsIndexPage() {
                 <p
                   style={{
                     fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.6rem",
+                    fontSize: "0.72rem",
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
                     color: isInPrep ? "hsl(30 10% 60%)" : "hsl(30 10% 40%)",

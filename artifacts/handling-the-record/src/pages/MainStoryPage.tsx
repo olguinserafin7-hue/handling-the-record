@@ -94,7 +94,7 @@ export default function MainStoryPage() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
+            fontSize: "0.72rem",
             color: "hsl(30 10% 52%)",
             letterSpacing: "0.08em",
           }}

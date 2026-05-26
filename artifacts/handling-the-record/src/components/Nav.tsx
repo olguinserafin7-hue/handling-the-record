@@ -160,7 +160,7 @@ const linkStyle: React.CSSProperties = {
   margin: 0,
   padding: 0,
   fontFamily: "'IBM Plex Sans', sans-serif",
-  fontSize: "0.66rem",
+  fontSize: "0.72rem",
   fontWeight: 400,
   letterSpacing: "0.16em",
   textTransform: "uppercase",

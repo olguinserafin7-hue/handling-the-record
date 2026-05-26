@@ -1,0 +1,79 @@
+Do a global typography legibility pass across the website.
+
+CURRENT ISSUE:
+A lot of the text feels too small, especially over full-bleed image sections. I want the website to keep the quiet New York Times-style editorial tone, but it needs to be more readable.
+
+GOAL:
+Increase the minimum readable text size across the site and improve contrast without making the design feel clunky.
+
+TYPOGRAPHY RULES:
+Use screen-friendly sizes, not print sizes.
+
+Set approximate minimums:
+- Main body text: 17px to 18px minimum
+- Body line-height: 1.65 to 1.8
+- Large editorial overlay text: clamp(1.75rem, 3vw, 3.6rem)
+- Method note body text: 18px to 20px
+- Subthread body text: 17px to 18px
+- Captions / credits: 11px to 12px
+- Navigation / small labels: 11px to 13px
+- Chapter labels: 11px to 13px with letter spacing
+
+DO NOT:
+- Do not make main body copy 11px or 12px.
+- Do not shrink image-overlay paragraphs.
+- Do not use default tiny caption sizing for important narrative text.
+- Do not redesign the site.
+
+IMAGE OVERLAY TEXT:
+For text placed over images:
+- increase font size slightly
+- increase line-height
+- improve contrast with a darker gradient or overlay behind the text
+- keep the text ivory/white
+- avoid placing small text over busy parts of images
+
+Suggested overlay:
+background: linear-gradient(
+  to bottom,
+  rgba(0,0,0,0.25),
+  rgba(0,0,0,0.55)
+);
+
+Or use a localized text shadow:
+text-shadow: 0 1px 8px rgba(0,0,0,0.45);
+
+BODY TEXT:
+Make all normal narrative body text at least 17px or 18px.
+
+Suggested CSS:
+body {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.story-body,
+.chapter-body,
+.subthread-body,
+.method-body {
+  font-size: clamp(1.05rem, 1.15vw, 1.25rem);
+  line-height: 1.75;
+}
+
+CAPTIONS:
+Captions and image credits can stay small:
+.caption,
+.image-credit {
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+NAVIGATION:
+Keep nav small but legible:
+.nav-link {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+}
+
+FINAL EFFECT:
+The site should still feel elegant, quiet, and editorial, but no important narrative text should feel tiny or hard to read.

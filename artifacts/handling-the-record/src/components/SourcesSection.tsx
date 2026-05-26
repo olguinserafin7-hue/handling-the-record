@@ -78,7 +78,7 @@ export default function SourcesSection() {
         className="mb-4"
         style={{
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.65rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.18em",
           textTransform: "uppercase",
           color: "hsl(0 55% 42%)",
@@ -122,7 +122,7 @@ export default function SourcesSection() {
               <span
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.7rem",
+                  fontSize: "0.72rem",
                   letterSpacing: "0.14em",
                   textTransform: "uppercase",
                   color: "hsl(30 10% 38%)",
@@ -133,7 +133,7 @@ export default function SourcesSection() {
               <span
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.65rem",
+                  fontSize: "0.72rem",
                   color: "hsl(30 10% 55%)",
                 }}
               >

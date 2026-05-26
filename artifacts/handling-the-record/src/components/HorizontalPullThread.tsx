@@ -149,7 +149,7 @@ export default function HorizontalPullThread({ slug }: Props) {
             top: "1.4rem",
             left: "1.6rem",
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.58rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.3em",
             textTransform: "uppercase",
             color: "hsl(40 30% 80%)",
@@ -186,7 +186,7 @@ function IntroPanel({
       <p
         style={{
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.62rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.32em",
           textTransform: "uppercase",
           color: "hsl(0 60% 62%)",
@@ -211,7 +211,7 @@ function IntroPanel({
       <p
         style={{
           fontFamily: "'Cormorant Garamond', Georgia, serif",
-          fontSize: "clamp(1rem, 1.4vw, 1.18rem)",
+          fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
           lineHeight: 1.7,
           color: "hsl(40 25% 82%)",
           margin: 0,
@@ -224,7 +224,7 @@ function IntroPanel({
         style={{
           marginTop: "2.4rem",
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.6rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.18em",
           textTransform: "uppercase",
           color: "hsl(40 20% 60%)",
@@ -266,7 +266,7 @@ function BeatPanel({ panel }: { panel: PullThreadPanel }) {
               style={{
                 marginTop: "0.6rem",
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.6rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.08em",
                 color: "hsl(40 20% 65%)",
               }}
@@ -293,7 +293,7 @@ function BeatText({ panel }: { panel: PullThreadPanel }) {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.58rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.28em",
             textTransform: "uppercase",
             color: "hsl(0 55% 60%)",
@@ -322,7 +322,7 @@ function BeatText({ panel }: { panel: PullThreadPanel }) {
         <p
           style={{
             fontFamily: "'Cormorant Garamond', Georgia, serif",
-            fontSize: "clamp(0.95rem, 1.3vw, 1.1rem)",
+            fontSize: "clamp(1.0625rem, 1.3vw, 1.2rem)",
             lineHeight: 1.7,
             color: "hsl(40 22% 80%)",
             margin: 0,
@@ -354,7 +354,7 @@ function OutroPanel({
       <p
         style={{
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.58rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.3em",
           textTransform: "uppercase",
           color: "hsl(40 22% 65%)",
@@ -384,7 +384,7 @@ function OutroPanel({
           alignItems: "center",
           gap: "0.5rem",
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.7rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.16em",
           textTransform: "uppercase",
           color: "hsl(40 30% 94%)",
@@ -410,7 +410,7 @@ function OutroPanel({
         style={{
           marginTop: "1rem",
           fontFamily: "'IBM Plex Sans', sans-serif",
-          fontSize: "0.6rem",
+          fontSize: "0.72rem",
           letterSpacing: "0.22em",
           textTransform: "uppercase",
           color: "hsl(40 18% 55%)",

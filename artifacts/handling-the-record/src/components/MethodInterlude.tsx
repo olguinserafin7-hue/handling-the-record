@@ -61,7 +61,7 @@ export default function MethodInterlude({
                 style={{
                   marginTop: "0.7rem",
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.62rem",
+                  fontSize: "0.72rem",
                   letterSpacing: "0.08em",
                   color: "hsl(30 10% 45%)",
                   lineHeight: 1.5,
@@ -122,7 +122,7 @@ function TextColumn({
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.62rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.24em",
             textTransform: "uppercase",
             color: "hsl(0 55% 42%)",

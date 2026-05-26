@@ -26,9 +26,9 @@ function Section({ section }: { section: SubthreadSection }) {
             key={i}
             style={{
               fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
-              lineHeight: 1.88,
-              color: "hsl(30 10% 18%)",
+              fontSize: "clamp(1.125rem, 1.5vw, 1.25rem)",
+              lineHeight: 1.75,
+              color: "hsl(30 10% 15%)",
               marginTop: i > 0 ? "1.4rem" : 0,
             }}
           >
@@ -72,7 +72,7 @@ function Section({ section }: { section: SubthreadSection }) {
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.68rem",
+              fontSize: "0.72rem",
               color: "hsl(30 10% 48%)",
               letterSpacing: "0.03em",
               fontStyle: "italic",
@@ -99,7 +99,7 @@ function Section({ section }: { section: SubthreadSection }) {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.6rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.1em",
                 color: ARCHIVE_BADGE[section.archiveStatus].color,
                 marginBottom: "0.4rem",
@@ -112,8 +112,8 @@ function Section({ section }: { section: SubthreadSection }) {
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.75rem",
-              color: "hsl(30 10% 40%)",
+              fontSize: "0.95rem",
+              color: "hsl(30 10% 35%)",
               lineHeight: 1.65,
               fontStyle: "italic",
             }}
@@ -131,7 +131,7 @@ function Section({ section }: { section: SubthreadSection }) {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.6rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.18em",
             textTransform: "uppercase",
             color: "hsl(0 55% 42%)",
@@ -152,7 +152,7 @@ function Section({ section }: { section: SubthreadSection }) {
               key={i}
               style={{
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "clamp(0.9rem, 1.4vw, 1.05rem)",
+                fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
                 color: "hsl(30 10% 28%)",
                 lineHeight: 1.82,
                 fontStyle: "italic",
@@ -224,7 +224,7 @@ function Section({ section }: { section: SubthreadSection }) {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.6rem",
+                fontSize: "0.72rem",
                 color: "hsl(30 10% 50%)",
                 lineHeight: 1.55,
                 fontStyle: "italic",
@@ -293,7 +293,7 @@ export default function SubthreadPage() {
           <span
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.7rem",
+              fontSize: "0.72rem",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
               color: "#9d3b32",
@@ -350,7 +350,7 @@ export default function SubthreadPage() {
             <span
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.65rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.1em",
                 textTransform: "uppercase",
                 color: "#9d3b32",
@@ -376,7 +376,7 @@ export default function SubthreadPage() {
               <p
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.62rem",
+                  fontSize: "0.72rem",
                   letterSpacing: "0.22em",
                   textTransform: "uppercase",
                   color: "#9d3b32",
@@ -414,7 +414,7 @@ export default function SubthreadPage() {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.7rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.18em",
                 textTransform: "uppercase",
                 color: "hsl(30 10% 55%)",
@@ -466,7 +466,7 @@ export default function SubthreadPage() {
           onClick={handleReturnToMain}
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.1em",
             textTransform: "uppercase",
             color: "hsl(0 55% 42%)",
@@ -520,9 +520,10 @@ export default function SubthreadPage() {
               <p
                 style={{
                   fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.56rem",
-                  color: "rgba(216, 209, 196, 0.5)",
+                  fontSize: "0.72rem",
+                  color: "rgba(228, 220, 205, 0.75)",
                   lineHeight: 1.5,
+                  textShadow: "0 1px 4px rgba(0,0,0,0.45)",
                 }}
               >
                 {subthread.openingImageAuthor && (
@@ -561,7 +562,7 @@ export default function SubthreadPage() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.6rem",
+            fontSize: "0.72rem",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
             color: "hsl(0 55% 42%)",
@@ -587,7 +588,7 @@ export default function SubthreadPage() {
           <p
             style={{
               fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(1rem, 1.8vw, 1.25rem)",
+              fontSize: "clamp(1.0625rem, 1.8vw, 1.3rem)",
               fontStyle: "italic",
               lineHeight: 1.55,
               color: "hsl(30 10% 38%)",
@@ -600,9 +601,9 @@ export default function SubthreadPage() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.78rem",
-            color: "hsl(30 10% 48%)",
-            lineHeight: 1.6,
+            fontSize: "0.95rem",
+            color: "hsl(30 10% 42%)",
+            lineHeight: 1.65,
           }}
         >
           {subthread.summary}
@@ -650,7 +651,7 @@ export default function SubthreadPage() {
             <p
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.58rem",
+                fontSize: "0.72rem",
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
                 color: "hsl(0 55% 42%)",
@@ -687,7 +688,7 @@ export default function SubthreadPage() {
         <p
           style={{
             fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.6rem",
+            fontSize: "0.72rem",
             color: "hsl(30 10% 52%)",
             letterSpacing: "0.08em",
           }}
