@@ -1,4 +1,41 @@
-import type { Chapter, TextBeat, ArchiveStatus } from "../data/chapters";
+import { useLocation } from "wouter";
+import type {
+  Chapter,
+  TextBeat,
+  ArchiveStatus,
+  InlineThreadLink,
+} from "../data/chapters";
+import { saveMainThreadPosition } from "../lib/scrollRestore";
+
+function renderBodyWithInlineLink(
+  text: string,
+  link: InlineThreadLink | undefined,
+  onNavigate: (slug: string) => void,
+): React.ReactNode {
+  if (!link || !text.includes(link.word)) return text;
+  const parts = text.split(link.word);
+  const nodes: React.ReactNode[] = [];
+  parts.forEach((part, i) => {
+    if (i > 0) {
+      nodes.push(
+        <a
+          key={`thread-link-${i}`}
+          className="inline-thread-link"
+          href={`/subthreads/${link.slug}`}
+          title={link.tooltip}
+          onClick={(e) => {
+            e.preventDefault();
+            onNavigate(link.slug);
+          }}
+        >
+          {link.word}
+        </a>,
+      );
+    }
+    nodes.push(part);
+  });
+  return nodes;
+}
 
 const ARCHIVE_BADGE: Record<ArchiveStatus, { label: string; color: string }> = {
   ghost:        { label: "[Ghost]",         color: "hsl(0 40% 48%)" },
@@ -7,7 +44,18 @@ const ARCHIVE_BADGE: Record<ArchiveStatus, { label: string; color: string }> = {
   "field-note": { label: "[Field Note]",   color: "hsl(210 28% 52%)" },
 };
 
-function LightBeat({ beat }: { beat: TextBeat }) {
+function LightBeat({
+  beat,
+  chapterId,
+}: {
+  beat: TextBeat;
+  chapterId: string;
+}) {
+  const [, navigate] = useLocation();
+  const handleInlineNavigate = (slug: string) => {
+    saveMainThreadPosition(chapterId, beat.id);
+    navigate(`/subthreads/${slug}`);
+  };
   const colStyle: React.CSSProperties = {
     maxWidth: "680px",
     width: "100%",
@@ -183,17 +231,35 @@ function LightBeat({ beat }: { beat: TextBeat }) {
             {beat.body.split("\n\n").map((para, pi) => (
               <p
                 key={pi}
-                style={{
-                  fontFamily: "'Cormorant Garamond', Georgia, serif",
-                  fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
-                  color: "hsl(30 10% 18%)",
-                  lineHeight: 1.88,
-                  marginTop: pi > 0 ? "1.4rem" : 0,
-                }}
+                style={
+                  beat.editorial
+                    ? {
+                        fontFamily:
+                          "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                        fontSize: "clamp(1.65rem, 2.4vw, 3rem)",
+                        fontWeight: 400,
+                        letterSpacing: "-0.01em",
+                        color: "hsl(30 10% 12%)",
+                        lineHeight: 1.28,
+                        maxWidth: "850px",
+                        marginTop: pi > 0 ? "1.6rem" : 0,
+                      }
+                    : {
+                        fontFamily: "'Cormorant Garamond', Georgia, serif",
+                        fontSize: "clamp(1rem, 1.6vw, 1.15rem)",
+                        color: "hsl(30 10% 18%)",
+                        lineHeight: 1.88,
+                        marginTop: pi > 0 ? "1.4rem" : 0,
+                      }
+                }
               >
                 {para.split("\n").map((line, li, arr) => (
                   <span key={li}>
-                    {line}
+                    {renderBodyWithInlineLink(
+                      line,
+                      beat.inlineThreadLink,
+                      handleInlineNavigate,
+                    )}
                     {li < arr.length - 1 && <br />}
                   </span>
                 ))}
@@ -244,7 +310,7 @@ export default function LightChapter({ chapter }: LightChapterProps) {
 
       {/* Beats */}
       {chapter.beats.map((beat) => (
-        <LightBeat key={beat.id} beat={beat} />
+        <LightBeat key={beat.id} beat={beat} chapterId={chapter.id} />
       ))}
 
       {/* Bottom margin */}

@@ -1,5 +1,11 @@
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
+export interface InlineThreadLink {
+  word: string;
+  slug: string;
+  tooltip?: string;
+}
+
 export interface TextBeat {
   id: string;
   type: "text" | "quote" | "archive" | "researcher" | "image";
@@ -7,6 +13,8 @@ export interface TextBeat {
   headline?: string;
   body?: string;
   align?: "left" | "center";
+  editorial?: boolean;
+  inlineThreadLink?: InlineThreadLink;
   archiveStatus?: ArchiveStatus;
   archiveNote?: string;
   researcherName?: string;
@@ -108,6 +116,12 @@ const deodar: Chapter = {
       id: "deodar-2",
       type: "text",
       align: "left",
+      editorial: true,
+      inlineThreadLink: {
+        word: "Himalayas",
+        slug: "the-mountains",
+        tooltip: "Follow thread: Mountains",
+      },
       body: "European botanists arrived in the Himalayas in the early nineteenth century and found a tree already named, already sacred, already known. They gave it a Latin classification and preserved the original word inside it — and all its poetry.",
     },
     {

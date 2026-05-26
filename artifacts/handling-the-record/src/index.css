@@ -234,3 +234,18 @@ html.is-restoring-scroll body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+.inline-thread-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(140, 55, 45, 0.65);
+  cursor: pointer;
+  transition: color 0.18s ease, text-decoration-color 0.18s ease;
+}
+.inline-thread-link:hover {
+  color: #8c372d;
+  text-decoration-color: #8c372d;
+}
