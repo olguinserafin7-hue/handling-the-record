@@ -482,7 +482,7 @@ export const subthreads: Subthread[] = [
     threadLabel: "Subthread C",
     category: "Power & Property",
     summary:
-      "Before the seeds arrived, the land had already been surveyed, claimed, divided, and converted into property.",
+      "From Tongva land and Spanish rancho to American survey lines, subdivision, Lake Avenue, and redlining, this thread follows how land became property and property became racial geography.",
     openingImage: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
     openingImageCaption: "Santa Rosa Avenue looking north",
     openingImageInstitution: "Security Pacific National Bank Collection — Los Angeles Public Library",
@@ -510,20 +510,69 @@ export const subthreads: Subthread[] = [
           "The land was sold, subdivided, and developed. The archive of the subdivision is thorough. The archive of what preceded it is almost entirely absent.",
         attribution: "Project research note",
       },
+      { type: "heading", content: "The Grid Stayed" },
       {
         type: "text",
         content:
-          "In the 1930s, the federal Home Owners' Loan Corporation produced color-coded maps of cities across the United States. Areas described as racially mixed were shaded red: no federally backed mortgage would flow there. This practice structured American cities for generations.\n\nAltadena's map was not uniformly red. Portions of the community — particularly West Altadena, where the soil was less expensive — were accessible to Black buyers in ways that neighboring Pasadena was not. This was not generosity. It was the residue of the Woodburys' failed dream: the land nobody had finished wanting.",
+          "The mansion was never built, but the street grid stayed. The trees stayed. Around them, over the next several decades, Altadena was slowly subdivided into something that resembled the Woodburys' vision without ever quite becoming it.",
       },
       {
         type: "text",
         content:
-          "The line that had begun as a surveyor's pencil stroke in the 1840s — Lake Avenue — became, in the twentieth century, a de facto racial boundary. West of Lake was accessible, and therefore where Black families came when elsewhere was closed.\n\nThe same geography that shaped the planting of the deodars in 1885 continued to shape who could live in Altadena a century later.",
+          "The real estate boom that launched Altadena in 1887 collapsed almost immediately. The Southern California land bubble burst in 1888, and Altadena entered a long period of modest agricultural growth: ranches, orchards, and the gradual accretion of middle-class homes.",
       },
       {
         type: "text",
         content:
-          "Today, on land still shaped by these older claims, neighbors exchange seeds through the Altadena Seed Library — a small contemporary practice of returning plants to common circulation.",
+          "The grid of streets the Woodburys had platted organized this growth. Lake Avenue, that original survey line, ran north\u2013south through the middle of it all. The community that grew up around that line was, on the surface, undivided. Beneath the surface, it was already being divided in ways that would not fully reveal themselves for another half century.",
+      },
+
+      { type: "heading", content: "Mapping Inequality" },
+      {
+        type: "text",
+        content:
+          "In the 1930s, the federal Home Owners' Loan Corporation produced color-coded maps of cities across the United States. Wealthy white neighborhoods were shaded green: safe for investment, eligible for federally backed mortgages. Areas with racial covenants were marked as more restricted. Areas described as occupied by Black residents and other racialized groups were shaded red: places where federally backed mortgage lending would be withheld.",
+      },
+      {
+        type: "text",
+        content:
+          "The practice gave its name to a geography of exclusion that structured American cities for generations: redlining.",
+      },
+      {
+        type: "text",
+        content:
+          "Altadena's map was not uniformly red. Portions of the community, particularly West Altadena, where land was less expensive and the geography less desirable to earlier speculative development, became accessible to Black buyers in ways that neighboring Pasadena, with its more stringent covenant enforcement, often was not. This was not generosity. It was the residue of the Woodburys' failed dream: the land nobody had finished wanting.",
+      },
+      {
+        type: "text",
+        content:
+          "The line that had begun as a surveyor's pencil stroke in the 1840s \u2014 Lake Avenue \u2014 became, in the twentieth century, a de facto racial boundary. West of Lake became one of the places where Black families came when elsewhere was closed.",
+      },
+      {
+        type: "text",
+        content:
+          "The University of Richmond's Mapping Inequality project has digitized the original HOLC maps and area descriptions for Los Angeles, including Altadena \u2014 a way to see the strokes of color, and the language that accompanied them, in their own hand.",
+        inlineExternalLink: {
+          word: "Mapping Inequality",
+          href: "https://dsl.richmond.edu/panorama/redlining/map/CA/LosAngeles/area_descriptions#loc=12/34.0956/-118.0692",
+          ariaLabel:
+            "Open the Mapping Inequality project for Los Angeles at the University of Richmond Digital Scholarship Lab",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "Reader prompt \u2014 take a moment to look at the Mapping Inequality project. Find a place meaningful to you \u2014 a home, a family home, a gathering place, a grocery store \u2014 and see how your life engages with the strokes of the past.",
+      },
+      {
+        type: "text",
+        content:
+          "The same geography that shaped the planting of the deodars in 1885 continued to shape who could live in Altadena a century later.",
+      },
+      {
+        type: "text",
+        content:
+          "Today, on land still shaped by these older claims, neighbors exchange seeds through the Altadena Seed Library \u2014 a small contemporary practice of returning plants to common circulation.",
         inlineExternalLink: {
           word: "Altadena Seed Library",
           href: "https://www.altadenaseedlibrary.com/",

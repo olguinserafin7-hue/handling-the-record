@@ -1,0 +1,85 @@
+Add the following content to the “Land and Its Claims” subthread page.
+
+TARGET PAGE:
+/subthreads/land-and-claims
+
+IMPORTANT:
+Do not add this full text to the main homepage.
+Do not show “Evan’s sub-thread” or “possible interactive element” as public text.
+Do not overwrite other subthreads.
+Only update the dedicated Land and Its Claims subthread page and its listing in the Subthreads index.
+
+SUBTHREAD TITLE:
+Land and Its Claims
+
+ADD THIS CONTENT AS A NEW SECTION AFTER THE EARLIER LAND CLAIM / SURVEY / WOODBURY MATERIAL.
+
+SECTION TITLE:
+The Grid Stayed
+
+TEXT:
+The mansion was never built, but the street grid stayed. The trees stayed. Around them, over the next several decades, Altadena was slowly subdivided into something that resembled the Woodburys’ vision without ever quite becoming it.
+
+The real estate boom that launched Altadena in 1887 collapsed almost immediately. The Southern California land bubble burst in 1888, and Altadena entered a long period of modest agricultural growth: ranches, orchards, and the gradual accretion of middle-class homes.
+
+The grid of streets the Woodburys had platted organized this growth. Lake Avenue, that original survey line, ran north-south through the middle of it all. The community that grew up around that line was, on the surface, undivided. Beneath the surface, it was already being divided in ways that would not fully reveal themselves for another half century.
+
+SECTION TITLE:
+Mapping Inequality
+
+TEXT:
+In the 1930s, the federal Home Owners’ Loan Corporation produced color-coded maps of cities across the United States. Wealthy white neighborhoods were shaded green: safe for investment, eligible for federally backed mortgages. Areas with racial covenants were marked as more restricted. Areas described as occupied by Black residents and other racialized groups were shaded red: places where federally backed mortgage lending would be withheld.
+
+The practice gave its name to a geography of exclusion that structured American cities for generations: redlining.
+
+Altadena’s map was not uniformly red. Portions of the community, particularly West Altadena, where land was less expensive and the geography less desirable to earlier speculative development, became accessible to Black buyers in ways that neighboring Pasadena, with its more stringent covenant enforcement, often was not. This was not generosity. It was the residue of the Woodburys’ failed dream: the land nobody had finished wanting.
+
+The line that had begun as a surveyor’s pencil stroke in the 1840s — Lake Avenue — became, in the twentieth century, a de facto racial boundary. West of Lake became one of the places where Black families came when elsewhere was closed.
+
+INTERACTIVE / EXTERNAL LINK:
+Embed the Mapping Inequality link into the words:
+
+Mapping Inequality
+
+Use this URL:
+https://dsl.richmond.edu/panorama/redlining/map/CA/LosAngeles/area_descriptions#loc=12/34.0956/-118.0692
+
+Do not show the raw URL in the body text.
+
+Add this quiet reader prompt after the Mapping Inequality paragraph:
+
+READER PROMPT:
+Take a moment to look at the Mapping Inequality project. Find a place meaningful to you — a home, a family home, a gathering place, a grocery store — and see how your life engages with the strokes of the past.
+
+STYLE:
+Use the same editorial subthread style:
+- warm ivory background
+- serif title and body text
+- small uppercase labels
+- thin rules
+- no blue default links
+- no app-like cards
+- no heavy shadows
+
+LINK STYLE:
+External links should be quiet and editorial:
+- inherit text color
+- subtle dotted underline only on hover
+- no default blue
+- open in a new tab with target="_blank" and rel="noopener noreferrer"
+
+IMAGES:
+Use any uploaded land-sale, subdivision, street map, Lake Avenue, or redlining images if available.
+Place:
+- subdivision/street grid images near “The Grid Stayed”
+- redlining/HOLC images near “Mapping Inequality”
+- use object-fit: contain for maps and documents so they remain legible
+
+SUBTHREAD INDEX:
+Make sure the Land and Its Claims index summary reflects this added material:
+
+From Tongva land and Spanish rancho to American survey lines, subdivision, Lake Avenue, and redlining, this thread follows how land became property and property became racial geography.
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom of the page.
+When returning, bring the reader back to the place where they entered the subthread, not the top of the homepage.
