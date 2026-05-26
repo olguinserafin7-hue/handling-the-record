@@ -1,0 +1,69 @@
+Reorder the main thread so “05 — The Labor the Archive Failed to Hold” moves later in the story, directly before “The Trees Remain,” and then renumber all main thread sections accordingly.
+
+CURRENT ISSUE:
+The current 05 section, “The Labor the Archive Failed to Hold,” appears too early. It should come after the archival search sections, because the labor absence makes more sense once the reader has already seen:
+- the seed story
+- the driveway / mansion story
+- what the archive keeps
+- the Sphinx Ranch journals
+- the closest images
+
+GOAL:
+Move the full “The Labor the Archive Failed to Hold” section so it appears immediately before “The Trees Remain.”
+
+NEW MAIN THREAD ORDER:
+00 — Ten Weeks of Archives
+01 — A Street We Did Not Know
+02 — Wood of the Gods
+03 — A Vision to Transpose
+04 — The Seeds Arrive
+05 — A Driveway to Nowhere
+06 — What the Archive Keeps
+07 — A Nearby Trace
+08 — The Closest Traces
+09 — The Labor the Archive Failed to Hold
+10 — The Trees Remain
+11 — The Archive Is Unfinished
+
+MOVE THIS WHOLE SECTION:
+Move the full section currently labeled:
+
+05 — The Labor the Archive Failed to Hold
+
+including:
+- the background image / archive image
+- all text
+- evidence labels like [Partial Trace]
+- the “No names / No photographs / No wage records / No full account” beat
+- “The trees were remembered. The workers were not.”
+- the Method Note “What the Archive Makes Visible,” if it is currently attached to that section
+
+Place it directly before:
+
+10 — The Trees Remain
+
+RENUMBER:
+After moving the section, update every visible main thread number so the sequence is correct.
+
+Update:
+- section labels on image panels
+- sticky chapter labels
+- nav anchors, if any
+- data arrays / storyItems ordering
+- any “chapterNumber” or “number” fields
+- any references in the Subthreads index or source metadata if they display section numbers
+
+IMPORTANT:
+Do not change the written content unless needed for numbering.
+Do not delete any sections.
+Do not duplicate the moved section.
+Do not break embedded subthread links.
+Do not break return-to-main scroll behavior.
+Do not change subthread page numbers unless they are tied to the main thread sequence.
+
+FINAL CHECK:
+After the change, there should be no duplicate “05.”
+“The Trees Remain” should remain 10.
+“The Labor the Archive Failed to Hold” should now be 09.
+The pacing should read as:
+archive search → nearby traces → closest traces → labor absence → trees remain.

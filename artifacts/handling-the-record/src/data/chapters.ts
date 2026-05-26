@@ -256,7 +256,7 @@ const seeds: Chapter = {
 
 const planting: Chapter = {
   id: "planting-1885",
-  chapterLabel: "05 — The Labor the Archive Failed to Hold",
+  chapterLabel: "09 — The Labor the Archive Failed to Hold",
   title: "The Labor the Archive Failed to Hold",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-usc-1953.webp",
@@ -313,7 +313,7 @@ const planting: Chapter = {
 
 const mansion: Chapter = {
   id: "mansion",
-  chapterLabel: "06 — A Driveway to Nowhere",
+  chapterLabel: "05 — A Driveway to Nowhere",
   title: "A Driveway to Nowhere",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/santa-rosa-postcard-ppl.webp",
@@ -347,7 +347,7 @@ const mansion: Chapter = {
 
 const archiveChapter: Chapter = {
   id: "archive-keeps-erases",
-  chapterLabel: "07 — What the Archive Keeps",
+  chapterLabel: "06 — What the Archive Keeps",
   title: "What the Archive Keeps",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
@@ -410,7 +410,7 @@ const archiveChapter: Chapter = {
 
 const sphinx: Chapter = {
   id: "sphinx-ranch",
-  chapterLabel: "08 — A Nearby Trace",
+  chapterLabel: "07 — A Nearby Trace",
   title: "A Nearby Trace",
   theme: "dark-sticky",
   image: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
@@ -461,7 +461,7 @@ const sphinx: Chapter = {
 
 const closest: Chapter = {
   id: "closest-images",
-  chapterLabel: "09 — The Closest Traces",
+  chapterLabel: "08 — The Closest Traces",
   title: "The Closest Traces",
   theme: "dark-sticky",
   image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
@@ -601,18 +601,7 @@ export const storyItems: StoryItem[] = [
   { kind: "chapter", data: seeds },
   { kind: "pullThread", slug: "land-and-claims" },
 
-  // ACT III — THE LABOR GAP AT THE HINGE
-  { kind: "chapter", data: planting },
-  {
-    kind: "interlude",
-    data: {
-      layout: "A",
-      title: "What the Archive Makes Visible",
-      body: "The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs. The absence of the laborers was not an oversight to correct; it was the shape the archive had been built to take.",
-      question:
-        "What does this archive make easy to find? What does it make difficult to find?",
-    },
-  },
+  // ACT III — THE ARCHIVE AT WORK
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
   { kind: "pullThread", slug: "black-community-archive-silence" },
@@ -641,7 +630,20 @@ export const storyItems: StoryItem[] = [
   },
   { kind: "pullThread", slug: "the-work-of-looking" },
 
-  // ACT V — THE UNFINISHED ARCHIVE
+  // ACT V — THE LABOR GAP AT THE HINGE
+  { kind: "chapter", data: planting },
+  {
+    kind: "interlude",
+    data: {
+      layout: "A",
+      title: "What the Archive Makes Visible",
+      body: "The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs. The absence of the laborers was not an oversight to correct; it was the shape the archive had been built to take.",
+      question:
+        "What does this archive make easy to find? What does it make difficult to find?",
+    },
+  },
+
+  // ACT VI — THE UNFINISHED ARCHIVE
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
   {
