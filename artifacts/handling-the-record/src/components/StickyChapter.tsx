@@ -1,4 +1,11 @@
-import type { Chapter, TextBeat, ArchiveStatus } from "../data/chapters";
+import { useLocation } from "wouter";
+import type {
+  Chapter,
+  TextBeat,
+  ArchiveStatus,
+  InlineThreadLink,
+} from "../data/chapters";
+import { saveMainThreadPosition } from "../lib/scrollRestore";
 
 const ARCHIVE_BADGE: Record<ArchiveStatus, { label: string; color: string }> = {
   ghost:        { label: "[Ghost]",         color: "hsl(0 40% 60%)" },
@@ -7,7 +14,48 @@ const ARCHIVE_BADGE: Record<ArchiveStatus, { label: string; color: string }> = {
   "field-note": { label: "[Field Note]",   color: "hsl(210 28% 62%)" },
 };
 
-function DarkBeat({ beat }: { beat: TextBeat }) {
+function renderBodyWithInlineLink(
+  text: string,
+  link: InlineThreadLink | undefined,
+  onNavigate: (slug: string) => void,
+): React.ReactNode {
+  if (!link || !text.includes(link.word)) return text;
+  const parts = text.split(link.word);
+  const nodes: React.ReactNode[] = [];
+  parts.forEach((part, i) => {
+    if (i > 0) {
+      nodes.push(
+        <a
+          key={`thread-link-${i}`}
+          className="inline-thread-link"
+          href={`/subthreads/${link.slug}`}
+          title={link.tooltip}
+          onClick={(e) => {
+            e.preventDefault();
+            onNavigate(link.slug);
+          }}
+        >
+          {link.word}
+        </a>,
+      );
+    }
+    nodes.push(part);
+  });
+  return nodes;
+}
+
+function DarkBeat({
+  beat,
+  chapterId,
+}: {
+  beat: TextBeat;
+  chapterId: string;
+}) {
+  const [, navigate] = useLocation();
+  const handleInlineNavigate = (slug: string) => {
+    saveMainThreadPosition(chapterId, beat.id);
+    navigate(`/subthreads/${slug}`);
+  };
   const wrapStyle: React.CSSProperties = {
     minHeight: "70vh",
     display: "flex",
@@ -192,14 +240,31 @@ function DarkBeat({ beat }: { beat: TextBeat }) {
               ) : (
                 <p
                   key={i}
-                  style={{
-                    fontFamily: "'Cormorant Garamond', Georgia, serif",
-                    fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
-                    color: "rgba(220, 210, 196, 0.78)",
-                    lineHeight: 1.82,
-                  }}
+                  style={
+                    beat.editorial
+                      ? {
+                          fontFamily:
+                            "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                          fontSize: "clamp(1.65rem, 2.4vw, 3rem)",
+                          fontWeight: 400,
+                          letterSpacing: "-0.01em",
+                          color: "#f2ede4",
+                          lineHeight: 1.28,
+                          maxWidth: "850px",
+                        }
+                      : {
+                          fontFamily: "'Cormorant Garamond', Georgia, serif",
+                          fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
+                          color: "rgba(220, 210, 196, 0.78)",
+                          lineHeight: 1.82,
+                        }
+                  }
                 >
-                  {line}
+                  {renderBodyWithInlineLink(
+                    line,
+                    beat.inlineThreadLink,
+                    handleInlineNavigate,
+                  )}
                 </p>
               )
             )}
@@ -328,7 +393,7 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
         <div style={{ height: "100vh" }} />
 
         {chapter.beats.map((beat) => (
-          <DarkBeat key={beat.id} beat={beat} />
+          <DarkBeat key={beat.id} beat={beat} chapterId={chapter.id} />
         ))}
 
         {/* Exit spacer — image visible briefly at end of chapter */}
