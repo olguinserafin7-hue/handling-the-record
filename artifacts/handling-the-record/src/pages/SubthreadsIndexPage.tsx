@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "wouter";
 import { subthreads, type Subthread } from "../data/subthreads";
 
@@ -29,6 +30,13 @@ function orderedSubthreads(): Subthread[] {
 
 export default function SubthreadsIndexPage() {
   const items = orderedSubthreads();
+
+  useEffect(() => {
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  }, []);
 
   return (
     <div style={{ minHeight: "100svh", background: "hsl(40 30% 94%)" }}>
