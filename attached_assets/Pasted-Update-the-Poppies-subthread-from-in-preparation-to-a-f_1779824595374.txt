@@ -1,0 +1,99 @@
+Update the Poppies subthread from “in preparation” to a fully built subthread.
+
+TARGETS:
+1. The subthread index card / listing for Poppies
+2. The full Poppies subthread page
+
+SLUG:
+Use /subthreads/poppies unless a different poppies slug already exists.
+
+GOAL:
+The Poppies subthread should no longer read as a placeholder. It should become a finished editorial subthread in the same tone and pacing as the rest of the site.
+
+SUBTHREAD INDEX CARD:
+- Keep the label: LANDSCAPE
+- Keep the title: Poppies
+- Keep or refine the deck to:
+  “California poppies as a native return — what blooms after fire, what the postwar landscape industry sold, and what the hills remember.”
+- Remove “IN PREPARATION”
+- Make the card clickable to the full Poppies subthread
+
+FULL SUBTHREAD PAGE:
+Use the same visual language as the other subthreads:
+- warm ivory ground
+- serif body text
+- generous spacing
+- quiet captions
+- small uppercase labels
+- no app-like cards
+- no default blue links
+
+PAGE TITLE BLOCK:
+Label: LANDSCAPE
+Title: Poppies
+Deck:
+California poppies as a native return — what blooms after fire, what the postwar landscape industry sold, and what the hills remember.
+
+BODY COPY:
+We can recover, somehow, a part of the soil’s memory: beneath what the fire has passed through, poppy seeds lie dormant. They have been waiting longer than the suppression policy.
+
+Before the subdivision, Altadena was known as the “Altar Cloth of San Pasqual” — a name given, it is said, by Spanish explorers, because California poppies covered the land so densely they were visible from the sea. Early photographs show families gathering them in armfuls, standing waist-deep in gold at the foot of the mountains. These images also served as good advertising for the Mount Lowe Railway.
+
+The poppies disappeared under pavement and houses.
+
+After the 2025 fire, René Amy, who had lost his own home, sowed 250 million poppy seeds across the fire-scarred lots. The poppies bloomed in spring 2026. Poppy seeds lie dormant in the soil for years, waiting for the disturbance that opens them. Fire is their condition, here again. Each thing waits for what will make it possible.
+
+EMBEDDED EXTERNAL LINKS:
+In the paragraph about the 2025 fire, embed these links naturally into the prose:
+
+- “The Great Altadena Poppy Project”
+  https://pasadenajaycees.org/poppy/
+
+- “Smithsonian Magazine”
+  https://www.smithsonianmag.com/science-nature/in-altadena-residents-look-to-native-plants-to-help-buffer-homes-from-fire-and-clean-up-toxic-contaminants-180987512/
+
+Suggested sentence:
+The Great Altadena Poppy Project documented the reseeding effort, and Smithsonian Magazine later reported on the turn toward native plants after the fires.
+
+ARCHIVE / SOURCE LIST:
+Add the following sources to the Poppies subthread sources section:
+
+ARCHIVES:
+- Poppy Field, Mount Lowe — [s.d.] — Seaver Center for Western History Research, Los Angeles County Museum of Natural History.
+- Charles Pierce — Altadena poppy field with, possibly, the Forsyth home — [s.d.] — University of Southern California Digital Library.
+- Poppy field near Echo Mountain in Altadena — [s.d.] — University of Southern California Digital Library.
+- Postcard of a poppy field at the foot of Mt. Lowe — 1893–1900 — Department of Archives and Special Collections, William H. Hannon Library, Loyola Marymount University.
+- The Poppy Fields of Altadena, California — between 1959–1960 — Henry Peabody Collection — Department of the Interior, National Park Service.
+
+EXTERNAL LINKS:
+- The Great Altadena Poppy Project.
+- Amber X. Chen — “After the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil” — 2025 — Smithsonian Magazine.
+
+IMAGE / MEDIA HANDLING:
+- Use the uploaded poppy-related archival images on the subthread page
+- Lead with one strong hero or opening image if available
+- Then place supporting images in a paced sequence
+- Each image should have a quiet caption and source credit
+- Avoid heavy cropping
+- Keep the sequence spacious and editorial
+
+PACING:
+Structure the page as a short but complete subthread:
+1. Opening: dormant memory in the soil
+2. Historical Altadena poppy fields
+3. Poppies as promotion / scenic image / Mount Lowe adjacency
+4. Disappearance under subdivision
+5. Return after the 2025 fire
+6. Closing reflection on dormancy, disturbance, and return
+
+LINK STYLING:
+- Links should inherit the text color
+- No default blue
+- No loud underline
+- If needed, use only a subtle hover/focus treatment
+
+IMPORTANT:
+- Remove any placeholder language
+- Do not leave “IN PREPARATION” anywhere
+- Keep the tone aligned with the rest of Handling the Record
+- Preserve the overall quiet, archival feel

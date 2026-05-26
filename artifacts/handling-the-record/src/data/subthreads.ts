@@ -1899,11 +1899,85 @@ export const subthreads: Subthread[] = [
     id: "poppies",
     slug: "poppies",
     title: "Poppies",
-    threadLabel: "Subthread —",
+    subtitle:
+      "Dormant memory, the Altar Cloth of San Pasqual, and what bloomed after the Eaton Fire.",
+    threadLabel: "Subthread \u2014",
     category: "Landscape",
-    status: "in-preparation",
     summary:
-      "California poppies as a native return — what blooms after fire, what the postwar landscape industry sold, and what the hills remember.",
-    sections: [],
+      "California poppies as a native return \u2014 what blooms after fire, what the postwar landscape industry sold, and what the hills remember.",
+    sections: [
+      { type: "heading", content: "Dormant Memory in the Soil" },
+      {
+        type: "text",
+        content:
+          "We can recover, somehow, a part of the soil\u2019s memory: beneath what the fire has passed through, poppy seeds lie dormant. They have been waiting longer than the suppression policy.",
+      },
+
+      { type: "heading", content: "The Altar Cloth of San Pasqual" },
+      {
+        type: "text",
+        content:
+          "Before the subdivision, Altadena was known as the \u201CAltar Cloth of San Pasqual\u201D \u2014 a name given, it is said, by Spanish explorers, because California poppies covered the land so densely they were visible from the sea.",
+      },
+      {
+        type: "text",
+        content:
+          "Early photographs show families gathering them in armfuls, standing waist-deep in gold at the foot of the mountains.",
+      },
+
+      { type: "heading", content: "Poppies as Promotion" },
+      {
+        type: "text",
+        content:
+          "These images also served as good advertising for the Mount Lowe Railway. The same fields that made the foothills sacred made them legible as scenery, then as destination, then as real estate. The poppy was a flower and a brochure at once.",
+      },
+
+      { type: "heading", content: "Under Pavement and Houses" },
+      {
+        type: "text",
+        content:
+          "The poppies disappeared under pavement and houses. The hills kept their seed bank anyway, beneath the lawns and the asphalt, waiting for the kind of disturbance the subdivision had been built to prevent.",
+      },
+
+      { type: "heading", content: "Return After the 2025 Fire" },
+      {
+        type: "text",
+        content:
+          "After the 2025 fire, Ren\u00e9 Amy, who had lost his own home, sowed 250 million poppy seeds across the fire-scarred lots. The poppies bloomed in spring 2026.",
+      },
+      {
+        type: "text",
+        content:
+          "The Great Altadena Poppy Project documented the reseeding effort, and Smithsonian Magazine later reported on the turn toward native plants after the fires.",
+        inlineExternalLinks: [
+          {
+            word: "The Great Altadena Poppy Project",
+            href: "https://pasadenajaycees.org/poppy/",
+            ariaLabel:
+              "Open The Great Altadena Poppy Project (Pasadena Jaycees)",
+          },
+          {
+            word: "Smithsonian Magazine",
+            href: "https://www.smithsonianmag.com/science-nature/in-altadena-residents-look-to-native-plants-to-help-buffer-homes-from-fire-and-clean-up-toxic-contaminants-180987512/",
+            ariaLabel:
+              "Open Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil\u201D \u2014 Smithsonian Magazine, 2025",
+          },
+        ],
+      },
+
+      { type: "heading", content: "Dormancy, Disturbance, Return" },
+      {
+        type: "text",
+        content:
+          "Poppy seeds lie dormant in the soil for years, waiting for the disturbance that opens them. Fire is their condition, here again. Each thing waits for what will make it possible.",
+      },
+
+      {
+        type: "archive-note",
+        archiveStatus: "partial",
+        archiveNote:
+          "Historical poppy-field photographs referenced here \u2014 Poppy Field, Mount Lowe (Seaver Center for Western History Research, Los Angeles County Museum of Natural History); Charles Pierce, Altadena poppy field with, possibly, the Forsyth home (USC Digital Library); Poppy field near Echo Mountain in Altadena (USC Digital Library); Postcard of a poppy field at the foot of Mt. Lowe, 1893\u20131900 (Department of Archives and Special Collections, William H. Hannon Library, Loyola Marymount University); The Poppy Fields of Altadena, California, between 1959\u20131960 (Henry Peabody Collection, Department of the Interior, National Park Service) \u2014 are named in the text but not reproduced on this page. Recovery references: The Great Altadena Poppy Project; Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil\u201D (Smithsonian Magazine, 2025).",
+      },
+    ],
   },
 ];
