@@ -15,6 +15,14 @@ export default function HowToReadNote() {
     color: "hsl(0 55% 42%)",
   };
 
+  const inlineThreadLabel: React.CSSProperties = {
+    fontFamily: "'IBM Plex Sans', sans-serif",
+    fontSize: "0.72em",
+    letterSpacing: "0.14em",
+    textTransform: "uppercase",
+    color: "#9d3b32",
+  };
+
   const beatWrap: React.CSSProperties = {
     minHeight: "68svh",
     display: "flex",
@@ -86,7 +94,7 @@ export default function HowToReadNote() {
       <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
-            When a <span style={inlineRedLabel}>Pull This Thread</span>{" "}
+            When a <span style={inlineThreadLabel}>Follow a Thread</span>{" "}
             section appears, it opens a subthread: a deeper path into land,
             water, fire, Black community memory, imagined Altadenas, or the
             work of looking itself. You can enter a subthread and return to

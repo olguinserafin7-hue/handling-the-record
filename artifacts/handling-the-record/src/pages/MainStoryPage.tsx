@@ -29,7 +29,7 @@ export default function MainStoryPage() {
       <HeroSection />
 
       {/* Vertical scrollytelling spine, with occasional embedded
-          horizontal "Pull this thread" modules */}
+          horizontal "Follow a Thread" modules */}
       {storyItems.map((item, idx) => {
         if (item.kind === "chapter") {
           if (item.data.theme === "dark-sticky") {

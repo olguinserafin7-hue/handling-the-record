@@ -63,14 +63,14 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
           <p
             style={{
               fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.56rem",
-              letterSpacing: "0.3em",
+              fontSize: "0.72rem",
+              letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
+              color: "#9d3b32",
               marginBottom: "0.6rem",
             }}
           >
-            Pull this thread
+            Follow a Thread
           </p>
 
           <p
@@ -125,10 +125,9 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
               href={`/subthreads/${slug}`}
               onClick={handleEnter}
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.65rem",
-                letterSpacing: "0.1em",
-                textTransform: "uppercase",
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
+                fontSize: "0.95rem",
+                fontStyle: "italic",
                 color: "hsl(30 10% 14%)",
                 textDecoration: "none",
                 borderBottom: "1px solid hsl(30 10% 35%)",
@@ -139,10 +138,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
                 gap: "0.4rem",
               }}
             >
-              Enter subthread
-              <svg width="10" height="10" viewBox="0 0 12 12" fill="none">
-                <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
+              Follow this thread →
             </a>
 
             <p

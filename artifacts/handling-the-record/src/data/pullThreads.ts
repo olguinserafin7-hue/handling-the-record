@@ -21,7 +21,7 @@ export interface PullThreadModule {
 export const pullThreads: Record<string, PullThreadModule> = {
   "imagined-altadenas": {
     slug: "imagined-altadenas",
-    eyebrow: "Pull this thread",
+    eyebrow: "Follow a Thread",
     title: "Imagined Altadenas",
     summary:
       "From Woodbury's imported landscape fantasy to Zane Grey's Western myth, Octavia Butler's speculative futures, and Martine Syms's later invocations of Altadena, this thread follows how the place has been repeatedly written, projected, and reimagined.",
@@ -61,7 +61,7 @@ export const pullThreads: Record<string, PullThreadModule> = {
 
   "land-and-claims": {
     slug: "land-and-claims",
-    eyebrow: "Pull this thread",
+    eyebrow: "Follow a Thread",
     title: "Land and Its Claims",
     summary:
       "From Tongva territory to Spanish rancho to American survey line to twentieth-century redlining, the ground beneath the deodars has been claimed and re-claimed.",
@@ -93,7 +93,7 @@ export const pullThreads: Record<string, PullThreadModule> = {
 
   "the-work-of-looking": {
     slug: "the-work-of-looking",
-    eyebrow: "Pull this thread",
+    eyebrow: "Follow a Thread",
     title: "The Work of Looking",
     summary:
       "Before any story could be written, the archive had to be entered, requested, handled, sorted, and often failed at. This thread follows the process of archival work itself: boxes, folders, labels, hands, photographs, notes, and gaps.",
@@ -131,7 +131,7 @@ export const pullThreads: Record<string, PullThreadModule> = {
 
   "black-community-archive-silence": {
     slug: "black-community-archive-silence",
-    eyebrow: "Pull this thread",
+    eyebrow: "Follow a Thread",
     title: "The Black Community and the Archive's Silence",
     summary:
       "Archival absence does not end in 1885. Altadena's Black community is one of the most consequential in California, and one of the least represented in the foothill archives.",
