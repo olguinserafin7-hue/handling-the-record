@@ -10,7 +10,7 @@ export default function HeroSection() {
         width: "100%",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "flex-end",
+        justifyContent: "center",
         paddingBottom: "clamp(3rem, 6svh, 5rem)",
         backgroundImage: "url('/images/hero/altadena-foothill-mountains.webp')",
         backgroundSize: "cover",
@@ -25,7 +25,7 @@ export default function HeroSection() {
           position: "absolute",
           inset: 0,
           background:
-            "linear-gradient(to bottom, rgba(10,8,5,0.32) 0%, rgba(10,8,5,0.60) 50%, rgba(10,8,5,0.88) 100%)",
+            "linear-gradient(to bottom, rgba(10,8,5,0.40) 0%, rgba(10,8,5,0.70) 50%, rgba(10,8,5,0.75) 100%)",
         }}
       />
 

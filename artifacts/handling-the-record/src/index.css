@@ -271,9 +271,9 @@ html.is-restoring-scroll body {
 .hero-title {
   font-family: var(--font-serif-display);
   font-weight: 400;
-  font-size: clamp(4rem, 8vw, 8rem);
-  line-height: 0.95;
-  letter-spacing: -0.035em;
+  font-size: clamp(3.25rem, 6.4vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
 }
 
 /* Hero layout — one clean left-aligned column for eyebrow, title,
