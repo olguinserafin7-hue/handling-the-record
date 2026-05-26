@@ -1,8 +1,33 @@
 import { useEffect } from "react";
 import { Link, useRoute, useLocation } from "wouter";
 import { subthreads } from "../data/subthreads";
-import type { SubthreadSection } from "../data/subthreads";
+import type { SubthreadSection, InlineExternalLink } from "../data/subthreads";
 import { markReturnToMain } from "../lib/scrollRestore";
+
+function renderLineWithExternalLink(
+  line: string,
+  link: InlineExternalLink | undefined,
+): React.ReactNode {
+  if (!link || !line.includes(link.word)) return line;
+  const idx = line.lastIndexOf(link.word);
+  const before = line.slice(0, idx);
+  const after = line.slice(idx + link.word.length);
+  return (
+    <>
+      {before}
+      <a
+        className="inline-thread-link"
+        href={link.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={link.ariaLabel}
+      >
+        {link.word}
+      </a>
+      {after}
+    </>
+  );
+}
 
 const ARCHIVE_BADGE = {
   ghost:        { label: "[Ghost]",         color: "hsl(0 40% 48%)" },
@@ -34,7 +59,7 @@ function Section({ section }: { section: SubthreadSection }) {
           >
             {para.split("\n").map((line, li, arr) => (
               <span key={li}>
-                {line}
+                {renderLineWithExternalLink(line, section.inlineExternalLink)}
                 {li < arr.length - 1 && <br />}
               </span>
             ))}

@@ -8,6 +8,12 @@ export type SubthreadSectionType =
 
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
+export interface InlineExternalLink {
+  word: string;
+  href: string;
+  ariaLabel?: string;
+}
+
 export interface SubthreadSection {
   type: SubthreadSectionType;
   content?: string;
@@ -21,6 +27,7 @@ export interface SubthreadSection {
   archiveStatus?: ArchiveStatus;
   archiveNote?: string;
   researcherName?: string;
+  inlineExternalLink?: InlineExternalLink;
 }
 
 export interface Subthread {
@@ -395,7 +402,12 @@ export const subthreads: Subthread[] = [
       {
         type: "text",
         content:
-          "In a way, Parable of the Sower was one beginning of this project. Before the academic quarter began, our cohort read the novel as a way to think about care, space, disaster, information, and survival.\n\nButler left her papers to The Huntington, an expansive library, museum, garden, and archive near Altadena. These materials include manuscripts, notecards, photographs, essays, and drafts. Spending time with these materials reveals another kind of archive: not only what a place was, but what futures could be imagined from it.",
+          "In a way, Parable of the Sower was one beginning of this project. Before the academic quarter began, our cohort read the novel as a way to think about care, space, disaster, information, and survival.\n\nButler left her papers to The Huntington, an expansive library, museum, garden, and archive near Altadena. These include unpublished manuscripts, notecards, pictures, essays, and more materials. Spending time with them reveals another kind of archive: not only what a place was, but what futures could be imagined from it.",
+        inlineExternalLink: {
+          word: "materials",
+          href: "https://www.huntington.org/collections/lib-mssoeb",
+          ariaLabel: "Open Huntington Library Octavia E. Butler papers",
+        },
       },
       {
         type: "archive-note",
