@@ -1,0 +1,105 @@
+Integrate the “A Note on Visiting Archives” material more centrally into the website.
+
+CURRENT PROBLEM:
+The archive-visiting guide currently feels like an appendix or endnote. It appears too late and too separately from the main narrative.
+
+GOAL:
+Make the archive guide part of the scrollytelling experience. The website should not only tell our story; it should invite the reader to begin their own archival search.
+
+STRUCTURAL CHANGE:
+Do not keep “A Note on Visiting Archives” only at the end. Break it into smaller guided prompts and place them throughout the main thread, especially near moments where our own research process appears.
+
+Use this guiding idea:
+“Your question is as valid as ours was. Start somewhere small, and follow what nags at you.”
+
+PLACEMENT:
+
+1. Near the beginning, after “Ten Weeks of Archives”
+Add a short interactive invitation section.
+
+Title:
+Start Somewhere Small
+
+Text:
+Archival research rarely begins with certainty. It often begins with a question that nags: a street, a tree, a name, a photograph, a place you pass without fully understanding. Before we entered the archive, Christmas Tree Lane was simply that kind of question.
+
+Prompt:
+What place, object, name, or story in your own community would you want to follow?
+
+2. Near “The Work of Looking” subthread
+Add the practical archive tips here, since this subthread is about process.
+
+Use subsections:
+- Find an archive
+- Request materials
+- Read the finding aid
+- Enter the reading room
+- Handle records carefully
+- Ask what is missing
+
+3. Near “What the Archive Keeps”
+Add a prompt about archival categories.
+
+Prompt:
+What does this archive make easy to find? What does it make difficult to find?
+
+4. Near “What the Archive Loses”
+Add a prompt about absence.
+
+Prompt:
+Search for the missing term. What happens when nothing appears?
+
+5. Near the final “The Archive Is Unfinished”
+Add the full public invitation.
+
+Text:
+This project began with a tree and a question. It led us to more questions than answers. Your question is as valid as ours was. Start somewhere small, and follow what nags at you.
+
+DESIGN:
+Make these prompts feel like quiet reader-interaction moments, not classroom worksheets.
+
+Use a reusable component:
+GuidedPrompt
+
+The component should include:
+- small label: READER PROMPT
+- title
+- short text
+- optional question
+- optional link
+- quiet border or thin rule
+- warm ivory background or subtle inset treatment
+
+Do not use bright red for the entire section.
+The current red text is too loud and draft-like. Convert it into the site’s refined editorial style:
+- black or charcoal body text
+- muted red only for small labels
+- serif title
+- sans-serif metadata label
+- thin rule
+
+ARCHIVE GUIDE CONTENT:
+Move the practical archive advice into “The Work of Looking” subthread page.
+
+Clean and organize it as:
+
+Find and research an archive you would like to visit.
+Check the archive’s website or call ahead. Some archives require appointments, registration, identification, or advance requests for specific materials.
+
+Read the finding aid.
+Finding aids describe collections and help you identify what boxes, folders, or items you want to request. Archival organization often moves from broad to specific: collection, series, folder, item.
+
+Prepare for the reading room.
+Rules vary, but many archives do not allow food, drinks, pens, bags, or bulky jackets. Bring a laptop or phone, paper, and pencils. Reading rooms are often quiet and cold.
+
+Handle materials carefully.
+Wash and dry your hands, keep documents flat, turn pages gently, and ask archivists for book cradles, weights, or support when needed.
+
+Ask for help.
+Archivists know the collection better than anyone. If you are unsure where to look, ask.
+
+Expect the process to take time.
+Archival research can be overwhelming. You may encounter too much material, too little material, or the wrong material. Take your time. Follow what keeps bothering you.
+
+FINAL EFFECT:
+The archive guide should not feel like an appendix. It should feel like the website’s method becoming available to the reader.

@@ -197,6 +197,61 @@ const workOfLooking: Subthread = {
       content:
         "These photographs are not illustrations of the archive's holdings. They are evidence of the process of looking — the gestures, the labels, the failures, the partial finds. They belong here because the story we have written could not exist without them, and because the silences they record are themselves part of the record.",
     },
+
+    { type: "heading", content: "How to Visit an Archive" },
+    {
+      type: "text",
+      content:
+        "If this work has nagged at you the way Christmas Tree Lane nagged at us, you can begin the same way we did. Archival research is open to anyone willing to slow down. The notes below are practical — what we wished we had known on the first day.",
+    },
+
+    { type: "heading", content: "Find and research an archive" },
+    {
+      type: "text",
+      content:
+        "Start with a question — a street, a name, a building, a missing person — and look for the institution most likely to hold material about it. Local historical societies, university special collections, public libraries, municipal records offices, and community archives all keep different kinds of records. Check the archive's website or call ahead. Some require appointments, registration, identification, or advance requests for specific materials.",
+    },
+
+    { type: "heading", content: "Read the finding aid" },
+    {
+      type: "text",
+      content:
+        "Finding aids describe collections and help you identify what boxes, folders, or items you want to request. Archival organization usually moves from broad to specific: collection, series, folder, item. Read the introduction to the finding aid first — it often explains who made the collection, why it exists, and what was excluded.",
+    },
+
+    { type: "heading", content: "Prepare for the reading room" },
+    {
+      type: "text",
+      content:
+        "Rules vary, but many archives do not allow food, drinks, pens, bags, or bulky jackets. Bring a laptop or phone, paper, and pencils. Reading rooms are often quiet and cold. Plan to stay longer than you think — locating the right folder can take most of an afternoon.",
+    },
+
+    { type: "heading", content: "Handle materials carefully" },
+    {
+      type: "text",
+      content:
+        "Wash and dry your hands. Keep documents flat. Turn pages gently. Ask archivists for book cradles, weights, or supports when working with fragile or bound materials. The order in which you return things matters; the folder's internal arrangement is itself part of the record.",
+    },
+
+    { type: "heading", content: "Ask for help" },
+    {
+      type: "text",
+      content:
+        "Archivists know the collection better than anyone. If you are unsure where to look, or what a label means, or whether something else might exist, ask. Many of the most useful materials we encountered came from a conversation, not a catalog.",
+    },
+
+    { type: "heading", content: "Ask what is missing" },
+    {
+      type: "text",
+      content:
+        "Expect the process to take time. You may encounter too much material, too little material, or the wrong material. Notice the silences as carefully as the holdings — whose names do not appear, whose work is unpictured, whose presence has been recorded only obliquely. The shape of the absence is part of what the archive tells you.",
+    },
+
+    {
+      type: "text",
+      content:
+        "Your question is as valid as ours was. Start somewhere small, and follow what nags at you.",
+    },
   ],
 };
 

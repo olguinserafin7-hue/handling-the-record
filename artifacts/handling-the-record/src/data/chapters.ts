@@ -31,7 +31,16 @@ export interface Chapter {
 export type StoryItem =
   | { kind: "chapter"; data: Chapter }
   | { kind: "portal"; slug: string }
-  | { kind: "pullThread"; slug: string };
+  | { kind: "pullThread"; slug: string }
+  | {
+      kind: "prompt";
+      data: {
+        title: string;
+        body?: string;
+        question?: string;
+        link?: { label: string; href: string };
+      };
+    };
 
 // ── Chapters ─────────────────────────────────────────────────────────────────
 
@@ -527,6 +536,15 @@ const outro: Chapter = {
 
 export const storyItems: StoryItem[] = [
   { kind: "chapter", data: thesis },
+  {
+    kind: "prompt",
+    data: {
+      title: "Start Somewhere Small",
+      body: "Archival research rarely begins with certainty. It often begins with a question that nags: a street, a tree, a name, a photograph, a place you pass without fully understanding. Before we entered the archive, Christmas Tree Lane was simply that kind of question.",
+      question:
+        "What place, object, name, or story in your own community would you want to follow?",
+    },
+  },
   { kind: "chapter", data: ctl },
   { kind: "chapter", data: deodar },
   { kind: "chapter", data: imagined },
@@ -534,12 +552,39 @@ export const storyItems: StoryItem[] = [
   { kind: "chapter", data: seeds },
   { kind: "pullThread", slug: "land-and-claims" },
   { kind: "chapter", data: planting },
+  {
+    kind: "prompt",
+    data: {
+      title: "On Absence",
+      question:
+        "Search for the missing term. What happens when nothing appears?",
+    },
+  },
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
+  {
+    kind: "prompt",
+    data: {
+      title: "On the Shape of the Record",
+      question:
+        "What does this archive make easy to find? What does it make difficult to find?",
+    },
+  },
   { kind: "pullThread", slug: "the-work-of-looking" },
   { kind: "chapter", data: sphinx },
   { kind: "pullThread", slug: "black-community-archive-silence" },
   { kind: "chapter", data: closest },
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
+  {
+    kind: "prompt",
+    data: {
+      title: "Your Question Is As Valid As Ours Was",
+      body: "This project began with a tree and a question. It led us to more questions than answers. Your question is as valid as ours was. Start somewhere small, and follow what nags at you.",
+      link: {
+        label: "How to visit an archive",
+        href: "/subthreads/the-work-of-looking#how-to-visit",
+      },
+    },
+  },
 ];
