@@ -288,6 +288,121 @@ function Section({ section }: { section: SubthreadSection }) {
     );
   }
 
+  if (section.type === "pdf-gallery" && section.pdfItems?.length) {
+    return (
+      <div
+        style={{
+          maxWidth: "820px",
+          margin: "clamp(2rem, 4svh, 3rem) auto",
+          padding: "0 clamp(1.5rem, 5vw, 3rem)",
+        }}
+        className="pdf-gallery"
+      >
+        {section.pdfItems.map((item, i) => (
+          <figure
+            key={`${item.src}-${i}`}
+            className="pdf-item"
+            style={{ margin: 0 }}
+          >
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.66rem",
+                letterSpacing: "0.14em",
+                textTransform: "uppercase",
+                color: "hsl(30 10% 42%)",
+                margin: 0,
+              }}
+            >
+              {item.label ?? "Archival Document"}
+            </p>
+            <h4
+              style={{
+                fontFamily:
+                  "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                fontSize: "clamp(1.15rem, 2vw, 1.55rem)",
+                fontWeight: 400,
+                lineHeight: 1.18,
+                letterSpacing: "-0.005em",
+                color: "hsl(30 10% 14%)",
+                margin: "0.5rem 0 0.15rem",
+              }}
+            >
+              {item.title}
+            </h4>
+            {item.dateRange && (
+              <p
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.72rem",
+                  color: "hsl(30 10% 45%)",
+                  letterSpacing: "0.02em",
+                  margin: "0 0 0.85rem",
+                }}
+              >
+                {item.dateRange}
+              </p>
+            )}
+            <iframe
+              src={item.src}
+              title={item.title}
+              className="pdf-viewer"
+              loading="lazy"
+            />
+            <div className="pdf-mobile-fallback">
+              <p
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.78rem",
+                  color: "hsl(30 10% 38%)",
+                  lineHeight: 1.5,
+                  margin: 0,
+                }}
+              >
+                Embedded PDF viewers are unreliable on small screens.{" "}
+                <a
+                  href={item.src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Open PDF: ${item.title}`}
+                  style={{
+                    color: "hsl(30 10% 22%)",
+                    textDecoration: "underline",
+                    textDecorationStyle: "dotted",
+                    textUnderlineOffset: "0.18em",
+                  }}
+                >
+                  Open this page in a new tab
+                </a>
+                .
+              </p>
+            </div>
+            <figcaption className="pdf-caption">{item.caption}</figcaption>
+            <p style={{ margin: "0.6rem 0 0" }}>
+              <a
+                href={item.src}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open PDF: ${item.title}`}
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.78rem",
+                  letterSpacing: "0.04em",
+                  color: "hsl(30 10% 22%)",
+                  textDecoration: "none",
+                  borderBottom: "1px solid hsl(30 10% 55%)",
+                  paddingBottom: "1px",
+                }}
+              >
+                Open PDF \u2192
+              </a>
+            </p>
+          </figure>
+        ))}
+      </div>
+    );
+  }
+
   if (section.type === "image" && section.imagePath) {
     return (
       <div

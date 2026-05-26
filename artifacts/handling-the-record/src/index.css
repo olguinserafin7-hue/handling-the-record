@@ -276,3 +276,38 @@ html.is-restoring-scroll body {
   text-underline-offset: 0.18em;
   text-decoration-color: currentColor;
 }
+
+.pdf-gallery {
+  display: grid;
+  gap: 3.5rem;
+}
+.pdf-item {
+  border-top: 1px solid rgba(30, 28, 24, 0.18);
+  padding-top: 1.75rem;
+}
+.pdf-viewer {
+  display: block;
+  width: 100%;
+  height: min(78vh, 760px);
+  border: 1px solid rgba(30, 28, 24, 0.18);
+  background: #f4efe7;
+  margin-top: 0.25rem;
+}
+.pdf-mobile-fallback {
+  display: none;
+  border: 1px solid rgba(30, 28, 24, 0.18);
+  background: #f4efe7;
+  padding: 1.25rem 1rem;
+  margin-top: 0.25rem;
+}
+.pdf-caption {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: hsl(30 10% 42%);
+  margin-top: 0.75rem;
+}
+@media (max-width: 720px) {
+  .pdf-viewer { display: none; }
+  .pdf-mobile-fallback { display: block; }
+}

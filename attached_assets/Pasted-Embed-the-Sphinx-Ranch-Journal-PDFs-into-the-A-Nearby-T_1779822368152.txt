@@ -1,0 +1,126 @@
+Embed the Sphinx Ranch Journal PDFs into the “A Nearby Trace / Sphinx Ranch Journals” main thread section and/or a dedicated document gallery inside that section.
+
+TARGET SECTION:
+08 — A Nearby Trace
+The Sphinx Ranch Journals
+
+GOAL:
+The Sphinx Ranch PDFs should appear as archival evidence that the reader can inspect directly. They should feel like documents inside the archive, not random downloadable files.
+
+PDFS:
+Use the uploaded Sphinx Ranch Journal PDF files.
+
+PLACEMENT:
+Place the embedded PDFs after the paragraph:
+
+“These were not necessarily the same workers who planted the deodars. We cannot know if they were connected to those people at all. But it was a partial recovery, and a partial victory.”
+
+Add a small document section titled:
+
+Journal Pages
+
+Short intro text:
+These pages from the Sphinx Ranch journals record nearby Chinese workers in the same foothill landscape and period. They do not prove who planted the deodars, but they mark a nearby presence.
+
+LAYOUT:
+Create an archival document gallery.
+
+Each PDF entry should include:
+- document title
+- date range
+- short caption
+- embedded PDF preview
+- “Open PDF” link
+
+Use this structure for each item:
+
+Title:
+Sphinx Ranch Journal — January 1879
+
+Caption:
+Cash account page mentioning “Chinamen” workers — Huntington Library.
+
+PDF viewer:
+Embed the PDF in an iframe or object tag.
+
+Example:
+
+<iframe
+  src="/documents/sphinx-ranch-january-1879.pdf"
+  title="Sphinx Ranch Journal January 1879"
+  className="pdf-viewer"
+/>
+
+Also include:
+<a href="/documents/sphinx-ranch-january-1879.pdf" target="_blank" rel="noopener noreferrer">
+  Open PDF
+</a>
+
+STYLE:
+Make the PDFs feel integrated into the editorial archive design:
+- warm ivory background
+- thin rule above the document gallery
+- serif section title
+- small uppercase label: ARCHIVAL DOCUMENT
+- quiet captions
+- no heavy card shadows
+- no bright blue links
+- no app-like styling
+
+PDF VIEWER CSS:
+Use something like:
+
+.pdf-gallery {
+  margin-top: 4rem;
+  display: grid;
+  gap: 4rem;
+}
+
+.pdf-item {
+  border-top: 1px solid rgba(30, 28, 24, 0.18);
+  padding-top: 2rem;
+}
+
+.pdf-viewer {
+  width: 100%;
+  height: min(78vh, 760px);
+  border: 1px solid rgba(30, 28, 24, 0.18);
+  background: #f4efe7;
+}
+
+.pdf-caption {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  opacity: 0.72;
+  margin-top: 0.75rem;
+}
+
+MOBILE:
+On mobile, if embedded PDF viewers are hard to use, show a preview/thumbnail and an “Open PDF” link instead.
+
+IMPORTANT:
+Do not dump the PDFs at the top of the page.
+Do not make the PDFs replace the written narrative.
+Do not add these PDFs to every page.
+Do not break scroll behavior or return-to-main behavior.
+
+If the PDFs are not already in the public folder, move/copy them into:
+
+/public/documents/
+
+Then reference them as:
+
+/documents/[filename].pdf
+
+ARCHIVE ITEMS TO INCLUDE IF FILES ARE PRESENT:
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — Cash account January 1879 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — November 3–5, 1879 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 6, 1879 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 22–24, 1879 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 29–31, 1879 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — July 26–28, 1880 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — March 21–23, 1881 — Huntington Library.
+- Page of the Sphinx Ranch Journals mentioning “Chinamen” — June 13–15, 1881 — Huntington Library.
+
+FINAL EFFECT:
+The reader should encounter the Sphinx Ranch journals as primary archival evidence: partial, difficult to read, carefully embedded, and clearly connected to the question of labor and absence.

@@ -5,7 +5,16 @@ export type SubthreadSectionType =
   | "archive-note"
   | "researcher"
   | "heading"
-  | "book-covers";
+  | "book-covers"
+  | "pdf-gallery";
+
+export interface PdfGalleryItem {
+  title: string;
+  dateRange?: string;
+  caption: string;
+  src: string;
+  label?: string;
+}
 
 export interface BookCover {
   src: string;
@@ -35,6 +44,7 @@ export interface SubthreadSection {
   researcherName?: string;
   inlineExternalLink?: InlineExternalLink;
   bookCovers?: BookCover[];
+  pdfItems?: PdfGalleryItem[];
 }
 
 export interface Subthread {
@@ -1281,11 +1291,11 @@ export const subthreads: Subthread[] = [
     slug: "sphinx-ranch-journals",
     title: "The Sphinx Ranch Journals",
     subtitle:
-      "Five surviving pages from the 1879 daybook of an Altadena ranch adjacent to the deodars — meticulous about weather, harvest, and accounts, silent on the people who did the work.",
+      "Seven surviving pages from the 1879\u20131881 daybook of an Altadena ranch adjacent to the deodars \u2014 meticulous about weather, harvest, and accounts, and, on a handful of lines, noting the presence of Chinese workers.",
     threadLabel: "Subthread \u2014",
     category: "Archive Process",
     summary:
-      "Five pages from the 1879 Sphinx Ranch journals, held in the Benjamin Eaton collection at the Huntington Library: a granular daybook of an Altadena foothill operation whose attention to weather and accounts only sharpens its silence about labor.",
+      "Seven pages from the 1879\u20131881 Sphinx Ranch journals, held in the Benjamin Eaton collection at the Huntington Library: a granular daybook of an Altadena foothill operation. Several pages mention \u201CChinamen\u201D at work in the same period and landscape as the deodars on Christmas Tree Lane.",
     openingImage: "/images/sphinx-ranch/sphinx-ranch-spnb.jpg",
     openingImageCaption:
       "Open meadow at Sphinx Ranch, Altadena.",
@@ -1297,78 +1307,87 @@ export const subthreads: Subthread[] = [
       {
         type: "text",
         content:
-          "The Sphinx Ranch journals run from 1878 to 1883 in the Benjamin Eaton collection at the Huntington Library. The pages reproduced here come from the 1879 volume: three runs of daily entries from November and December, the turn into the new year, and a separate cash account page. They record weather, rainfall, harvest yields, equipment, water use, livestock, and visitors. They do not record the names of the people whose labor produced what the entries describe.",
+          "The Sphinx Ranch journals run from 1878 to 1883 in the Benjamin Eaton collection at the Huntington Library. They are meticulous: weather and rainfall, harvest yields, equipment purchases, water use, livestock condition, visitors\u2019 names, inventories of tools. On a small number of lines across these pages, the journal also notes the presence of \u201CChinamen\u201D at work in the same foothill landscape, in the same years, that the deodars on Christmas Tree Lane were being planted.",
+      },
+      {
+        type: "text",
+        content:
+          "These were not necessarily the same workers who planted the deodars. We cannot know if they were connected to those people at all. But it was a partial recovery, and a partial victory.",
       },
 
-      { type: "heading", content: "1879 \u2014 Daily Entries" },
+      { type: "heading", content: "Journal Pages" },
       {
         type: "text",
         content:
-          "November 3\u20135 \u2014 three consecutive days of weather, work, and account.",
-        inlineExternalLink: {
-          word: "November 3\u20135",
-          href: "/sphinx-ranch-journals/1879-nov-3-5.pdf",
-          ariaLabel:
-            "Sphinx Ranch journals, November 3\u20135, 1879 (PDF)",
-        },
+          "These pages from the Sphinx Ranch journals record nearby Chinese workers in the same foothill landscape and period. They do not prove who planted the deodars, but they mark a nearby presence.",
       },
       {
-        type: "text",
-        content:
-          "December 4\u20136 \u2014 entries from the early winter.",
-        inlineExternalLink: {
-          word: "December 4\u20136",
-          href: "/sphinx-ranch-journals/1879-dec-4-6.pdf",
-          ariaLabel:
-            "Sphinx Ranch journals, December 4\u20136, 1879 (PDF)",
-        },
-      },
-      {
-        type: "text",
-        content:
-          "December 22\u201324 \u2014 the week of Christmas.",
-        inlineExternalLink: {
-          word: "December 22\u201324",
-          href: "/sphinx-ranch-journals/1879-dec-22-24.pdf",
-          ariaLabel:
-            "Sphinx Ranch journals, December 22\u201324, 1879 (PDF)",
-        },
-      },
-      {
-        type: "text",
-        content:
-          "December 29 \u2014 January 1 \u2014 the turn into 1880.",
-        inlineExternalLink: {
-          word: "December 29 \u2014 January 1",
-          href: "/sphinx-ranch-journals/1879-dec-29-jan-1.pdf",
-          ariaLabel:
-            "Sphinx Ranch journals, December 29, 1879 \u2014 January 1, 1880 (PDF)",
-        },
-      },
-
-      { type: "heading", content: "1879 \u2014 Cash Account" },
-      {
-        type: "text",
-        content:
-          "A separate cash account page from 1879: expenditures, receipts, and balances kept in the same hand. The columns of figures sit alongside the daily entries as a parallel record of what the operation considered worth counting.",
-        inlineExternalLink: {
-          word: "cash account page",
-          href: "/sphinx-ranch-journals/1879-cash-account.pdf",
-          ariaLabel: "Sphinx Ranch 1879 cash account page (PDF)",
-        },
+        type: "pdf-gallery",
+        pdfItems: [
+          {
+            title: "Sphinx Ranch Journal \u2014 1879 Cash Account",
+            dateRange: "January 1879",
+            caption:
+              "Cash account page mentioning \u201CChinamen\u201D workers. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1879-cash-account.pdf",
+          },
+          {
+            title: "Sphinx Ranch Journal \u2014 November 3\u20135, 1879",
+            dateRange: "November 3\u20135, 1879",
+            caption:
+              "Three consecutive days of weather, work, and account; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1879-nov-3-5.pdf",
+          },
+          {
+            title: "Sphinx Ranch Journal \u2014 December 4\u20136, 1879",
+            dateRange: "December 4\u20136, 1879",
+            caption:
+              "Early-winter entries; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1879-dec-4-6.pdf",
+          },
+          {
+            title: "Sphinx Ranch Journal \u2014 December 22\u201324, 1879",
+            dateRange: "December 22\u201324, 1879",
+            caption:
+              "The week of Christmas; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1879-dec-22-24.pdf",
+          },
+          {
+            title:
+              "Sphinx Ranch Journal \u2014 December 29, 1879 \u2014 January 1, 1880",
+            dateRange: "December 29, 1879 \u2014 January 1, 1880",
+            caption:
+              "The turn into 1880; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1879-dec-29-jan-1.pdf",
+          },
+          {
+            title: "Sphinx Ranch Journal \u2014 March 21\u201323, 1881",
+            dateRange: "March 21\u201323, 1881",
+            caption:
+              "Spring entries; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1881-march-21-23.pdf",
+          },
+          {
+            title: "Sphinx Ranch Journal \u2014 June 13\u201315, 1881",
+            dateRange: "June 13\u201315, 1881",
+            caption:
+              "Early-summer entries; \u201CChinamen\u201D noted at work. Benjamin Eaton collection, Huntington Library.",
+            src: "/sphinx-ranch-journals/1881-june-13-15.pdf",
+          },
+        ],
       },
 
       { type: "heading", content: "What the Pages Show" },
       {
         type: "text",
         content:
-          "Read together, these pages give a granular picture of a foothill ranch operation in late 1879 \u2014 the daily weather, the stock, the visitors, the money. They also give a picture of how the record was kept: precise about property, careful about accounts, and silent about the people whose work the entries depend on. The journals' attention to detail is the same attention that produced the gap.",
+          "Read together, these pages give a granular picture of a foothill ranch operation \u2014 the daily weather, the stock, the visitors, the money. They also give a picture of how the record was kept: precise about property, careful about accounts, and, where Chinese labor appears, naming the workers only by the category \u201CChinamen\u201D rather than by name. The journals\u2019 attention to detail is the same attention that produced the gap.",
       },
       {
         type: "archive-note",
         archiveStatus: "partial",
         archiveNote:
-          "Sphinx Ranch journals, 1878\u20131883, Benjamin Eaton collection, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations but name no workers.",
+          "Sphinx Ranch journals, 1878\u20131883, Benjamin Eaton collection, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations and name Chinese workers only as \u201CChinamen.\u201D A further page from July 26\u201328, 1880 is referenced in our notes but is not yet reproduced here.",
       },
     ],
   },

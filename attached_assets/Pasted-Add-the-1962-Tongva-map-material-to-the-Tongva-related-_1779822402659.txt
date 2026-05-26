@@ -1,0 +1,98 @@
+Add the 1962 Tongva map material to the Tongva-related subthread.
+
+TARGET PAGE:
+Use the existing Tongva-related subthread page:
+
+/subthreads/tongva-knowledge
+
+If there is already a separate page called:
+/subthreads/1962-tongva-map
+
+then add this material there and make sure it is linked from the Tongva Knowledge subthread.
+
+GOAL:
+Add a section about the 1962 reconstruction of Tongva settlements and the layered uncertainty of archival/cartographic evidence.
+
+IMPORTANT:
+Do not add this full text to the main homepage.
+Do not show “Possible entry point” as public text.
+Do not use “THE1962” or any drafting language.
+Do not overwrite the existing Tongva Knowledge page.
+Add this as a new section within the Tongva-related subthread.
+
+SECTION TITLE:
+The 1962 Map
+
+SECTION DECK:
+A map can look authoritative while still carrying uncertainty, mediation, and distance from the landscape it claims to describe.
+
+BODY TEXT:
+The Sphinx Ranch Journals did not record exactly what we were looking for, but they signaled a presence. The same kind of ghost haunts the archives concerning Tongva life in the San Gabriel Valley before the first Europeans arrived.
+
+In 1962, researchers Bernice Eastman Johnston and Allen Welts published a reconstruction of Tongva settlements at the time of the Portolá expedition. The map was built from several layers of mediation: the expedition diaries of 1769; Alfred Kroeber’s 1925 anthropological handbook, itself reconstructed from interviews with surviving community members; and Johnston and Welts’ own synthesis.
+
+The map includes a note about the impossibility of exact accuracy. That note is important. It turns the map from a simple historical diagram into a layered archival object: useful, uncertain, and haunted by its own conditions of making.
+
+LINKS TO EMBED:
+Embed this link into the words:
+
+Alfred Kroeber’s 1925 anthropological handbook
+
+URL:
+https://digitalcommons.csumb.edu/hornbeck_ind_1/8/
+
+Embed this link into the words:
+
+Portolá expedition diaries
+
+URL:
+https://catalog.hathitrust.org/Record/000288788
+
+Do not show the raw URLs in the body text.
+
+ARCHIVE / SOURCE ITEMS:
+Add these to the source list for the section:
+
+- Bernice Eastman Johnston and Allen Welts — The Gabrielino Indians at the Time of the Portolá Expedition — 1962 — Southwest Museum — Wikimedia Commons.
+- A carved portrait of Gaspar de Portolá, commander of the Spanish expedition that established Alta California — Digital Public Library of America.
+- Detail of a map of Gaspar de Portolá’s route from San Diego to San Luis Obispo in 1769, projected on a modern map — Digital Public Library of America.
+- EXTERNAL LINK: Diary of Gaspar de Portolá during the California expedition of 1769–1770 — edited by Donald Eugene Smith and Frederick J. Teggart — HathiTrust.
+- EXTERNAL LINK: Fray Juan Crespí, missionary explorer on the Pacific coast, 1769–1774 — edited by Herbert Eugene Bolton — University of California, Berkeley.
+- EXTERNAL LINK: Alfred L. Kroeber — Handbook of the Indians of California — 1925 — California State University, Monterey Bay Digital Commons.
+
+STYLE:
+Use the same editorial style as the rest of the Tongva subthread:
+- warm ivory background
+- serif title and body text
+- small uppercase labels
+- thin rules
+- quiet captions
+- no default blue links
+- no app-like cards
+
+LINK STYLE:
+External links should:
+- inherit the text color
+- use a subtle dotted underline only on hover/focus
+- not appear bright red or blue
+- open in a new tab with target="_blank" and rel="noopener noreferrer"
+
+IMAGE PLACEMENT:
+If I have uploaded the 1962 map image, use it in this section.
+Place it large enough to read.
+Use object-fit: contain so the whole map remains visible.
+Add a quiet caption under it.
+
+SUBTHREAD INDEX:
+Make sure the Subthreads index includes either:
+- Tongva Knowledge About This Landscape
+
+or, if separate:
+- The 1962 Tongva Map
+
+Suggested summary:
+A reconstruction of Tongva settlements reveals how maps can preserve knowledge while also carrying colonial mediation, uncertainty, and distance.
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom.
+When returning, bring the reader back to the place where they entered the subthread.

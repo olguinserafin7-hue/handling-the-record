@@ -471,20 +471,20 @@ const sphinx: Chapter = {
       id: "sphinx-3",
       type: "quote",
       align: "left",
-      headline: "They do not record labor.",
+      headline: "They name no one who works.",
     },
     {
       id: "sphinx-4",
       type: "archive",
       archiveStatus: "partial",
       archiveNote:
-        "Sphinx Ranch journals, 1878–1883, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations but name no workers.",
+        "Sphinx Ranch journals, 1878–1883, Huntington Library. No direct connection to Christmas Tree Lane confirmed. On a handful of lines the journals note the presence of \u201CChinamen\u201D at work in the same period and landscape, but no worker is ever named.",
     },
     {
       id: "sphinx-5",
       type: "text",
       align: "left",
-      body: "The absence is consistent. The journals record everything the owner considered worth recording. Labor was not among those things. We came hoping for a name. We found a picture of how the archive works instead.",
+      body: "The absence is consistent. The journals record everything the owner considered worth recording. The people whose labor produced the harvest, the water, the cleared ground appear only as a category — never as a name. We came hoping for a name. We found a picture of how the archive works instead.",
     },
   ],
 };
