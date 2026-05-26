@@ -699,12 +699,90 @@ export const subthreads: Subthread[] = [
     id: "what-lives-here",
     slug: "what-lives-here",
     title: "What Lives Here",
-    threadLabel: "Subthread —",
+    subtitle:
+      "The non-human residents — hummingbird, newt, acorn woodpecker — whose long tenure the archive only glances at.",
+    threadLabel: "Subthread B",
     category: "Landscape",
-    status: "in-preparation",
     summary:
-      "An ecological inventory of the non-human residents — birds, mammals, insects, lichens — that share the foothill ground.",
-    sections: [],
+      "The mountains were not empty — the canyons, streambeds, and oak forests carried lives the archive recorded only by accident.",
+    openingImage:
+      "/images/what-lives-here/hummingbird-altadena-1934.jpg",
+    openingImageCaption:
+      "Hummingbird, Black-chinned, female Costa (?), photographed at Altadena, California.",
+    openingImageAuthor: "John Larner",
+    openingImageDate: "May 1934",
+    openingImageInstitution: "UHI Altadena Archive",
+    portalImage:
+      "/images/what-lives-here/hummingbird-altadena-1934.jpg",
+    sections: [
+      {
+        type: "text",
+        content:
+          "The mountains were not empty. The canyons, the streambeds, the oak forests at the foot of the slopes were full of creatures whose presence in the archive appears only when a human happened to encounter them — which means the record is almost entirely about the humans, and only incidentally about what they found.",
+      },
+
+      { type: "heading", content: "A hummingbird, 1934" },
+      {
+        type: "text",
+        content:
+          "In our archive there is a photograph of a hummingbird taken in Altadena in 1934. Someone went to considerable trouble. The image is improbable and very beautiful. The bird had been here long before the photograph, and will continue to be here after the archive stops.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/hummingbird-altadena-1934.jpg",
+        imageCaption:
+          "BIRD — HUMMING, Black-chinned: female Costa (?), Altadena, California.",
+        imageAuthor: "John Larner",
+        imageDate: "May 1934",
+        imageInstitution: "UHI Altadena Archive",
+      },
+
+      { type: "heading", content: "A newt in the Arroyo Seco" },
+      {
+        type: "text",
+        content:
+          "There is also a photograph of a California newt (Taricha torosa) in the Arroyo Seco — a slow-moving amphibian that returns to the same streams every year to reproduce, sometimes traveling considerable distances to find them. Its presence indicates clear water, intact vegetation.",
+      },
+      {
+        type: "text",
+        content:
+          "The newt has been making this journey since long before Altadena existed. It does not know about the subdivision. It has its own record of where it is from.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/california-newt-arroyo-seco.jpg",
+        imageCaption:
+          "California newt (Taricha torosa), Arroyo Seco.",
+        imageAuthor: "Margaret Gallagher",
+        imageDate: "2019",
+      },
+
+      { type: "heading", content: "An animal that archives" },
+      {
+        type: "text",
+        content:
+          "The acorn woodpecker (Melanerpes formicivorus) stores thousands of acorns in granary trees that the whole community defends and tends across generations. An animal that archives — though not for us.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/what-lives-here/acorn-woodpecker.png",
+        imageCaption:
+          "Acorn woodpecker (Melanerpes formicivorus) at a granary tree.",
+      },
+
+      {
+        type: "pull-quote",
+        quote:
+          "They knew this place before the deodars arrived, and they know it still.",
+      },
+      {
+        type: "text",
+        content:
+          "These creatures carry knowledge of this landscape that no document holds: the reliable streams, the productive slopes, the corridors that remain passable after fire.",
+      },
+    ],
   },
   {
     id: "water-and-mud",
