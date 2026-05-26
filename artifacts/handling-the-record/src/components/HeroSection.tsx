@@ -30,23 +30,14 @@ export default function HeroSection() {
       />
 
       {/* Content */}
-      <div
-        style={{
-          position: "relative",
-          zIndex: 10,
-          maxWidth: "640px",
-          width: "100%",
-          padding: "0 clamp(1.5rem, 5vw, 4rem)",
-          marginLeft: "max(1.5rem, calc((100vw - 640px) / 2))",
-        }}
-      >
+      <div className="hero-content" style={{ zIndex: 10 }}>
         {/* Kicker */}
         <motion.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="eyebrow"
-          style={{ color: "#d8d1c4", marginBottom: "1.2rem" }}
+          className="eyebrow hero-eyebrow"
+          style={{ color: "#d8d1c4" }}
         >
           UHI Altadena Archive
         </motion.p>
@@ -67,6 +58,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.75 }}
+          className="hero-subtitle"
           style={{
             fontFamily: "var(--font-serif-display)",
             fontSize: "clamp(1.0625rem, 2.2vw, 1.4rem)",
@@ -74,7 +66,6 @@ export default function HeroSection() {
             fontWeight: 400,
             color: "#e0d8cb",
             lineHeight: 1.4,
-            marginTop: "1.6rem",
           }}
         >
           Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
@@ -85,12 +76,10 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.95 }}
-          className="caption"
+          className="caption hero-intro"
           style={{
             color: "#bdb3a4",
             opacity: 1,
-            maxWidth: "440px",
-            marginTop: "1.8rem",
             lineHeight: 1.7,
           }}
         >

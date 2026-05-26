@@ -276,6 +276,38 @@ html.is-restoring-scroll body {
   letter-spacing: -0.035em;
 }
 
+/* Hero layout — one clean left-aligned column for eyebrow, title,
+   subtitle, and intro paragraph. */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(760px, 80vw);
+  margin-left: clamp(1.5rem, 8vw, 8rem);
+  text-align: left;
+}
+
+.hero-content > * {
+  margin-left: 0;
+  text-align: left;
+  max-width: 100%;
+}
+
+.hero-content .hero-title {
+  max-width: 720px;
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-content .hero-subtitle {
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+}
+
+.hero-content .hero-intro {
+  margin-top: 0;
+  max-width: 620px;
+}
+
 .chapter-title {
   font-family: var(--font-serif-display);
   font-weight: 400;
