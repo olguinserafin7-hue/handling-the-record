@@ -32,6 +32,7 @@ export type StoryItem =
   | { kind: "chapter"; data: Chapter }
   | { kind: "portal"; slug: string }
   | { kind: "pullThread"; slug: string }
+  | { kind: "howToRead" }
   | {
       kind: "interlude";
       data: {
@@ -540,6 +541,7 @@ const outro: Chapter = {
 export const storyItems: StoryItem[] = [
   // ACT I — THE QUESTION
   { kind: "chapter", data: thesis },
+  { kind: "howToRead" },
   { kind: "chapter", data: ctl },
   {
     kind: "interlude",

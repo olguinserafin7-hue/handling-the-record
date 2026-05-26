@@ -1,0 +1,48 @@
+Add a brief “How to Read This Site” note near the beginning of the homepage.
+
+CURRENT ISSUE:
+The method notes are sprinkled throughout the website, but the reader may not immediately understand why they appear. They can feel like interruptions unless the site explains the structure early.
+
+GOAL:
+Near the beginning of the site, after the project names / Ten Weeks of Archives section and before the first major story chapter, add a short editorial note explaining that the site has two intertwined tracks:
+
+1. the main story of Christmas Tree Lane and the deodar cedars
+2. the method of archival research: how we searched, handled records, encountered gaps, and followed partial traces
+
+PLACEMENT:
+Place this after:
+
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+Evan Eshel, Isabel Filson, Hugo Fortin, Serafin Olguin, and Sarahy Torres.
+
+Then add the note.
+
+TEXT TO ADD:
+
+HOW TO READ THIS SITE
+
+This story moves along two paths. One follows Christmas Tree Lane backward: from the surviving deodars, to Woodbury’s vision, to the seed network, to the workers the archive barely recorded. The other follows our method: how a question became boxes, folders, labels, partial traces, and absences.
+
+When a METHOD NOTE appears, the story pauses to show how the record was handled — and how you might begin a search of your own.
+
+STYLE:
+Make this feel quiet and editorial, not like instructions for an app.
+
+Use:
+- small uppercase label: HOW TO READ THIS SITE
+- serif body text
+- warm ivory background
+- thin rule above or beside the note
+- generous spacing
+- no bright red body text
+- no card shadow
+- no button styling
+
+IMPORTANT:
+Do not make this section too large.
+It should be more substantial than a caption but smaller than a full chapter.
+Aim for around 45vh to 60vh.
+It should prepare the reader for the method notes without slowing the opening too much.
+
+Do not remove the existing method notes.
+Do not change the main scroll behavior.

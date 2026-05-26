@@ -5,6 +5,7 @@ import LightChapter from "../components/LightChapter";
 import SubthreadPortal from "../components/SubthreadPortal";
 import HorizontalPullThread from "../components/HorizontalPullThread";
 import MethodInterlude from "../components/MethodInterlude";
+import HowToReadNote from "../components/HowToReadNote";
 import SourcesSection from "../components/SourcesSection";
 import ContributeSection from "../components/ContributeSection";
 import AboutSection from "../components/AboutSection";
@@ -44,6 +45,10 @@ export default function MainStoryPage() {
               slug={item.slug}
             />
           );
+        }
+
+        if (item.kind === "howToRead") {
+          return <HowToReadNote key={`howto-${idx}`} />;
         }
 
         if (item.kind === "interlude") {
