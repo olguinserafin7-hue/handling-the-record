@@ -30,6 +30,8 @@ export interface Subthread {
   subtitle?: string;
   threadLabel: string;
   summary: string;
+  category?: string;
+  status?: "in-preparation";
   openingImage?: string;
   openingImageCaption?: string;
   openingImageAuthor?: string;
@@ -46,6 +48,7 @@ const workOfLooking: Subthread = {
   subtitle:
     "Ten weeks inside the Altadena Historical Society — what archival research actually felt like.",
   threadLabel: "Subthread H",
+  category: "Method",
   summary:
     "Before any story could be written, the archive had to be entered, requested, handled, sorted, and — often — failed at. These are field photographs from the process itself.",
   openingImage: "/images/archive-process/img_6729.webp",
@@ -264,6 +267,7 @@ export const subthreads: Subthread[] = [
     title: "The Mountains",
     subtitle: "Water, fire, and the landscape that made Altadena possible.",
     threadLabel: "Subthread A",
+    category: "Landscape",
     summary:
       "The San Gabriel Mountains shaped every aspect of the foothill economy — its water, its fire, its agricultural possibility, and the conditions that required labor.",
     openingImage: "/images/the-mountains-mt-wilson-clouds.jpg",
@@ -322,6 +326,7 @@ export const subthreads: Subthread[] = [
     subtitle:
       "From Woodbury's imported landscape fantasy to Zane Grey's Western myth, Octavia Butler's speculative futures, and Martine Syms's later invocations of Altadena, this thread follows how the place has been repeatedly written, projected, and reimagined.",
     threadLabel: "Subthread B",
+    category: "Imagination",
     summary:
       "Altadena has repeatedly been imagined from elsewhere: through real estate fantasy, Western myth, speculative fiction, disaster futures, and Black futurity.",
     openingImage: "/images/imagined-altadenas/zane-grey-house-altadena.jpg",
@@ -439,6 +444,7 @@ export const subthreads: Subthread[] = [
     title: "Land and Its Claims",
     subtitle: "From Tongva territory to Spanish rancho to survey line to redlining.",
     threadLabel: "Subthread C",
+    category: "Power & Property",
     summary:
       "Before the seeds arrived, the land had already been surveyed, claimed, divided, and converted into property.",
     openingImage: "/images/christmas-tree-lane/ctl-daytime-mountains.jpg",
@@ -488,6 +494,7 @@ export const subthreads: Subthread[] = [
     title: "Plants That Were There First",
     subtitle: "Native ecology, Tongva plant knowledge, and what was displaced.",
     threadLabel: "Subthread D",
+    category: "Landscape",
     summary:
       "The deodar was one introduced species in a landscape being transformed from its indigenous ecology. Some of what was displaced is still recoverable.",
     openingImage: "/images/deodar-himalaya/herbarium-janaki-1999.jpg",
@@ -539,6 +546,7 @@ export const subthreads: Subthread[] = [
     title: "The Black Community and the Archive's Silence",
     subtitle: "Archival absence does not end in 1885.",
     threadLabel: "Subthread E",
+    category: "Memory & Silence",
     summary:
       "The archival silence around Chinese labor opens onto a broader problem: what official and digital archives fail to preserve about Altadena's Black community.",
     openingImage: "/images/christmas-tree-lane/ctl-spnb-c1930.jpg",
@@ -590,6 +598,7 @@ export const subthreads: Subthread[] = [
     title: "Fire, Water, and the Foothill Landscape",
     subtitle: "The same ecology that made the fire possible also shaped the survival of the deodars.",
     threadLabel: "Subthread F",
+    category: "Landscape",
     summary:
       "The same foothill ecology that made the fire possible also shaped the survival of the deodars — and the conditions that required labor in the first place.",
     openingImage: "/images/christmas-tree-lane/ctl-usc-1931.webp",
@@ -640,6 +649,7 @@ export const subthreads: Subthread[] = [
     title: "Our Experience With the Archive",
     subtitle: "Boxes, folders, finding aids, handwriting, dead ends, and partial discoveries.",
     threadLabel: "Subthread G",
+    category: "Method",
     summary:
       "The project is also about the experience of searching: boxes, folders, finding aids, handwriting, dead ends, and partial discoveries.",
     openingImage: "/images/christmas-tree-lane/ctl-usc-1953.webp",
@@ -682,5 +692,73 @@ export const subthreads: Subthread[] = [
         attribution: "Project research note",
       },
     ],
+  },
+
+  // ── In-preparation stubs (appear on Subthreads index; content forthcoming) ──
+  {
+    id: "what-lives-here",
+    slug: "what-lives-here",
+    title: "What Lives Here",
+    threadLabel: "Subthread —",
+    category: "Landscape",
+    status: "in-preparation",
+    summary:
+      "An ecological inventory of the non-human residents — birds, mammals, insects, lichens — that share the foothill ground.",
+    sections: [],
+  },
+  {
+    id: "water-and-mud",
+    slug: "water-and-mud",
+    title: "Water and Mud",
+    threadLabel: "Subthread —",
+    category: "Landscape",
+    status: "in-preparation",
+    summary:
+      "Hydrology, debris flows, and the alluvial fan that made — and periodically unmade — settlement at the base of the San Gabriels.",
+    sections: [],
+  },
+  {
+    id: "tongva-knowledge",
+    slug: "tongva-knowledge",
+    title: "Tongva Knowledge About This Landscape",
+    threadLabel: "Subthread —",
+    category: "Indigenous Knowledge",
+    status: "in-preparation",
+    summary:
+      "Place names, plant uses, and seasonal practices held by Tongva descendants — and what the colonial archive could not hold.",
+    sections: [],
+  },
+  {
+    id: "imaginaries-and-utopias",
+    slug: "imaginaries-and-utopias",
+    title: "Imaginaries and Utopias",
+    threadLabel: "Subthread —",
+    category: "Imagination",
+    status: "in-preparation",
+    summary:
+      "The visionary projections — religious, agrarian, technological — that successive generations have laid over the foothill landscape.",
+    sections: [],
+  },
+  {
+    id: "tongva-map-1962",
+    slug: "tongva-map-1962",
+    title: "The 1962 Tongva Map",
+    threadLabel: "Subthread —",
+    category: "Indigenous Knowledge",
+    status: "in-preparation",
+    summary:
+      "A single cartographic source — its making, its inheritances, and what it does and does not place in the San Gabriel foothills.",
+    sections: [],
+  },
+  {
+    id: "poppies",
+    slug: "poppies",
+    title: "Poppies",
+    threadLabel: "Subthread —",
+    category: "Landscape",
+    status: "in-preparation",
+    summary:
+      "California poppies as a native return — what blooms after fire, what the postwar landscape industry sold, and what the hills remember.",
+    sections: [],
   },
 ];

@@ -1,0 +1,83 @@
+Create a stronger Subthreads section/index without embedding all subthreads into the main homepage.
+
+GOAL:
+The homepage should stay focused and paced around the main Christmas Tree Lane / deodar story. Do not add every subthread as a homepage portal. Instead, build the Subthreads page as an organized archive/index where many subthreads can live.
+
+STRUCTURE:
+Keep only the most important subthread portals on the main page:
+- Imagined Altadenas
+- Land and Its Claims
+- The Work of Looking
+- Black Community and Archive Silence
+- Fire
+- Poppies
+
+All other subthreads should live in the Subthreads section/index and have their own pages.
+
+SUBTHREADS INDEX PAGE:
+Create or improve the Subthreads page so it lists all available threads as an elegant editorial index.
+
+Include cards or rows for:
+- Mountains
+- What Lives Here
+- Imagined Altadenas
+- Land and Its Claims
+- Water and Mud
+- Tongva Knowledge About This Landscape
+- The Plants That Were There First
+- Imaginaries and Utopias
+- The Work of Looking
+- Black Community and Archive Silence
+- 1962 Tongva Map
+- Fire
+- Poppies
+
+Each subthread listing should include:
+- title
+- short one-sentence description
+- thumbnail image if available
+- category label if useful
+- “Read thread →” link
+
+STYLE:
+Keep the same serious editorial design:
+- warm ivory background
+- serif titles
+- small uppercase labels
+- thin rules
+- muted red accents only for small labels
+- no app-like cards, no heavy shadows, no bright colors
+
+FUNCTIONALITY:
+Each subthread should have its own route/page.
+Do not duplicate long subthread text on the homepage.
+The homepage can link to selected subthreads, but the Subthreads page should hold the full collection.
+
+INCREMENTAL WORKFLOW:
+I will send subthread text and images one at a time. When I send a new subthread:
+1. create or update that subthread page
+2. add it to the Subthreads index
+3. add its thumbnail if provided
+4. do not add it to the homepage unless I explicitly ask
+5. preserve all existing subthread routing and return behavior
+
+DATA STRUCTURE:
+If possible, organize subthreads through one shared data file or array, with fields like:
+- id
+- title
+- subtitle
+- category
+- summary
+- image
+- imageCaption
+- sections
+- sources
+
+This will make it easier to add more subthreads later without redesigning the site each time.
+
+IMPORTANT:
+Do not clutter the main page.
+Do not create repeated homepage portals for every subthread.
+Do not overwrite existing completed subthreads.
+Do not break existing routes.
+Build the Subthreads page as the place where the full research constellation lives.

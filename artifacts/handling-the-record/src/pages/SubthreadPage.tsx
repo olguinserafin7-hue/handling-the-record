@@ -296,13 +296,135 @@ export default function SubthreadPage() {
               fontSize: "0.7rem",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
+              color: "#9d3b32",
               cursor: "pointer",
             }}
           >
             ← Back to Subthreads
           </span>
         </Link>
+      </div>
+    );
+  }
+
+  if (subthread.status === "in-preparation") {
+    return (
+      <div
+        style={{
+          minHeight: "100svh",
+          background: "hsl(40 30% 94%)",
+          display: "flex",
+          flexDirection: "column",
+        }}
+      >
+        <div
+          style={{
+            position: "sticky",
+            top: 0,
+            zIndex: 40,
+            height: "52px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            padding: "0 clamp(1.2rem, 5vw, 3rem)",
+            background: "rgba(245, 240, 232, 0.92)",
+            backdropFilter: "blur(10px)",
+            borderBottom: "1px solid hsl(30 10% 82%)",
+          }}
+        >
+          <a
+            href="/"
+            onClick={handleReturnToMain}
+            style={{
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
+              fontSize: "0.88rem",
+              fontStyle: "italic",
+              color: "hsl(30 10% 22%)",
+              cursor: "pointer",
+              textDecoration: "none",
+            }}
+          >
+            Handling the Record
+          </a>
+          <Link href="/subthreads">
+            <span
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.65rem",
+                letterSpacing: "0.1em",
+                textTransform: "uppercase",
+                color: "#9d3b32",
+                cursor: "pointer",
+              }}
+            >
+              ← All Subthreads
+            </span>
+          </Link>
+        </div>
+
+        <div
+          style={{
+            flex: 1,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: "clamp(3rem, 8svh, 6rem) clamp(1.5rem, 5vw, 3rem)",
+          }}
+        >
+          <div style={{ maxWidth: "560px", textAlign: "center" }}>
+            {subthread.category && (
+              <p
+                style={{
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontSize: "0.62rem",
+                  letterSpacing: "0.22em",
+                  textTransform: "uppercase",
+                  color: "#9d3b32",
+                  marginBottom: "1.2rem",
+                }}
+              >
+                {subthread.category}
+              </p>
+            )}
+            <h1
+              style={{
+                fontFamily:
+                  "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                fontSize: "clamp(2rem, 5vw, 3.6rem)",
+                fontWeight: 300,
+                lineHeight: 1.05,
+                letterSpacing: "-0.02em",
+                color: "hsl(30 10% 12%)",
+                marginBottom: "1.5rem",
+              }}
+            >
+              {subthread.title}
+            </h1>
+            <p
+              style={{
+                fontFamily: "'Cormorant Garamond', Georgia, serif",
+                fontSize: "1.1rem",
+                lineHeight: 1.75,
+                color: "hsl(30 10% 35%)",
+                marginBottom: "2.5rem",
+              }}
+            >
+              {subthread.summary}
+            </p>
+            <p
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.7rem",
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                color: "hsl(30 10% 55%)",
+                fontStyle: "italic",
+              }}
+            >
+              This subthread is in preparation.
+            </p>
+          </div>
+        </div>
       </div>
     );
   }

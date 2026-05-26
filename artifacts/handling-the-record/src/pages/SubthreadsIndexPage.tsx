@@ -1,7 +1,36 @@
 import { Link } from "wouter";
-import { subthreads } from "../data/subthreads";
+import { subthreads, type Subthread } from "../data/subthreads";
+
+const INDEX_ORDER = [
+  "the-mountains",
+  "what-lives-here",
+  "imagined-altadenas",
+  "land-and-claims",
+  "water-and-mud",
+  "tongva-knowledge",
+  "plants-that-were-there-first",
+  "imaginaries-and-utopias",
+  "the-work-of-looking",
+  "black-community-archive-silence",
+  "tongva-map-1962",
+  "fire-water-foothills",
+  "poppies",
+  "archive-process",
+];
+
+function orderedSubthreads(): Subthread[] {
+  const bySlug = new Map(subthreads.map((s) => [s.slug, s]));
+  const ordered = INDEX_ORDER.map((slug) => bySlug.get(slug)).filter(
+    (s): s is Subthread => Boolean(s),
+  );
+  // Append any subthreads not explicitly listed in INDEX_ORDER, so nothing is hidden.
+  const trailing = subthreads.filter((s) => !INDEX_ORDER.includes(s.slug));
+  return [...ordered, ...trailing];
+}
 
 export default function SubthreadsIndexPage() {
+  const items = orderedSubthreads();
+
   return (
     <div style={{ minHeight: "100svh", background: "hsl(40 30% 94%)" }}>
       {/* Mini header */}
@@ -40,7 +69,7 @@ export default function SubthreadsIndexPage() {
               fontSize: "0.65rem",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
+              color: "#9d3b32",
               cursor: "pointer",
             }}
           >
@@ -65,7 +94,7 @@ export default function SubthreadsIndexPage() {
             fontSize: "0.62rem",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
+            color: "#9d3b32",
             marginBottom: "1.2rem",
           }}
         >
@@ -82,7 +111,7 @@ export default function SubthreadsIndexPage() {
             marginBottom: "1.5rem",
           }}
         >
-          Pull the Threads
+          The Subthreads
         </h1>
         <p
           style={{
@@ -94,8 +123,8 @@ export default function SubthreadsIndexPage() {
           }}
         >
           The main thread carries the central argument. These subthreads pull
-          deeper — land, imagination, silence, fire, ecology, and what it feels
-          like to search an archive.
+          deeper — land, water, fire, indigenous knowledge, imagination,
+          silence, and the work of looking itself. Each can be read on its own.
         </p>
       </div>
 
@@ -107,47 +136,63 @@ export default function SubthreadsIndexPage() {
           padding: "0 clamp(1.5rem, 5vw, 3rem)",
         }}
       >
-        {subthreads.map((subthread, i) => (
-          <Link key={subthread.id} href={`/subthreads/${subthread.slug}`}>
+        {items.map((subthread, i) => {
+          const isInPrep = subthread.status === "in-preparation";
+
+          const rowInner = (
             <div
               style={{
                 display: "flex",
                 gap: "clamp(1.5rem, 4vw, 3rem)",
                 borderBottom: "1px solid hsl(30 10% 82%)",
                 padding: "clamp(2rem, 4svh, 3rem) 0",
-                cursor: "pointer",
+                cursor: isInPrep ? "default" : "pointer",
                 alignItems: "flex-start",
+                opacity: isInPrep ? 0.62 : 1,
               }}
             >
               {/* Thumbnail */}
-              {subthread.openingImage && (
+              {subthread.portalImage ? (
                 <div
                   style={{
                     flexShrink: 0,
                     width: "clamp(80px, 14vw, 140px)",
                     aspectRatio: "3/4",
-                    backgroundImage: `url('${subthread.openingImage}')`,
+                    backgroundImage: `url('${subthread.portalImage}')`,
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                     filter: "grayscale(15%)",
+                  }}
+                />
+              ) : (
+                <div
+                  style={{
+                    flexShrink: 0,
+                    width: "clamp(80px, 14vw, 140px)",
+                    aspectRatio: "3/4",
+                    background:
+                      "repeating-linear-gradient(45deg, hsl(40 25% 88%), hsl(40 25% 88%) 4px, hsl(40 30% 92%) 4px, hsl(40 30% 92%) 8px)",
+                    border: "1px solid hsl(30 10% 82%)",
                   }}
                 />
               )}
 
               {/* Text */}
               <div style={{ flex: 1 }}>
-                <p
-                  style={{
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.58rem",
-                    letterSpacing: "0.22em",
-                    textTransform: "uppercase",
-                    color: "hsl(0 55% 42%)",
-                    marginBottom: "0.5rem",
-                  }}
-                >
-                  {subthread.threadLabel}
-                </p>
+                {subthread.category && (
+                  <p
+                    style={{
+                      fontFamily: "'IBM Plex Sans', sans-serif",
+                      fontSize: "0.58rem",
+                      letterSpacing: "0.22em",
+                      textTransform: "uppercase",
+                      color: "#9d3b32",
+                      marginBottom: "0.5rem",
+                    }}
+                  >
+                    {subthread.category}
+                  </p>
+                )}
                 <h2
                   style={{
                     fontFamily:
@@ -193,11 +238,12 @@ export default function SubthreadsIndexPage() {
                     fontSize: "0.6rem",
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
-                    color: "hsl(30 10% 55%)",
+                    color: isInPrep ? "hsl(30 10% 60%)" : "hsl(30 10% 40%)",
                     marginTop: "1.2rem",
+                    fontStyle: isInPrep ? "italic" : "normal",
                   }}
                 >
-                  Enter subthread →
+                  {isInPrep ? "In preparation" : "Read thread →"}
                 </p>
               </div>
 
@@ -216,8 +262,18 @@ export default function SubthreadsIndexPage() {
                 {String(i + 1).padStart(2, "0")}
               </p>
             </div>
-          </Link>
-        ))}
+          );
+
+          if (isInPrep) {
+            return <div key={subthread.id}>{rowInner}</div>;
+          }
+
+          return (
+            <Link key={subthread.id} href={`/subthreads/${subthread.slug}`}>
+              {rowInner}
+            </Link>
+          );
+        })}
       </div>
 
       <div style={{ height: "clamp(3rem, 6svh, 5rem)" }} />
