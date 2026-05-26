@@ -1,0 +1,173 @@
+Update the website content using the revised scrollytelling script I am pasting below.
+
+IMPORTANT:
+Do not redesign the whole website.
+Do not break the existing scrolling, subthread pages, return-to-main-thread behavior, typography, or image assignments.
+Use the updated text as source material and carefully merge it into the current site.
+
+PROJECT TITLE:
+Handling the Record
+
+CORE STRUCTURE TO PRESERVE:
+The main page should remain the main Christmas Tree Lane / deodar cedar thread.
+Subthreads should remain separate “Pull This Thread” paths with their own pages.
+When users enter a subthread and return, they should return to the same place in the main thread.
+
+MAIN THREAD:
+Keep the main thread focused on the botanical itinerary / Christmas Tree Lane story:
+
+1. Ten Weeks of Archives
+2. A Street We Did Not Know
+3. Wood of the Gods
+4. A Vision to Transpose
+5. The Seeds Arrive
+6. The Labor the Archive Failed to Hold
+7. A Driveway to Nowhere
+8. What the Archive Keeps
+9. A Nearby Trace
+10. The Closest Traces
+11. The Trees Remain
+12. The Archive Is Unfinished
+
+Update the body text in each section with the revised wording from the pasted script.
+
+SUBTHREADS TO UPDATE OR ADD:
+Use the revised script to update/add these subthreads:
+
+- Mountains
+- What Lives Here
+- Imagined Altadenas / Grey and Butler
+- Land and Its Claims: From Territory to Subdivision
+- Water and Mud
+- Tongva Knowledge About This Landscape
+- The Plants That Were There First
+- Imaginaries and Utopias
+- Racial Geography / Redlining
+- 1962 Tongva Map
+- Fire
+- Poppies
+- The Work of Looking / Archive Process
+
+Do not display all of these inside the main thread. Use them as subthread portals or subthread pages.
+
+SUBTHREAD RULE:
+Subthreads should appear in the main thread only as brief “PULL THIS THREAD” modules with:
+- title
+- one-sentence summary
+- image
+- Enter Subthread link
+- Continue Main Thread cue
+
+The longer text should live on the subthread page.
+
+UPDATED SUBTHREAD PLACEMENT:
+Place subthread portals near the main sections where they belong:
+
+After “Wood of the Gods”:
+- Mountains
+- What Lives Here
+
+After “A Vision to Transpose”:
+- Imagined Altadenas / Grey and Butler
+
+After “The Seeds Arrive”:
+- Land and Its Claims
+- Water and Mud
+- Tongva Knowledge About This Landscape
+
+After “The Labor the Archive Failed to Hold”:
+- The Plants That Were There First
+
+After “A Driveway to Nowhere”:
+- Imaginaries and Utopias
+
+After “What the Archive Keeps”:
+- Racial Geography / Redlining
+- The Work of Looking
+
+After “A Nearby Trace”:
+- 1962 Tongva Map
+
+After “The Trees Remain”:
+- Fire
+- Poppies
+
+CONTENT CLEANUP:
+Do not show drafting notes publicly.
+
+Remove or hide phrases such as:
+- “possible entry point”
+- “proposition?”
+- “lol”
+- “I’m looking for this photo”
+- “how to add links”
+- “folder from”
+- “Question: do we add the link”
+- color key instructions
+- internal instructions to Serafin
+
+Convert those into TODO comments in the code only if needed.
+
+ARCHIVE CITATION FORMAT:
+Use this standardized format for archive captions and source entries:
+
+Author/Photographer — Title / Description — Date — Collection — Institution
+
+If date is unknown, use:
+[s.d.]
+
+If source is external rather than an archive item, label it:
+EXTERNAL LINK
+
+Do not invent missing source details. If a source is unclear, mark it as:
+source pending
+
+SOURCE INDEX:
+Update the final Sources / Archive Index using the revised “Where We Searched” list.
+
+Organize it into:
+- Local
+- Regional
+- National and International
+
+INTERACTIVE / GUIDED READER CONTENT:
+Integrate the “Your Turn: What Story Do You Want to Tell?” and “A Note on Visiting Archives” material into the site more centrally.
+
+Do not leave it only as a giant appendix.
+
+Use these as reader prompts:
+- Start Somewhere Small
+- What place, object, name, or story in your own community would you want to follow?
+- What does this archive make easy to find?
+- What does it make difficult to find?
+- What happens when nothing appears?
+
+Move the practical archive-visiting guide into the “The Work of Looking” subthread and the final invitation section.
+
+STYLE:
+Keep the current serious editorial style:
+- warm ivory background
+- black / charcoal text
+- high-contrast serif typography for narrative
+- sans-serif for labels, nav, metadata, captions
+- muted red only for small labels like PULL THIS THREAD
+- no bright draft-like red body text
+- no messy bullet dump on public pages
+
+SCROLLING:
+Preserve the current scrollytelling behavior:
+- main page scrolls vertically
+- selected subthread previews can move horizontally
+- subthread pages scroll normally
+- no forced slideshow behavior
+- no broken return behavior
+
+IMAGES:
+Use the images already uploaded in the Replit project where available.
+Do not replace carefully assigned main thread images unless the updated script clearly calls for it.
+Archive-process photos should mostly stay in “The Work of Looking,” not clutter main thread title images.
+
+GOAL:
+The revised site should feel like a curated, polished version of the updated group script: main deodar thread first, subthreads as optional pulled threads, archival gaps clearly marked, and public participation invited at the end.
+
+Now I will paste the revised source document below. Parse it carefully and update the existing website content.

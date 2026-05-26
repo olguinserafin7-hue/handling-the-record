@@ -1,0 +1,479 @@
+OUR SCROLLYTELLING
+
+Yes, the actual word is scrollytelling (lol?), this website explains it but, most importantly, shows great examples: https://shorthand.com/the-craft/scrollytelling-examples/index.html 
+Also: 
+https://www.theguardian.com/world/interactive/2013/may/26/firestorm-bushfire-dunalley-holmes-family 
+https://www.wsj.com/us-news/eaton-fire-altadena-emergency-failures-0465e009 
+https://www.cam.ac.uk/stories/burning-questions 
+
+Or: https://uclabruin.maps.arcgis.com/home/index.html and https://storymaps.arcgis.com/stories/d16582ad3b4b41cfabebe817dbb8d51d 
+
+(Hugo:) My proposition for the document to use for the scrollytelling:
+That’s the document I worked on last weekend and that I rearranged, I added where some of our sub-threads could insert themselves, but these are just suggestions. I don’t think we need to use all the things there we have, and I thought that sub-threads could also be inserted here and there, not necessarily as one big sub-thread. Feel absolutely free to edit, modify, rearrange as you see fit! 
+HOW TO USE THIS DOCUMENT
+This document is the working script for our scrollytelling project. It contains the complete main thread (the deodar cedar story) and propositions of insert points where sub-threads attach. I created a guideline so that it could be as clear as possible for Serafin
+COLOR KEY
+Each contributor has a color. When you add text, intend it so we can clearly see the main thread from the sub-thread, and change your font color to your color so Serafin can identify the main thread and the sub-threads.
+ 
+BLACK (thread 2) The Botanical Itinerary : the main thread on the Christmas Tree Lane
+GREEN (thread 1) The Land and Its Claims (Evan)
+BLUE (thread 3) Fire, Water, and the Non-Human Landscape (Hugo)
+PURPLE (thread 4) The Black Community and the Archive's Silence (Sarahy)
+ORANGE (thread 5) Imagined Altadenas (Isabel)
+RED Positionality, experience with the archive, etc. (Everyone)
+PINK Guided experience / interaction with reader
+ARCHIVES, DOCUMENTS, GAPS
+When adding documents from the archive folders, list each of them on its own line like so (this is the standardized convention I found): 
+ARCHIVE: Author/Photographer (if known) — Title / Description — Date, if unknown: [s.d.]  — Collection — Institution 
+It should be linked to the actual document in the Drive folder so that Serafin does not have to look for them himself. Question: do we add the link from the institution website itself?
+Also, let’s mention the gaps and ghosts; what was not found.
+OUTLINE OF OUR SCROLLYTELLING STORY
+INTRO: Ten Weeks of Archives
+INTRO
+
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+
+Evan Eshel, Isabel Filson, Hugo Fortin, Serafin Olguin, and Sarahy Torres
+ENTRY: Christmas Tree Lane: A Street We Did Not Know
+
+Copy of Atadena's Christmas Tree Lante - SPNB Collection.jpg[OPENING IMAGE]
+
+SERAFIN’S NOTE : [how did you come across Christmas Tree Lane? What made it seem important before you knew why ? Have you seen them? After or Before the Fire?]
+ 
+Serafin brought up Christmas Tree Lane in our first session. Few of us had heard of it before; a street in Altadena lined with deodar cedars, the oldest large-scale outdoor Christmas lighting tradition in the world, a neighborhood landmark that had been drawing visitors every December for over a century. After the Eaton Fire of January 2025, the trees had survived.
+Chris Pizzello — Christmas Tree Lane Post Fire — 2025 — Associated Press.
+
+Nobody exactly knew why. That small, stubborn fact was the beginning of our research.
+ 
+ARCHIVES:
+Christmas Tree Lane, Altadena — 1928 — Security Pacific National Bank Collection — Los Angeles Public Library.
+Santa Rosa Avenue, Altadena, California — [s.d] — Pasadena Public Library.
+Christmas Tree Lane in 1960 — The Herald-Examiner Collection — Los Angeles Public Library.
+Altadena Christmas Tree Lane — 1953 — University of Southern California Special Collections.
+Herman J Schultheis — Driving at twilight on Christmas Tree Lane — c 1938 — Herman J Schultheis Collection — Los Angeles Public Library.
+2. MAIN THREAD: A Tree From The Himalaya
+We started where anyone would: what are these trees? Cedrus deodara. The name is Sanskrit: deva-daru, wood of the gods. European botanists arrived in the Himalayas in the 18th century and found a tree already named, already sacred, already known. They gave it a Latin name and preserved the original word—and all its poetry. The name has carried its origin ever since, across every botanical illustration, every dictionary entry, every Christmas card from Santa Rosa Avenue.
+ 
+ARCHIVES:
+Janaki Hammal — Cedrus deodara — 1999 — The Janaki Ammal Herbarium — Botanical Research Laboratory Jammu & Kashmir.
+Eleanor Burton — Cedrus deodara — 1994 — Museum of New Zealand.
+Cedrus deodara — specimen photograph — Takano A., Horiuchi Y., Fujimoto Y., Aoki K., Mitsuhashi H., Takahashi A. — “Simple but long-lasting: A specimen imaging method applicable for small- and medium-sized herbaria” — PhytoKeys 118: 1–14 — 2019
+Cedrus deodara bark — Dipartimento di Scienze della Vita, Università di Trieste Andrea Moro Comune di Roma, Orto Botanico dell'Università di Roma, Lazio, Italia.
+
+→ HUGO’S SUBTHREAD “MOUNTAINS”: Before asking how a Himalayan tree arrived on a California street, it is worth noting what was already there. There is a photograph in our archive of Altadena taken from Mount Wilson—the town has disappeared under a layer of clouds, and the caption says simply: “Silver Lining.” The mountains were there before the Tongva settled, before the Spanish rancho, before the subdivision, before the deodars. They have been places to hide, to find shelter, to come back to. John Muir came to the San Gabriel Mountains in the late nineteenth century and wrote about them with the attention of someone who understood that certain landscapes require patience before they reveal themselves. They rise from around a thousand feet to over ten thousand within a few horizontal miles. Altadena has always been at their foot—sheltered and exposed at once.
+ 
+ARCHIVES:
+ View above the clouds from the top of Mount Wilson in Altadena — [s.d.] — University of Southern California Digital Library.
+Mountain peaks with eroded soil, Altadena — [s.d.] — University of Southern California Digital Library.
+Mountain peaks surrounding a lake, Altadena — [s.d.] — University of Southern California Digital Library.
+John Muir — The Mountains of California — 1894 — Project Gutenberg.
+EXTERNAL LINK: Daniel Medina — Monuments of Eternity: The San Gabriels in the Cultural Imagination — 2014 — PBS SoCal.
+Folder from the Altadena Historical Society — 2026.
+
+The deodar grows between 5,000 and 10,000 feet in the western Himalayas—in what is now northern India, Pakistan, and Afghanistan. It is the national tree of Pakistan. Hindu temples were built from its timber. Its resin is still used in Ayurvedic medicine. British botanists brought it to England in 1822, and from there it traveled through the empire’s botanical networks to gardens, parks, and estates across the world. How it eventually arrived on a street in Altadena, California, is a longer story.
+
+ARCHIVES:
+The deodar in ayurvedic medicine: Easy Ayurveda Hospital
+F. E. Olmstead — Cedrus deodara, India Dehradun — 1896 — USDA Forest Service.
+Frederick William Alexander de Fabeck — Botanical illustration of deodar trees in the Himalaya — 1864 — Bengal Rare Books Society of India.
+Eleanora Prinsep — Watercolour of the cone of Cedrus deodara — c 1862 — Cleghorn Collection — Royal Botanical Garden Edinburgh. 
+
+→ HUGO’S SUBTHREAD “WHAT LIVES HERE” The mountains were not empty. The canyons, the streambeds, the oak forests at the foot of the slopes were full of creatures whose presence in the archive appears only when a human happened to encounter them—which means the record is almost entirely about the humans, and only incidentally about what they found.
+
+In our archive there is a photograph of a hummingbird taken in Altadena in 1934. Someone went to considerable trouble. The image is improbable and very beautiful. The bird had been here long before the photograph, and will continue to be here after the archive stops.
+
+There is also a photograph of a California newt (Taricha torosa) in the Arroyo Sec—a slow-moving amphibian that returns to the same streams every year to reproduce, sometimes traveling considerable distances to find them. Its presence indicates clear water, intact vegetation. The newt has been making this journey since long before Altadena existed. It does not know about the subdivision. It has its own record of where it is from.
+
+The acorn woodpecker (Melanerpes formicivorus) stores thousands of acorns in granary trees that the whole community defends and tends across generations. An animal that archives—though not for us. These creatures carry knowledge of this landscape that no document holds: the reliable streams, the productive slopes, the corridors that remain passable after fire. They knew this place before the deodars arrived, and they know it still.
+
+ARCHIVES:
+John Larner — Hummingbird, Black-chinned- Female Costa (?), Altadena, California — 1934 — U.S. National Park Service.
+Margaret Gallagher — California newt, Arroyo Seco — 2019 — The Claremont Colleges Library, Special Collections.
+Su Li — Acorn Woodpecker — Macaulay Library, Cornell Lab of Ornithology, Cornell University.
+EXTERNAL LINK: Luke Seitz — Acorn Woodpecker sound, Arizona — 2025 — Macaulay Library, Cornell Lab of Ornithology, Cornell University.
+EXTERNAL LINK: Animals of Eaton Canyon, Eaton Canyon Nature Center Associates.
+EXTERNAL LINK: Bird Species of Eaton Canyon, Eaton Canyon Nature Center Associates.
+3. MAIN THREAD: An Imagined Landscape From Italy
+Sometime in the early 1880s, a California real estate developer named John P. Woodbury traveled to Italy and encountered deodar cedars in a park. The exact location is not recorded in any archive—one of the small ghosts of this story. What we know is that the oldest deodars still standing in Italy grow in the Parco di Pratolino, near Florence, and at Villa Mattioli in Lesmo, Lombardy. We have photographs of both, but are they the ones Woodbury saw?
+ 
+What fascinated us was the fact that facing those trees from the Himalayas, transplanted into an Italian garden, Woodbury saw something else: a California boulevard, a grand driveway, a mansion at the end of it. He wrote to his brother Frederick. He had a vision to transpose.
+ 
+ARCHIVES:
+Cedrus deodara in the park of Villa Mattioli, Lesmo, Lombardy, Italy, photographed by Saro Sciuto, 2014. Image taken from Monumental Trees.
+Cedrus deodara in Parco Mediceo di Pratolino, Florence, Italy, taken from the Parco Mediceo di Pratolino Facebook Page.
+ 
+ISABEL’S SUB-THREAD on GREY AND BUTLER: This gesture—imagining an elsewhere onto a landscape already inhabited—runs through Altandena’s history.
+
+In 1907, novelist Zane Grey moved to a Mediterranean Revival-style home a few streets away from Christmas Tree Lane. Grey is known for popularizing the Western genre through his novels that mythologized the American frontier. He will go on to write many of his most popular novels while living in Altadena, crafting imaginaries of individuals changed by the West’s lawlessness and challenging conditions. He paints this landscape with unsettled land, battles of good-versus-evil, individualistic cowboys, and stereotyped Indigenous peoples. 
+
+ARCHIVES: 
+Zane Grey, a silent film actor and author of westerns — 1925 — Public Domain, Wikipedia.
+Photograph of Zane and Lina Elise Grey with their children Romer, Betty Zane, and Loren Grey outside the Altadena house — c 1920 — Claire Wilhelm collection on Zane Grey, Brigham Young University. 
+Home of Zane Grey at 280 East Mariposa Street, Altadena, CA — 1925 — University of Southern California Digital Collections.
+The border legion by Zane Grey Magazine abridgement. Appeared in Zane Grey’s Western Magazine — March 1948 — Autry Museum of the American West Digital Library.
+Photograph of Roy Stewart from Zane Grey Pictures’ RIDERS OF THE DAWN (1920), starring Roy Stewart, Claire Adams, Marc Robbins, Joseph J. Dowling, and Robert McKim; directed by Jack Conway — The Autry Museum of American West Digital Library.
+
+Grey was born in Ohio, and later lived in Pennsylvania before moving to California. He is often quoted as having written that “In Altadena, I have found those qualities that make life worth living.” 
+
+My search for the exact source of this quote led to a 2005 biography: Zane Grey: His Life, His Adventures, His Women by Thomas H. Pauly. Pauly’s research unearthed unpublished materials, including Grey’s journal entries and letters. These were collected, held, and, eventually, shared with Pauly, often by relatives of individuals featured in the biography, including Zane Grey. 
+
+Pauly expands upon the myth of Zane Grey himself, writing an updated and in-depth biography of the novelist, including a focus on his mental health, the previously unexplored details of his open marriage, and, interestingly, his fishing records. 
+
+ 
+(Pauley, ix)
+
+Zane Grey’s writings turn to the recent past to build mythologies and imagine the West as a vehicle for transformation. Altadena was also home to legendary author Octavia Butler, whose imaginaries emerged as a science and speculative fiction work, exploring race, gender, and Black futurities. In 1995, Butler was the first science fiction writer to receive a MacArthur "Genius" Fellowship.
+
+She bought a home in Altadena, for herself and her mother, who worked incredibly hard raising and supporting Butler. 
+
+Butler’s 1993 novel, Parable of the Sower, is set in a dystopian 2020s California that has been devastated by climate change. The novel begins in Robledo, a fictional version of Altadena. Butler wrote most of the book while she lived in Altadena, and the scenery is incredibly grounded in California’s network of highways and coastal landscapes as the characters trek from LA county to Northern California. 
+
+ISABEL’S NOTE: In a way, Parable was our start of this project. Before the academic quarter began, our cohort read this book. We grounded our study of care, space, and disaster in this incredibly pertinent tale of community, power, information, and strength.
+
+ARCHIVES: 
+Octavia Butler’s Parable of the Sower cover — 1993.
+Octavia Butler’s Mind of my Mind cover — 1977.
+Octavia Butler’s Kindred cover — 1979.
+
+Butler left her papers to The Huntington, an expansive library, museum, garden, and archive in nearby Pasadena. These include unpublished manuscripts, notecards, pictures, essays, and more materials. Spending time with these materials is a revealing and surreal experience. Seeing Butler’s handwritten edits is incredibly special. 
+
+ARCHIVES: Box 20: Manuscripts by Octavia E. Butler - Bloodchild: short story: draft - Bound     
+Octavia E. Butler at the Central Library in 1995. Photographer unknown. Estate of Octavia E. Butler. (I’m looking for this photo in our archives - i know it’s somewhere - i will link ASAP)                                                                                                                                                                               
+
+Butler’s science fiction influence can be traced in later works on disaster, community, and the environment, including Solitude, by Martine Syms – also from Altadena. Syms’ 2015 work ends with her protagonist, Junie, reading aloud to a group of community members, starting with a nod to Altadena’s  “qualities that make life worth living.”
+
+
+POSSIBLE GUIDED EXPERIENCE: Take the time to read the online publication, Solitude. What threads here bring you back to Butler’s work? What futurities does Syms work with? (can we link to the whole website for this publication? ​​https://canopycanopycanopy.com/contents/solitude
+or we can have screenshots of the text https://drive.google.com/drive/folders/1ZwCQpsCCojslmW7h1RVjCRisySoXpsyC
+screenshots in the folder, titles:
+“It’s a sensual city”
+“the gaps looks like her
+Copy of zane grey quoted	
+4. MAIN THREAD: The Seeds, 1883
+John Woodbury wrote to the United States Department of Agriculture in Washington D.C. The USDA confirmed the trees would grow in the San Gabriel foothills and supplied the seeds. The colonial seed network ran through the federal government: the American state became the botanical intermediary between the Himalayas and Altadena. In 1883, Frederick germinated the seeds in cold frames at his house on Madison Avenue. Two years later, the seedlings were ready.
+ 
+ARCHIVES:
+Steve Hurst — Cedrus deodara seeds — ARS Systematic Botany and Mycology Laboratory — United States Department of Agriculture Forest Service.
+W. D. Brush — Cedrus deodara branch and needles, Virginia — United States Department of Agriculture Forest Service.
+Frederick Woodbury’s House photograph of exterior looking northeast – c 1883.
+EXTERNAL LINK: The Altadena Seed Library.
+ 
+→ EVAN’S SUB-THREAD “The Land and Its Claims : From Territory to Subdivision”: Before the seeds were ordered, the land had already been claimed. The seeds John Woodbury ordered from the USDA traveled through a federal network designed to facilitate something very specific: the transfer of land from Indigenous and Mexican claimants to American settlers. The Homestead Acts, the land surveys, the USDA's own seed programs, these were instruments of what historians call settler colonialism, the project not merely of conquering a territory but of transforming it into private property, farm by farm, tract by tract.
+
+The mechanism in Altadena’s case was a survey line drawn immediately after California was admitted to the United States as a spoil of the Mexican-American War in 1848. Under the Land Ordinance of 1785, land outside existing states had to be surveyed and recorded before it could be opened for sale or settlement. The survey divided the old Rancho San Pasqual — itself a Spanish land grant imposed over Tongva territory — into a grid of square-mile sections. Lake Avenue, which would become one of the most racially significant streets in Altadena's twentieth century, began its life as a pencil line on a surveyor's map.
+
+The land that became Altadena changed hands multiple times in the decades between the Mexican-American War and the Woodbury purchase. Benjamin Wilson. John Griffin. Benjamin Eaton — who developed water infrastructure from the Arroyo Seco and Eaton Canyon, the act that would eventually lend his name to the fire of January 2025. Each transaction was a legal document, a deed, a title transfer in the language of American property law. None of them acknowledged that the land had its own prior claimants, or that those claimants had managed it continuously for thousands of years.
+
+To sustain these massive exotic trees—native to the well-watered slopes of the Himalayas, accustomed to snowmelt and monsoon—the Woodbury brothers needed irrigation. The San Gabriel foothills receive less than twenty inches of rain a year, most of it between November and March. The summers are long and dry. Without channeled water, the seedlings would not have survived their first California summer. The deodars standing on Santa Rosa Avenue today are also, in part, a story of water management, of the infrastructure that made the alluvial fan habitable, and plantable, and sellable.
+
+→ HUGO’S SUBTHREAD “WATER AND MUD”: Water in the San Gabriel foothills is not a backdrop. It is a force, one that the landscape produces abundantly in winter and withholds almost entirely in summer, one that the mountains release all at once when fire has stripped the slopes of the vegetation that would otherwise slow it down.
+
+Benjamin Eaton arrived in the 1860s and was the first to channel the streams of Eaton Canyon, Millard Canyon, and the Arroyo Seco, cutting them from their natural courses to make the alluvial fan farmable, to supply the ranches that would precede the subdivision. The water made the land legible to capital. Without Eaton's infrastructure, the Woodbury brothers could not have sustained their seedlings through the first dry season. Without the irrigation channels, there would be no Christmas Tree Lane. Altadena is also a story of water.
+
+ 	ARCHIVES:
+View of people sitting on boulders next to a creek among oak trees in Eaton Canyon — 1880-1900 — Huntington Digital Library.
+Harry Vroman — Photograph of Switzer Falls in Bear Canyon, near Altadena, California — 1911-1914 — Autry Museum of the American West’s Collections Online.
+Ribbon Rock Falls, Rubio Canyon — [s.d.] — Seaver Center for Western History Research, Los Angeles County Museum of Natural History.
+EXTERNAL LINK: Daniel Medina — The Other River That Defined L.A.: The San Gabriel River in the 20th century — 2014 — PBS SoCal.
+ 
+But water in these mountains is not only a resource to be channeled. It is also a consequence, of fire, of stripped slopes, of a watershed that has been altered by a century of land use decisions. Fire and water in the San Gabriel foothills do not work separately. When fire scars the watershed and strips the slopes of vegetation, the first heavy rain sends everything downhill at once. In January 1934, following the Brown Mountain fire, a wall of debris moved through La Crescenta and Montrose; twenty feet high, indifferent to property lines. The debris basins built afterward are still above Altadena. In the photographs from the 1930s and 1940s in our archive, they appear functional and unglamorous: wide concrete mouths open to the slope, waiting for what comes down.
+ 
+ARCHIVES:
+ Lincoln debris basin, Altadena — 1936 — University of California, Los Angeles Special Collections.
+Altadena Project No. 9625 — 1975 — Los Angeles County Digital Collections.
+Harold A. Parker — Devil’s Gate Dam, La Cañada, Altadena and Pasadena — photographer Pasadena Digital History.
+Fire survey, Eaton Wash Dam — 1954 — University of Southern California Digital Library.
+"Altadena has good supply of water but users are urged not to waste it, state company officers" — 1929 — Pasadena Digital History.
+Storm damage, cave-in menace, Altadena — 1958 — University of Southern California Digital Library.
+Storm damage, cave-in menace, Altadena — 1958 — University of Southern California Digital Library.
+“Water service not a given” — 2007 — Pasadena Digital History.
+
+→ HUGO’S SUB-THREAD “TONGVA KNOWLEDGE ABOUT THIS LANDSCAPE”: The land Benjamin Eaton channeled in the 1860s was not a blank slate waiting for infrastructure. It had been managed, for thousands of years, by people who understood it in ways no irrigation canal could replicate.
+
+The Tongva inhabited the San Gabriel foothills for thousands of years before the first Spanish expedition arrived in 1769. They did not simply live here — they managed the landscape actively, burning specific slopes in specific seasons to maintain the plant communities that provided food, fiber, and medicine. This practice kept the landscape in a state of productive diversity. The San Gabriel Mountains had an indigenous dawn long before anyone thought to name them.
+
+That knowledge is oral. It was transmitted as repertoire—body to body, season to season—and it survives now in fragments of field notes taken in the early twentieth century by J.P. Harrington, a linguist who recorded what the last fluent Tongva speakers remembered. Six thousand pages, held at the Smithsonian Institution in Washington D.C., two thousand seven hundred miles from the land they document. We have not been able to consult them. They may hold more than we know.
+
+ARCHIVES:
+John Peabody Harrington — Page of his field note on the Gabrielino People — 1914-1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+John Peabody Harrington — Page of his field note on the Gabrielino People — 1914-1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+John Peabody Harrington — Page of his field note on the Gabrielino People — 1914-1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+EXTERNAL LINK: John Peabody Harrington Papers: Gabrielino — 1914-1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+Gabrielino-Tongva Basket — before 1900 — Southwest Museum of the American Indian Collection, Autry Museum of the American West.
+EXTERNAL LINK: Daniel Medina — The Indigenous Dawn of the San Gabriel Mountains — 2013 — PBS SoCal.
+EXTERNAL LINK: Chris Clarke — Untold History: The Survival of California’s Indians — 2016 — PBS SoCal.
+EXTERNAL LINK: Anderson, M.K., Keeley, J.E. (2018). Native Peoples’ Relationship to the California Chaparral. In: Underwood, E., Safford, H., Molinari, N., Keeley, J. (eds) Valuing Chaparral. Springer Series on Environmental Management. Springer, Cham 
+5. MAIN THREAD: The Planting, 1885
+In 1885, the seedlings were planted along what was meant to be a grand driveway on Santa Rosa Avenue; they were carefully arranged into a striking, formal grid. 
+ARCHIVES:
+Charles Pierce — Santa Rosa Avenue in Altadena, also known as Christmas Tree Lane, California — [s.d.] — University of Southern California Special Collections.
+Color Postcard of Christmas Tree Lane, Altadena — [s.d.] — Security Pacific National Bank Collection — Los Angeles Public Library.
+
+→ HUGO’S SUBTHREAD “THE PLANTS THAT WERE THERE FIRST”: European botanists began classifying the chaparral of the San Gabriel Mountains in the 1850s. Among them was Charles Christopher Parry, whose name persists in several plants he collected in these canyons: Delphinium parryi, Parry’s larkspur, still growing in the same places where he gathered specimens nearly two centuries ago. The University and Jepson Herbaria hold pressed specimens collected specifically at Altadena—small, labeled objects, each one proof that a specific plant grew in a specific place at a specific moment, gathered by a specific hand.
+ 
+The manzanita (Arctostaphylos glandulosa) stores energy in a woody root burl underground. The above-ground shrub can burn entirely and the plant will resprout. The canyon dudleya (Dudleya cymosa) grows from rock faces and cliff edges, holding water in its leaves through the long dry summers. It is found in the San Gabriel Mountains and almost nowhere else. The paintbrush (Castilleja applegatei) is semi-parasitic, drawing nutrients from the roots of neighboring plants—an organism that cannot exist without the others. These are not decorative plants. They have been here far longer than the archive.
+ 
+ARCHIVES:
+ Frank W Peirson — Delphinium parryi, Rubio Canyon, Altadena — 1918 — University of California, Berkeley and Jepson Herbaria Specimen Portal.
+Frank W Peirson — Arctostaphylos glandulosa, Altadena — 1918 — University of California, Berkeley and Jepson Herbaria Specimen Portal.
+Frank W Peirson — Delphinium cardinale, Rubio Canyon, Altadena — 1918 — University of California, Berkeley and Jepson Herbaria Specimen Portal.
+Dean W. Taylor — Dudleya cymosa, Milard Canyon, Altadena — 2003 — University of California, Berkeley and Jepson Herbaria Specimen Portal.
+Charles C. Parry — Page of the field notebook no. 2: botany & geology, California — 1849-1850 — Charles Christopher Parry Collection, Iowa State University Library.
+EXTERNAL LINK: Charles Christopher Parry Collection, Iowa State University Library.
+EXTERNAL LINK: Plants of Eaton Canyon, Eaton Canyon Nature Center Associates.
+The ranch foreman was Thomas Hoag. The laborers were described, in one passing document, as being “of Chinese and Spanish descent.” That is all the official record offers. We searched for the Spanish workers and found nothing—not a name, not a wage record, not a mention beyond that single phrase. The Chinese workers we followed further, and what we found is the subject of the sections that follow.
+Every year since, when the Christmas lights were turned on along Santa Rosa Avenue, Thomas Hoag was invited back to throw the switch, he was “the man who planted the Mile of Christmas trees”. But we found no photograph, no record of the people who actually planted them. 
+ARCHIVES:
+Thomas Hoag, who planted the Mile of Christmas trees — [s.d.] — Pasadena Public Library.
+Herman Schultheis — Star on Christmas Tree Lane in Altadena — 1938 — University of Southern California Special Collections.
+MAIN THREAD: The Mansion That Was Never Built
+The driveway was meant to lead somewhere. John Woodbury had planned a mansion at the head of Santa Rosa Avenue. In 1887, the Southern California land boom collapsed. The mansion was never built. The driveway became a street. The street became a neighborhood. The neighborhood was subdivided, marketed, and built up around the trees that had been planted for a house that never existed. The most precise ruin in this entire landscape is a building that left no physical trace at all.
+ARCHIVES:
+Santa Rosa Avenue Altadena — [s.d.] — Security Pacific National Bank Collection — Los Angeles Public Library.
+Altadena's Christmas Tree Lane — c 1930 — Security Pacific National Bank Collection — Los Angeles Public Library.
+East Woodbury Road and North Madison Avenue, Altadena, CA — 1932 — University of Southern California Special Collections.
+ 
+→ EVAN’S SUB-THREAD (continued): land subdivision, real estate development, the land auction sale ticket, lands of the Pasadena Improvement Company, Altadena street map and business guide, etc.
+
+The mansion was never built, but the street grid stayed. The trees stayed. And around them, over the next several decades, Altadena was slowly subdivided into something that resembled the Woodburys' vision without ever quite becoming it. The real estate boom that launched Altadena in 1887 collapsed almost immediately. The Southern California land bubble burst in 1888, and Altadena entered a long period of modest, agricultural growth — ranches, orchards, the gradual accretion of middle-class homes. The grid of streets the Woodburys had platted organized this growth. Lake Avenue, that original survey line, ran north-south through the middle of it all, and the community that grew up around that line was — on the surface — undivided. Beneath the surface, it was already being divided in ways that would not fully reveal themselves for another half century.
+
+[POSSIBLE INTERACTIVE ELEMENT: https://dsl.richmond.edu/panorama/redlining/map/CA/LosAngeles/area_descriptions#loc=12/34.0956/-118.0692]: Take a moment. And look at the Mapping Inequality: Redlining in New Deal America project by the University of Richmond. Find a place meaningful to you. Your home. A family home. A gathering place for you. Your grocery store. See how your life engages with the strokes of the past.  
+
+In the 1930s, the federal Home Owners’ Loan Corporation produced color-coded maps of cities across the United States. Wealthy, white neighborhoods were shaded green: safe for investment, eligible for federally backed mortgages. Areas with racial covenants were blue. Areas described as “occupied by Negros and other subversive racial elements” were shaded red: no federally backed mortgage would flow there. The practice gave its name to a geography of exclusion that structured American cities for generations: redlining.
+
+Altadena's map was not uniformly red. Portions of the community, particularly West Altadena, where the soil was less expensive and the geography less desirable, were accessible to Black buyers in ways that neighboring Pasadena, with its more stringent covenant enforcement, was not. This was not generosity. It was the residue of the Woodburys’ failed dream: the land nobody had finished wanting.
+
+The line that had begun as a surveyor’s pencil stroke in the 1840s — Lake Avenue — became, in the twentieth century, a de facto racial boundary. West of Lake was accessible, and therefore where Black families   came when elsewhere was closed.
+
+→ SUBTHREAD “IMAGINARIES AND UTOPIAS” (PROPOSITION?): The landscape has attracted projectors of many kinds. In 1893, entrepreneur Thaddeus Lowe built an electric railway up the side of the San Gabriel Mountains above Altadena, carrying tourists to resort hotels where they could sleep above the clouds, the mountain democratized, accessible to anyone who could pay the fare. The railway closed in 1938. The ruins are reachable today by trail from the top of Lake Avenue: a Victorian utopia visible as ruins from the street below.
+
+In 1934, architect Richard Neutra built the Beard House in Altadena—a modernist glass-and-steel domestic utopi—the ideal home. For fifty years, Hollywood used Altadena's streets as an unnamed backdrop for other people’s stories — Interstellar, Lady Bird, Big Little Lies, Catch Me If You Can, Beverly Hills 90210 — filming the trees and the houses. The landscape kept absorbing these projections without becoming any of them. Also, the Armenian-American muralist Jirayr Zorthian spent fifty years building his own compound in the hills above Altadena—a deliberately anti-monumental artist’s utopia that is still inhabited.
+
+Each of these imaginaries took shape in the same landscape, layered over one another without ever quite resolving. Each one is the trace of a different dream of what this place could be. Altadena has always been, among other things, a place where people came to imagine.
+
+ARCHIVES: 
+Hikers on Mount Lowe, Altadena — [s.d.]. — University of Southern California Digital Library.
+First Mount Lowe Railway car to leave Altadena for Rubio Canyon — July 4, 1893 — University of Southern California Digital Library.
+Dick Stagg — Mount Lowe's Alpine Tavern — 1936 — Security Pacific National Bank Collection — Los Angeles Public Library.
+Architect Richard J. Neutra holding photograph of Beard House and smoking pipe, Los Angeles — 1935 — University of California, Los Angeles Library Digital Collections.
+Mount Lowe Observatory and its director — 1905 — Herald Examiner Collection — Digital Collection of the Los Angeles Public Library.
+6. MAIN THREAD: What the Archive Keeps (and Erases)
+The trees had a story, and the story had a gap in it. We knew who had the vision—Woodbury, Italy, the seeds. We knew who threw the switch every Christmas. What we did not know was who had done the actual work of putting these trees in the ground, and the not-knowing nagged at us. We went looking for the people who planted these trees, and what we found first was their absence. At the Altadena Historical Society, the shelves hold a history of the “Golden Years” of Altadena—it starts with the Spanish ranch, as if it all started then, then follow property maps, subdivision plans, portraits of landowners. The laborers appear once, in a passing clause, and then vanish. What was documented instead was The Allen Dining Room On Christmas Day. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made a hundred and forty years ago, is still the shape of the silence we encountered.
+ 
+ARCHIVES:
+Allen family, Sphinx Ranch — 1887 — Security Pacific National Bank Collection — Los Angeles Public Library.
+The Allen Dining Room On Christmas Day — Altadena’s Golden Years, Robert H. Peterson, 1976
+Exterior view of the F.S. Allen bungalow in Altadena — [s.d.] — University of Southern California Special Collections.
+EXTERNAL LINK: Altadena Historical Society
+ 
+HUGO’S NOTE: I was surprised about how a huge part of the Altadena Historical Society’s archive was about land and ownership. There are plenty of pictures of the ranches, their owners and family for example, nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.
+
+→ POSSIBLE ENTRY POINT FOR SARAHY’S SUB-THREAD ON “Racial Geography / Redlining”: The same logic that made the Chinese workers invisible in 1885 made the Black community of Altadena almost invisible in the digital archives we searched in 2025. I think it could be cool to include an empty search result link like this: https://calisphere.org/search/?q=black%20community%20Altadena
+
+In 1939, the Home Owners' Loan Corporation drew a map of Los Angeles County and colored Altadena's western neighborhoods red. The map is in our archive. It is a bureaucratic document, produced by a federal agency, using color codes to determine mortgage eligibility. It is also a racial sentence: these neighborhoods, and the people who live in them, are "hazardous." They will not receive federal mortgage backing. They will not build the generational wealth that a federally-backed mortgage makes possible.
+And yet they came. After the Fair Housing Act of 1968, Black families moved into west Altadena in numbers that transformed the community within a decade. By 1980, nearly half of Altadena was Black. What they built there is almost entirely absent from the digital archives we consulted. The 1931 zoning map is easy to find. The 1939 redlining map is easy to find. The Eldridge Cleaver family photograph — standing in front of his mother's house in 1977, one of the few images we have of a Black family in their Altadena home, is in our archive almost by accident, found in a news article. The kindergarten class of 1960. The Radiant Royalty photograph of 1978. Fragments.
+The Altadena Historical Society, more than half of whose volunteers lost their homes in the fire, is now urgently documenting the stories of Black families. The fire accelerated the archive's recognition of its own failure. What it could not document before January 7, 2025, it is now trying to document after. The gap in our thread is not incidental, it is the argument.
+Archives: 
+African American collection at the Pasadena Digital collection https://www.pasadenadigitalhistory.com/documents?adv_all=%22Black%20History%22|AND&adv_304=%22African%20American%22|OR&searchtypes=Full%20text|Metadata&applyState=true 
+Redlining Altadena
+Black Population in 1940 (Altadena)
+Black Population in 1970 (Altadena)
+Zoning Map of Altadena
+Sources: 
+Octavia's Bookshelf, 1353 North Avenue, Pasadena. Black-owned independent bookstore founded by Nikki High in February 2023 in honor of Butler, which became a mutual aid hub and community refuge immediately after the fire.
+https://www.nytimes.com/2025/02/20/arts/design/altadena-wildfires-artist-preservation-history.html 
+https://blackpast.org/african-american-history/altadena-california/ 
+https://www.pbssocal.org/shows/departures/civilian-conservation-corps-racial-segregation-and-the-building-of-the-angeles-national-forest 
+
+Ghost markers
+The social infrastructure of the Black community: church networks, mutual aid, safe routes through a sundown-town landscape. Circulating as repertoire. Archive: a folder of photographs from a 1995 parade at the Altadena Historical Society.
+The Little Red Hen Coffee Shop, North Fair Oaks Avenue, 1972–2025. Source: CNN.
+7. MAIN THREAD: The Sphinx Ranch Journals
+The Sphinx Ranch was a 502-acre property adjacent to the Woodbury land. It kept journals from 1878 to 1883, which are now held at the Huntington Library in San Marino, three miles from Altadena. Sarahy had already been to Huntington to work on Octavia Butler’s papers; she went again, and found manuscript pages that mention “Chinamen” workers in the ranch’s daily records. The handwriting is the handwriting of daily life—written perhaps at the end of a long day by someone tired and hungry, not composing for posterity. The transcription was difficult—and incomplete. But something was there, preserved by a venerable institution that had not thought to make it easy to find.
+
+These were not necessarily the same workers who planted the deodars. We cannot know if they were connected to those people at all. But it was a partial recovery, and a partial victory.
+ 
+ARCHIVES:
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — Cash account January 1879 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — November 3-5, 1879 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 6, 1879 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 22-24, 1879 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — December 29-31, 1879 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — July 26-28, 1880 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — March 21-23, 1881 — Huntington Library.
+Page of the Sphinx Ranch Journals mentioning “Chinamen” — June 13-15, 1881 — Huntington Library.
+Allen family in orchard — 1885 — Security Pacific National Bank Collection — Los Angeles Public Library.
+Eaton Canyon Sphinx Ranch — c 1922 — Security Pacific National Bank Collection — Los Angeles Public Library. 
+Sphinx Ranch Alatadena — c 1922 — Security Pacific National Bank Collection — Los Angeles Public Library.
+Workmen at the Sphinx Ranch winery — Altadena’s Golden Years, Robert H. Peterson, 1976.
+View of an orchard in Altadena, showing hills in the background — [s.d.] — University of Southern California Special Collections.
+ 
+
+SARAHY’S NOTE: Going to the Huntington and holding a document that existed in the 19th century was unreal. The paper in the journals was rough and felt delicate at times. When handling archives like these, I had to be careful when turning multiple pages so they wouldn’t rip from how much they had been saved (over two centuries!). 
+
+→ POSSIBLE ENTRY POINT FOR A SUB-THREAD ON THE1962 TONGVA MAP: The Sphinx Ranch Journals did not record exactly what we were looking for, but they signal a presence. The same kind of ghosts haunt the archives regarding the Tongva living in the San Gabriel Valley before the first Europeans arrived. In 1962, researchers Bernice Eastman Johnston and Allen Welts published a reconstruction of Tongva settlements at the time of the Portolá expedition. The map was built from three layers of colonial mediation: the expedition diaries of 1769; Alfred Kroeber’s 1925 anthropological handbook, itself reconstructed from interviews with surviving community members; and Johnston and Welts’ own synthesis. The map includes a note about the impossibility of any kind of accuracy—a fascinating, layered object haunted by its own ghosts.
+
+ARCHIVES:
+Bernice Eastman Johnston and Allen Welts — The Gabrielino Indians at the Time of the Portolá Expedition — 1962 — Southwest Museum — Wikipedia Commons.
+A carved portrait of Gaspar de Portolá, commander of the Spanish expedition that established Alta California — Digital Public Library of America.
+Detail of a map of Gaspar de Portolá’s route from San Diego to San Luis Obispo in 1769, projected on a modern map — Digital Public Library of America.
+EXTERNAL LINK: Diary of Gaspar de Portolá during the California expedition of 1769-1770 — ed. by Donald Eugene Smith and Frederick J. Teggart — Digital Public Library of America. It seems that the expedition was around what is now Altadena during the months of July and August, 1769.
+EXTERNAL LINK: Fray Juan Crespí, missionary explorer on the Pacific coast, 1769–1774 — ed. By Herbert Eugene Bolton — University of California, Berkeley.
+EXTERNAL LINK: Alfred L. Krobver — Handbook of the Indians of California — 1925 — Government Documents and Publications — California State University, Monterey Bay Digital Commons.
+8. MAIN THREAD: The Closest Images We Found
+The Fair Oaks Ranch was another property in the same San Gabriel foothills, the same era, the same kind of hard agricultural labor. It left photographs. Workers picking grapes, drying apricots in the sun. And then these: Chinese men at work, or standing and facing the camera with the particular stillness of someone who knows they are being photographed and is uncertain what for. The adobe house where they would sleep. Just as the “Chinamen” mentioned in the Sphinx Ranch Journal, we do not know if these men are connected in any way to the people who planted the deodars, but they are the closest we found: Chinese agricultural laborers in the San Gabriel foothills in the 1880s. They are the contour of an archival absence: documents that prove a presence the archive was not designed to hold.
+ 
+ARCHIVES:
+Grape Picking, Cranks’ Ranch — 1880s — The Huntington Library Collections.
+Fair Oaks Ranch Chinese picking grapes — c 1885 — The Huntington Library Collections.
+Fair Oaks Ranch Chinese picking grapes — c 1885 — The Huntington Library Collections.
+Fair Oaks Ranch, Adobe house of Chinese help — c 1885 — The Huntington Library Collections.
+Fair Oaks Ranch Chinese man before adobe house — c 1885 — The Huntington Library Collections.
+9. MAIN THREAD: The Trees Remain
+The deodar cedars of Christmas Tree Lane survived the Eaton Fire of January 2025. Their bark was thick. They had been well-established for a hundred and forty years. The head of the Christmas Tree Lane Association simply stated: “The trees didn't burn and it’s not clear why.” 
+ 
+ARCHIVES:
+Altadena Sign — c 1939 — The Herald-Examiner Collection — Los Angeles Public Library.
+ 
+→ HUGO’S SUBTHREAD “FIRE”: We came to Altadena thinking about trees. The fire was in the background—a catastrophe that had already happened, the context that had surrounded our project from the very start. But the more we looked at the photographs in our archive, the more it became clear that the fire was not background at all. It was at the core of Altadena's history, recurring and structural.
+
+In the 1935 photograph, a chimney stands where a house used to be—a sight too familiar now, after January 2025. Two unknown women stand in the aftermath, their backs to the camera or their faces turned away. The archive does not record their names. In another image from the same month, men from the Pasadena Water Department are on their way to fight the fire in Eaton Canyon. The shadow in the photograph falls to the left. The photographs from 1924, 1935, 1959, 1993 record something that reminds us of the very limit of our power. They are as terrifying as they are fascinating, and they keep returning.
+
+ARCHIVES:
+A Short History Of Fire — Altadena Heritage.
+Fire survey, Eaton Wash Dam — 1954 — University of Southern California Digital Library.
+Forest fire, Altadena, California — October 1935 —  Los Angeles Daily News Negatives — University of California, Los Angeles Special Collections.
+View of the San Gabriel fire from Mount Wilson at five o'clock in the morning — 1924 — University of Southern California Digital Library.
+Spreading mustard seeds Acting quickly to prevent possible flood damage in the Altadena brush fire region — 1935 — Herald Examiner Collection — Digital Collections of the Los Angeles Public Library.
+Men from the Pasadena Water Department on their way to fire in Eaton Canyon below Mt. Wilson Toll Road, Altadena — 1935 — Los Angeles Times Photographic Collection — University of California, Los Angeles Library Digital Collections.
+Flames head toward firemen — 1959 — Valley Times Collection — Digital Collections of the Los Angeles Public Library.
+Luis Sinco — Station Fire — 2009 — Los Angeles Times.
+Aftermath of forest fire, Altadena, California — October 1935 —  Los Angeles Daily News Negatives — University of California, Los Angeles Special Collections.
+Chimney survives fire — 1935 — Herald Examiner Collection — Digital Collections of the Los Angeles Public Library.
+Home destroyed by forest fire, Altadena, California — October 1935 —  Los Angeles Daily News Negatives — University of California, Los Angeles Special Collections.
+Two unknown women in the aftermath of a forest fire, Altadena, California — October 1935 — Los Angeles Daily News Negatives — University of California, Los Angeles Special Collections.
+The Forest Service implemented total suppression in the early twentieth century: every fire out. For decades, the chaparral accumulated fuel. Chamise (Adenostoma fasciculatum)—the most abundant shrub in Southern California chaparral—produces highly flammable resins in its own leaves. It carries fire quickly through the brush, then resprouts from the root crown. The chamise does not endure fire. It uses it. Ceanothus seeds lie dormant in the soil for decades, waiting for the heat and smoke that will open them. The manzanita stores energy underground through every dry season, through every fire, patient in a way that exceeds our vocabulary for patience.
+These plants evolved with fire cycles of thirty to a hundred years—time enough to mature, to produce seeds, to rebuild their reserves. When fires arrive too frequently, as they do now, the plants cannot complete their cycle. The chaparral converts to non-native grassland. Something that took thousands of years to develop disappears within a generation. The archive has no photograph of that conversion. It happens too slowly and too quickly at once—a different sense of time.
+ARCHIVES:
+Herman Schultheis — San Gabriel Mountains from Upland — Herman J Schultheis Collection — Digital Collection of the Los Angeles Public Library.
+Mountain slope on the edge of a city, Altadena — [s.d.] — University of Southern California Digital Library.
+ Mountain peaks showing a flat of scrub vegetation in the foreground, Altadena — [s.d.] — University of Southern California Digital Library.
+Chaparral Regeneration Sequence, Tunnel Rock Fire —1960 — National Park Service Digital Assets.
+Albert E Wieslander — Chamise type burn of 1931. Note chamise and Photinia sprouts. Also note erosion pavement and shallow character of soil — Wieslander Vegetation Type Mapping Collection — Bioscience, Natural Resources & Public Health Library, University of California Berkeley.
+Michael Charters — Ceanothus leucodermis — Southern California Wildflowers, United States Department of Agriculture.
+Larry C Oglesby — Bigberry manzanita close up, San Gabriel Mountains — 1977 — The Claremont Colleges Library Special Collections.
+
+→ HUGO’S SUBTHREAD “POPPIES”: We can recover, somehow, a part of the soil’s memory: beneath what the fire has passed through, poppy seeds lie dormant. They have been waiting longer than the suppression policy. Before the subdivision, Altadena was known as the “Altar Cloth of San Pasqual”—a name given, it is said, by the Spanish explorers: California poppies covered the land so densely they were visible from the sea. Early photographs show families gathering them in armfuls, standing waist-deep in gold at the foot of the mountains—images that were also, it should be said, good advertising for the Mount Lowe Railway. The poppies disappeared under pavement and houses.
+
+ARCHIVES:
+Poppy Field, Mount Lowe — [s.d.] — Seaver Center for Western History Research, Los Angeles County Museum of Natural History.
+Charles Pierce — Altadena poppy field with, possibly, the Forsyth home — [s.d.] — University of Southern California Digital Library.
+Poppy field near Echo Mountain in Altadena — [s.d.] — University of Southern California Digital Library.
+Postcard of a poppy field at the foot of Mt Lowe — 1893-1900 — Department of Archives and Special Collections, William H. Hannon Library, Loyola Marymount University.
+The Poppy Fields of Altadena, California — between 1959–1960 —  Henry Peabody Collection — Department of the Interior National Park Service.
+
+After the 2025 fire, René Amy—who had lost his own home—sowed 250 million poppy seeds across the fire-scarred lots. The poppies bloomed in spring 2026. Poppy seeds lie dormant in the soil for years, waiting for the disturbance that will open them. Fire is their condition, here again. Each thing waits for what will make it possible.
+
+ARCHIVES:
+EXTERNAL LINK: The Great Altadena Poppy Project.
+EXTERNAL LINK: Amber X. Chen — After the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil — 2025 — Smithsonian Magazine.
+
+The mansion the deodars of the Christmas Tree Lane were planted for was never built. The workers who planted them were never recorded. The community that lived beneath them for half a century has been displaced. But the trees are still there—standing, perhaps, as their own kind of silent archive: carrying the memory of a dream that was never completed, holding the labor of people whose names we do not know, rooted in a landscape that outlasts every dream imposed upon it.
+OUR OWN ARCHIVE, AND YOURS TO COME
+WHERE WE SEARCHED
+Local
+Altadena Historical Society
+Altadena Poetry Review
+Altadena Seed Library 
+Eaton Canyon Nature Center
+Octavia’s Bookshelf
+The Great Altadena Poppy Project
+Regional
+Academy Museum Margaret Herrick Library Digital Collections
+Autry Museum of the American West’s Collections Online
+California Department of Forestry and Fire Protection — Historical Fire Perimeters
+California Historical Society Collection at Stanford University
+California Native Plant Society
+California State Library Digital Collections
+California Wildfire History Map
+Calisphere - The University of California
+California State University, Monterey Bay
+Claremont Colleges Digital Libraries
+Gabrielino/Tongva Nation
+Getty Research Institute Digital Collections
+Huntington Library
+Huntington Digital Library
+LA Times
+Los Angeles County Museum of Natural History Digital Collections
+Los Angeles Library County Digital Collections
+Loyola Marymount University Digital Collections 
+Pasadena Digital History Collaboration
+PBS SoCal
+San Gabriel and Lower Los Angeles Rivers and Mountains Conservancy
+TESSA - The Digital Collection Of The Los Angeles Public Library
+University of Southern California Digital Library 
+University of California, Los Angeles Library Digital Collections 
+University of California, Berkeley Digital Collections
+National and International
+Brigham Young University Library
+Cornell Lab of Ornithology, University of Cornell
+Digital Public Library of America 
+Library of Congress Digital Collections
+Mapping Inequality / University of Richmond 
+National Forest Service Library Digital Collections
+National Park Service Digital Assets
+Project Gutenberg
+United States Department of Agriculture Natural Resources Conservation Service Plants Database
+Smithsonian Libraries Digital Collections
+WHAT WE WOULD STILL LIKE TO KNOW
+Our archive is incomplete, unfinished, and biased—we are not historians or professionals, and this project began, honestly, as a set of personal obsessions that kept pulling us in unexpected directions. What we found in local archives and digital collections was exciting precisely because it was open-ended: archive research is not a discipline reserved for specialists. It is an inquiry available to anyone with curiosity and patience, and it never really ends.
+ 
+Many of our questions remain unanswered. Some may have no answers left. But some might—and for those, we might need you.
+
+Who planted the deodars? The laborers who put these trees in the ground in 1885 are described in one document as “of Chinese and Spanish descent.” We found traces of Chinese workers in nearby ranch journals. We found nothing at all about the Spanish workers. Perhaps you have heard stories—from family, from neighbors, from anyone who grew up near this street?
+What did Thomas Hoag know about the workers? Hoag was invited back every year to turn on the Christmas lights. We do not know what he knew or said about the people who planted the trees with him. Perhaps someone does.
+What did Altadena’s Black community look like in daily life? We searched digital archives for photographs of the Black community that built west Altadena after 1968 and found almost nothing. The archives were not designed to document it. This needs to change, and documentation is still possible. If you have photographs, letters, or memories, they matter.
+Where exactly were the Tongva settlements in Altadena? The 1962 Johnston map is approximate and built on colonial records. We have not been able to transcribe the Harrington field notes, which may hold more specific information. If you know this landscape, or know someone who does, that knowledge is irreplaceable.
+ 
+We have many more questions than these. If you find something, or know something we don’t, we would like to hear from you.
+YOUR TURN: WHAT STORY DO YOU WANT TO TELL?
+This project began with a tree and a nagging question, and it led us to many more questions than we started with. What we have built here is not an authoritative account of Altadena. It is one story, shaped by our own obsessions, our positionality as outsiders, our particular fascination with what archives keep and what they forget. There are so many stories in this landscape, and you can tell them!
+ 
+If this project has made you curious about how to research your own questions, here are a few places to start—not a comprehensive guide, but the resources we found most useful, and most honest about their own limits.
+
+On how to use archives:
+The Society of American Archivists has a clear, non-specialist introduction to what archives are and how to approach them.
+UCLA Library Primary Resources and Archives’ own guide is practical and approachable.
+The Densho Digital Repository, built around Japanese American incarceration history, is an excellent model of community-driven archival research—worth reading for how it was assembled and for its amazing content.
+
+On finding what is missing: Michelle Caswell’s work on “community archives” and “representational belonging” is the clearest theoretical account of why certain communities are absent from official archives and what can be done about it. Her book Urgent Archives (2021) is accessible and directly relevant to Altadena.
+ 
+The Shift Collective’s Needs Assessment to Identify Hidden Collections Documenting America's Diverse Culture and History (2021) maps exactly the kinds of gaps we encountered.
+ 
+On oral history as archive: StoryCorps has a straightforward guide to recording your own oral histories, including a specific initiative for fire-affected communities.
+ 
+The Oral History Association’s “Principles and Best Practices” is the standard reference for anyone who wants to do this seriously.
+ 
+A last note: the archives we consulted are listed in full in the sources section of this project. Several of them are entirely free and searchable from anywhere. The Huntington Library and the Autry Museum Braun Research Library require appointments but are open to the public. The Altadena Historical Society is a community institution and welcomes visitors.
+ 
+Your question is as valid as ours was. Start somewhere small, and follow what nags at you!
+A NOTE ON VISITING ARCHIVES
+Visiting an archive can be intimidating, emotional, and overwhelming, especially if you’ve never done it before. However, public archives are an amazing resource, and we hope these tips and tricks from our archive visits can help you get started.
+
+Find and research an archive you’d like to visit 
+Check the archive's website or call ahead: some require appointments, some ask you to request specific materials in advance, some require an ID or prior registration.
+Look for finding aids online—these describe collections and help you identify what you want to see before you arrive. The more precisely you can name what you are looking for, the better.
+Archival organization moves from broad to specific: Collection → Series → Folder → Item. Request at the folder or item level when you can.
+Materials are often pulled in advance—request them before your visit, not on arrival.
+In the reading room, tips and tricks
+No food, drinks, pens, bags, or bulky jackets. Most archives have lockers for what you can't bring in.
+Dress in thin layers—reading rooms are kept cold.
+Bring your laptop or phone, paper, and pencils.
+Silence your phone. Reading rooms are quiet spaces.
+Wash your hands without lotion before handling materials. 
+Keep documents flat, turn pages gently. Ask the archivist for a book cradle or book weight if you need one.
+If you have any questions, ask an archivist—they are almost always willing to help, and they know the collection better than anyone.
+It may be overwhelming when you are confronted with the amount of material about a subject, or are faced with a broad organizational topic—take your time, explore your interests, and have fun! 
+Archival research is a long process!
+ 
+Website Link Draft: Handling the Record 
