@@ -1,0 +1,64 @@
+Rework the transition immediately after the hero.
+
+GOAL:
+Right after the “Handling the Record” hero, the next scroll should land on a full-screen Chapter 00 section called “Ten Weeks of Archives.” This should feel like the true beginning of the editorial narrative.
+
+DESIGN INTENT:
+I want Chapter 00 to read as a still, full-page opening section: a calm visual pause where the image/background stays relatively fixed or still while the introductory words scroll through. It should feel cinematic and editorial, not like a separate instruction box.
+
+WHAT TO BUILD:
+Create a full-viewport Chapter 00 section directly after the hero.
+
+SECTION LABEL:
+00 — TEN WEEKS OF ARCHIVES
+
+TITLE:
+Ten Weeks of Archives
+
+METADATA:
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+
+NAMES:
+Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres
+
+BODY TEXT:
+This story moves along three related paths. The main thread follows Christmas Tree Lane backward: from the surviving deodars, to Woodbury’s vision, to the seed network, to the workers the archive barely recorded.
+
+When a PULL THIS THREAD section appears, it opens a subthread: a deeper path into land, water, fire, Black community memory, imagined Altadenas, or the work of looking itself. You can enter a subthread and return to the same place in the main story.
+
+When a METHOD NOTE appears, the story turns toward process — how the record was handled, how a question became boxes, folders, labels, partial traces, and absences, and how a reader might begin a search of their own.
+
+LAYOUT / BEHAVIOR:
+- Make this section approximately 100vh minimum, ideally a full-screen editorial panel.
+- Keep the visual field still or gently pinned while the text scrolls across / through the section.
+- This should feel like a still image + scrolling words, not a small buffer block floating in empty space.
+- Give the text enough vertical rhythm so the reader feels they are entering the site’s structure.
+- The section should feel substantial, like a real chapter opening.
+
+VISUAL STYLE:
+- Keep the same editorial language as the rest of the site.
+- Warm ivory or muted neutral background, or a quiet still background image if one is already being used.
+- Large serif title.
+- Small uppercase chapter label.
+- Elegant readable body copy.
+- Subtle red emphasis only for “PULL THIS THREAD” and “METHOD NOTE”.
+- No card styling, no heavy box, no app-like UI feel.
+
+IMPORTANT:
+This Chapter 00 section should replace the feeling of a separate “How to Read This Site” insert.
+It should function as both:
+1. the opening main-thread chapter, and
+2. the explanation of how the site works.
+
+ORDER:
+1. Hero: Handling the Record
+2. Thesis beat
+3. Chapter 00: Ten Weeks of Archives
+4. Continue into Chapter 01
+
+DO NOT:
+- do not make this look like a small buffer section
+- do not make it feel detached from the main thread
+- do not remove subthread routing or method note styling elsewhere
+
+If useful, use a sticky / pinned section treatment so the background remains still while the text content progresses within the section.
