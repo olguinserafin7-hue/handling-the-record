@@ -557,6 +557,11 @@ const trees: Chapter = {
       type: "text",
       align: "left",
       body: "They survived the Eaton Fire of January 2025 — and the houses beneath them did too. While structures on the surrounding blocks were left in various states of ruin, the deodar canopy held, and the community along Santa Rosa Avenue was sheltered beneath it.",
+      inlineThreadLink: {
+        word: "Eaton Fire",
+        slug: "fire",
+        tooltip: "Open the Fire subthread",
+      },
     },
     {
       id: "trees-3",

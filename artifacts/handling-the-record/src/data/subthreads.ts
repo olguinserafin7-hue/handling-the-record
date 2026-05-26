@@ -1366,6 +1366,206 @@ export const subthreads: Subthread[] = [
     ],
   },
   {
+    id: "fire",
+    slug: "fire",
+    title: "Fire",
+    subtitle:
+      "Recurring catastrophe, chaparral time, and the limits of the archive.",
+    threadLabel: "Subthread \u2014",
+    category: "Landscape",
+    summary:
+      "Fire was not background to Altadena\u2019s story. This thread follows recurring fire, archival photographs of disaster, chaparral ecology, suppression policy, and the landscape\u2019s altered cycles of return.",
+    openingImage:
+      "/images/fire/san-gabriel-fire-1924-mt-wilson.png",
+    openingImageCaption:
+      "View of the San Gabriel fire from Mount Wilson at five o\u2019clock in the morning \u2014 columns of smoke from multiple heads rising over the range after burning all night.",
+    openingImageDate: "1924",
+    openingImageInstitution: "University of Southern California Digital Library",
+    portalImage: "/images/fire/san-gabriel-fire-1924-mt-wilson.png",
+    sections: [
+      { type: "heading", content: "Fire Was Not Background" },
+      {
+        type: "text",
+        content:
+          "We came to Altadena thinking about trees. The fire was in the background: a catastrophe that had already happened, the context that surrounded our project from the start. But the more we looked through the photographs in the archive, the clearer it became that fire was not background at all. It was at the core of Altadena\u2019s history: recurring, structural, and difficult to contain within a single event.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/fire-history-map.png",
+        imageCaption:
+          "A short history of fire above La Ca\u00f1ada and Altadena: Mt Lukens Fire (1933), Brown Mtn Fire (1934), La Vi\u00f1a Fire (1935) \u2014 three consecutive years of overlapping burn perimeters drawn across the front range.",
+        imageInstitution: "Altadena Heritage",
+      },
+
+      { type: "heading", content: "Photographs That Keep Returning" },
+      {
+        type: "text",
+        content:
+          "In one photograph from 1935, a chimney stands where a house used to be \u2014 a sight newly familiar after January 2025. Two unknown women stand in the aftermath, their backs to the camera or their faces turned away. The archive does not record their names.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/chimney-survives-1935.png",
+        imageCaption:
+          "A stone chimney stands intact above the ruin of the house it once anchored \u2014 a small figurine still visible in its niche.",
+        imageDate: "1935",
+        imageInstitution:
+          "Herald Examiner Collection \u2014 Los Angeles Public Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/two-women-aftermath-1935.png",
+        imageCaption:
+          "Two unknown women in the aftermath of a forest fire, Altadena \u2014 standing among the burned beams and twisted vines of what had been a house.",
+        imageDate: "October 1935",
+        imageInstitution:
+          "Los Angeles Daily News Negatives \u2014 UCLA Library Special Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/home-destroyed-1935.png",
+        imageCaption:
+          "Home destroyed by forest fire, Altadena \u2014 the foundation, a fallen radio mast, an overturned chair, the mountain behind.",
+        imageDate: "October 1935",
+        imageInstitution:
+          "Los Angeles Daily News Negatives \u2014 UCLA Library Special Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/altadena-burned-car-1935.png",
+        imageCaption:
+          "Aftermath of forest fire, Altadena \u2014 a burned automobile and scorched trees on a hillside above the foothills.",
+        imageDate: "October 1935",
+        imageInstitution:
+          "Los Angeles Daily News Negatives \u2014 UCLA Library Special Collections",
+      },
+      {
+        type: "text",
+        content:
+          "In another image from the same month, men from the Pasadena Water Department are on their way to fight the fire in Eaton Canyon. The photographs from 1924, 1935, 1959, 1993, 2009, and 2025 record something that reminds us of the limit of our power. They are terrifying and fascinating, and they keep returning.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/pasadena-water-dept-truck-1935.png",
+        imageCaption:
+          "Men from the Pasadena Water Department on their way to a fire in Eaton Canyon below the Mt. Wilson Toll Road, Altadena \u2014 a crew with tools loaded onto a flatbed truck.",
+        imageDate: "1935",
+        imageInstitution:
+          "Los Angeles Times Photographic Collection \u2014 UCLA Library Digital Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/altadena-smoldering-1935.png",
+        imageCaption:
+          "Smoke drifting low across a smouldering hillside in the Altadena foothills \u2014 power lines cutting through the haze, the ridge above still hidden.",
+        imageDate: "c. 1935",
+        imageInstitution:
+          "Los Angeles Daily News Negatives \u2014 UCLA Library Special Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/mustard-seeds-1935.png",
+        imageCaption:
+          "Spreading mustard seeds across the burn, acting quickly to prevent possible flood damage in the Altadena brush fire region \u2014 a small line of figures across a black slope.",
+        imageDate: "1935",
+        imageInstitution:
+          "Herald Examiner Collection \u2014 Los Angeles Public Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/firemen-flames-1959.png",
+        imageCaption:
+          "Flames head toward firemen \u2014 silhouettes against a wall of flame at night.",
+        imageDate: "1959",
+        imageInstitution:
+          "Valley Times Collection \u2014 Los Angeles Public Library",
+      },
+
+      { type: "heading", content: "Fire Ecology" },
+      {
+        type: "text",
+        content:
+          "The Forest Service implemented total suppression in the early twentieth century: every fire out. For decades, the chaparral accumulated fuel.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/schultheis-san-gabriels.png",
+        imageCaption:
+          "Herman Schultheis \u2014 the San Gabriel Mountains seen across the foothills, chaparral and oak woodland in the foreground.",
+        imageInstitution:
+          "Herman J. Schultheis Collection \u2014 Los Angeles Public Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/altadena-mountain-slope.png",
+        imageCaption:
+          "Mountain slope on the edge of a city, Altadena \u2014 an aerial view of the front range meeting the orchards and streets below.",
+        imageInstitution: "University of Southern California Digital Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/altadena-scrub-foreground.png",
+        imageCaption:
+          "Mountain peaks showing scrub vegetation in the foreground, Altadena \u2014 the chaparral mosaic that fire shapes and is shaped by.",
+        imageInstitution: "University of Southern California Digital Library",
+      },
+      {
+        type: "text",
+        content:
+          "Chamise (Adenostoma fasciculatum), the most abundant shrub in Southern California chaparral, produces highly flammable resins in its leaves. It carries fire quickly through the brush, then resprouts from the root crown. The chamise does not simply endure fire. It uses it.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/wieslander-chamise-burn-1931.png",
+        imageCaption:
+          "Albert E. Wieslander \u2014 chamise type burn of 1931. A study plot photographed in the years after a fire, the bare ground and resprouting stems recorded against a metric scale.",
+        imageDate: "early 1930s",
+        imageInstitution:
+          "Wieslander Vegetation Type Mapping Collection \u2014 UC Berkeley",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/chaparral-regeneration-1960.png",
+        imageCaption:
+          "Chaparral regeneration sequence, Tunnel Rock Fire \u2014 the burned slope photographed for long-term recovery study.",
+        imageDate: "1960",
+        imageInstitution: "National Park Service Digital Assets",
+      },
+      {
+        type: "text",
+        content:
+          "Ceanothus seeds lie dormant in the soil for decades, waiting for the heat and smoke that will open them. Manzanita stores energy underground through every dry season and every fire, patient in a way that exceeds our usual time scale.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/ceanothus-leucodermis.png",
+        imageCaption:
+          "Michael Charters \u2014 Ceanothus leucodermis in bloom. Its seeds can wait in the soil for fire-cued germination.",
+        imageInstitution: "Southern California Wildflowers / USDA",
+      },
+      {
+        type: "image",
+        imagePath: "/images/fire/bigberry-manzanita.png",
+        imageCaption:
+          "Larry C. Oglesby \u2014 bigberry manzanita, San Gabriel Mountains. The smooth red bark of a plant adapted to drought and recurring fire.",
+        imageDate: "1977",
+        imageInstitution:
+          "The Claremont Colleges Library Special Collections",
+      },
+      {
+        type: "text",
+        content:
+          "These plants evolved with fire cycles of roughly thirty to one hundred years: time enough to mature, produce seeds, and rebuild their reserves. When fires arrive too frequently, the plants cannot complete their cycle. Chaparral converts to non-native grassland. Something that took thousands of years to develop can disappear within a generation. The archive has no photograph of that conversion. It happens too slowly and too quickly at once.",
+      },
+      {
+        type: "archive-note",
+        archiveStatus: "partial",
+        archiveNote:
+          "Photographs from the 1924 San Gabriel fire (USC), the 1933\u20131935 sequence of Mt Lukens, Brown Mtn, and La Vi\u00f1a fires (Altadena Heritage; UCLA Daily News Negatives; Herald Examiner Collection at LAPL; Los Angeles Times Photographic Collection at UCLA), the 1959 Valley Times night-fire image (LAPL), and ecology references from the Wieslander Vegetation Type Mapping Collection (UC Berkeley) and the National Park Service. Additional events referenced in text \u2014 the 1954 Eaton Wash Dam fire survey (USC), the 1993 fires, Luis Sinco\u2019s 2009 Station Fire (Los Angeles Times), and the 2025 Eaton Fire \u2014 are part of the same returning record but not reproduced here.",
+      },
+    ],
+  },
+  {
     id: "closest-images",
     slug: "closest-images",
     title: "The Closest Images We Found",
