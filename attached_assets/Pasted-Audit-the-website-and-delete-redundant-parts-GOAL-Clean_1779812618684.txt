@@ -1,0 +1,131 @@
+Audit the website and delete redundant parts.
+
+GOAL:
+Clean up the site so the story feels tighter, less repetitive, and more intentional. Remove duplicate sections, repeated explanations, repeated labels, and any content that says the same thing twice.
+
+IMPORTANT:
+Do not redesign the website.
+Do not remove important story content.
+Do not break scrolling, subthread routing, return-to-main-thread behavior, images, or navigation.
+Only remove redundancy and tighten the sequence.
+
+DELETE / REMOVE REDUNDANCIES:
+
+1. Duplicate intro explanations
+If the site explains “main thread / subthreads / method notes” more than once, keep only the cleanest version inside:
+
+00 — TEN WEEKS OF ARCHIVES
+
+Delete any separate “How to Read This Site” block if it still exists elsewhere.
+
+2. Duplicate project metadata
+Only show the project line and names once in the intro:
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres
+
+Do not repeat this in later sections.
+
+3. Duplicate thesis lines
+If “The trees were remembered. The workers were not.” appears more than once, keep it only where it is strongest, preferably near:
+The Labor the Archive Failed to Hold
+
+Do not keep it as a standalone early section.
+
+4. Duplicate chapter labels
+Do not show:
+MAIN THREAD
+inside the body of the page.
+
+Keep “MAIN THREAD” only in the top navigation.
+
+5. Duplicate numbers / titles
+Avoid repeating both:
+00 — TEN WEEKS OF ARCHIVES
+and
+Ten Weeks of Archives
+unless it is intentional.
+
+For Chapter 00, keep the small label only if the large title is removed.
+
+6. Duplicate method notes
+Each METHOD NOTE should appear once:
+- Start Somewhere Small
+- What the Archive Makes Visible
+- Handling the Record
+- When Nothing Appears
+- The Archive Is Unfinished
+
+If similar text appears in multiple method notes, merge or cut it.
+
+7. Duplicate archive-process explanation
+Keep the detailed archive-process material in:
+The Work of Looking subthread
+
+On the main page, use only short method interludes. Do not repeat the full archive guide on the main page.
+
+8. Duplicate subthread content
+On the main page, subthreads should only appear as short “PULL THIS THREAD” portals.
+
+The full subthread text should live on the dedicated subthread page.
+
+Do not show the same long subthread text both on the main page and on the subthread page.
+
+9. Draft notes / internal language
+Remove any public-facing text that sounds like process notes, including:
+- possible entry point
+- proposition
+- Serafin’s note
+- Hugo’s note
+- Isabel’s note
+- Sarahy’s note
+- question:
+- source pending, unless truly needed in the Sources page
+- I’m looking for this photo
+- Website Link Draft
+- color key
+- Google Drive instructions
+
+If these are useful internally, leave them only as code comments, not visible page text.
+
+10. Repeated archive citations
+Do not show the same archive citation multiple times in the same visual sequence unless the image appears multiple times for a reason.
+
+Keep detailed citations in the Sources section.
+Use shorter captions under images.
+
+11. Empty or overly long spacer sections
+Remove blank sections that exist only as buffers.
+If a section has no image, no title, and no meaningful text, delete it.
+If spacing is needed for pacing, keep it intentional and tied to a real story beat.
+
+PREFERRED FINAL STRUCTURE:
+Hero
+00 — Ten Weeks of Archives
+01 — A Street We Did Not Know
+02 — Wood of the Gods
+METHOD NOTE — Start Somewhere Small
+03 — A Vision to Transpose
+04 — The Seeds Arrive
+05 — The Labor the Archive Failed to Hold
+METHOD NOTE — What the Archive Makes Visible
+06 — A Driveway to Nowhere
+07 — What the Archive Keeps
+PULL THIS THREAD — The Work of Looking
+PULL THIS THREAD — Black Community and Archive Silence
+08 — A Nearby Trace
+09 — The Closest Traces
+METHOD NOTE — When Nothing Appears
+10 — The Trees Remain
+11 — The Archive Is Unfinished
+Final invitation / Contribute
+Sources / About
+
+FINAL CHECK:
+After deleting redundancies, scan the site and make sure:
+- each major idea appears once
+- the main story still makes sense
+- method notes feel intentional
+- subthreads remain optional deeper paths
+- no duplicate intro/how-to-read sections remain
+- no draft language appears publicly
+- no broken links or empty sections remain

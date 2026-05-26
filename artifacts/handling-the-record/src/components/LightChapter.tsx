@@ -114,7 +114,7 @@ function LightBeat({ beat }: { beat: TextBeat }) {
               marginBottom: "0.7rem",
             }}
           >
-            {beat.researcherName}'s note
+            Researcher reflection
           </p>
           <div
             style={{

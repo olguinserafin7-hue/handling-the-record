@@ -1,12 +1,11 @@
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
-import { questions, archiveGuide } from "../data/questions";
+import { questions } from "../data/questions";
 
 export default function ContributeSection() {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-8% 0px" });
   const [submitted, setSubmitted] = useState(false);
-  const [showGuide, setShowGuide] = useState(false);
   const [form, setForm] = useState({
     name: "",
     affiliation: "",
@@ -340,64 +339,6 @@ export default function ContributeSection() {
           </p>
         </div>
 
-        <button
-          data-testid="btn-archive-guide-toggle"
-          onClick={() => setShowGuide(!showGuide)}
-          className="transition-colors duration-200"
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
-            background: "transparent",
-            border: "none",
-            cursor: "pointer",
-            padding: 0,
-          }}
-        >
-          {showGuide ? "Hide" : "How to use an archive"} {showGuide ? "−" : "+"}
-        </button>
-
-        {showGuide && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            transition={{ duration: 0.3 }}
-            className="mt-6 space-y-0"
-          >
-            {archiveGuide.map((resource, i) => (
-              <div
-                key={i}
-                className="py-4"
-                style={{ borderTop: "1px solid hsl(30 10% 85%)" }}
-              >
-                <p
-                  className="mb-1"
-                  style={{
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.8rem",
-                    color: "hsl(30 10% 25%)",
-                    fontWeight: 500,
-                  }}
-                >
-                  {resource.title}
-                </p>
-                <p
-                  style={{
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.77rem",
-                    color: "hsl(30 10% 45%)",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  {resource.description}
-                </p>
-              </div>
-            ))}
-            <div style={{ borderTop: "1px solid hsl(30 10% 85%)" }} />
-          </motion.div>
-        )}
       </div>
     </motion.section>
   );

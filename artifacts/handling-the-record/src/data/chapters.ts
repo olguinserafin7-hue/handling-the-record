@@ -91,12 +91,6 @@ const ctl: Chapter = {
       archiveNote:
         "The deodars were planted in 1885, according to documents in the Altadena Historical Society archive. The document names one foreman. It refers to the laborers only as being \"of Chinese and Spanish descent.\" No individual worker is named.",
     },
-    {
-      id: "ctl-6",
-      type: "quote",
-      align: "center",
-      headline: "The trees were photographed,\ncelebrated, and remembered.\nThe people who planted them\nwere not.",
-    },
   ],
 };
 
@@ -187,7 +181,7 @@ const seeds: Chapter = {
   image: "/images/seeds/woodbury-house-1883.webp",
   imageAlt: "Frederick Woodbury's house, exterior looking northeast",
   imageCredit:
-    "Frederick Woodbury's house, exterior looking northeast, c. 1883 — Source pending / archive folder",
+    "Frederick Woodbury's house, exterior looking northeast, c. 1883",
   overlayOpacity: 0.55,
   beats: [
     {

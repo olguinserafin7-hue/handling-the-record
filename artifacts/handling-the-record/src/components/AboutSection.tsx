@@ -73,22 +73,6 @@ export default function AboutSection() {
         </p>
       </div>
 
-      <div
-        className="mt-10 pt-8"
-        style={{ borderTop: "1px solid hsl(30 10% 85%)" }}
-      >
-        <p
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            color: "hsl(30 10% 52%)",
-            lineHeight: 1.7,
-            letterSpacing: "0.02em",
-          }}
-        >
-          UCLA Urban Humanities Initiative · Altadena Archive Project
-        </p>
-      </div>
     </motion.section>
   );
 }
