@@ -228,6 +228,17 @@ const seeds: Chapter = {
       body: "The seeds traveled through a federal network designed to facilitate something very specific: the transformation of land into productive American property. The USDA's horticultural programs were instruments of settler colonialism — tools for reshaping a landscape according to what it could be made to produce.",
     },
     {
+      id: "seeds-water-pivot",
+      type: "text",
+      align: "left",
+      inlineThreadLink: {
+        word: "irrigation channels",
+        slug: "water-and-mud",
+        tooltip: "Follow thread: Water and Mud",
+      },
+      body: "The seedlings could not survive on vision alone. To sustain deodars from the well-watered slopes of the Himalayas in the dry San Gabriel foothills, the Woodbury brothers depended on irrigation channels and water infrastructure already reshaping the alluvial fan.",
+    },
+    {
       id: "seeds-4",
       type: "text",
       align: "left",
