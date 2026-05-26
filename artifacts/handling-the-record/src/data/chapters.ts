@@ -353,31 +353,75 @@ const archiveChapter: Chapter = {
       id: "archive-1",
       type: "text",
       align: "left",
-      body: "The archive of Christmas Tree Lane is rich. Postcards, newspaper photographs, family pictures from holiday light displays, real estate promotional materials, civic celebration records, ceremony documentation stretching across 140 years.",
+      headline: "The trees had a story, and the story had a gap in it.",
+      body: "We knew who had the vision \u2014 Woodbury, Italy, the seeds. We knew who threw the switch every Christmas. What we did not know was who had done the actual work of putting these trees in the ground, and the not-knowing nagged at us.",
     },
     {
       id: "archive-2",
       type: "text",
       align: "left",
-      body: "The archive does not include the laborers who planted the trees. Not their names. Not their photographs. Not their wages. Not any account of their experience of the work.",
+      body: "We went looking for the people who planted the deodars, and what we found first was their absence.",
     },
     {
       id: "archive-3",
-      type: "quote",
-      align: "center",
-      headline: "The archive did not set out to erase anyone.\nIt simply recorded what it considered worth keeping.",
+      type: "text",
+      align: "left",
+      body: "At the Altadena Historical Society, the shelves hold a history of the \u201cGolden Years\u201d of Altadena. The story begins with the Spanish rancho, as if it all began there. Then come property maps, subdivision plans, portraits of landowners, ranch houses, family interiors, and Christmas ceremonies.",
     },
     {
       id: "archive-4",
-      type: "text",
-      align: "left",
-      body: "That decision — made a hundred and forty years ago, in the ordinary acts of documentation and non-documentation — is still the shape of the silence we encountered. The record-keeping was thorough about property. It was indifferent to labor.",
+      type: "image",
+      imagePath: "/images/archive-keeps/allen-family-sphinx-ranch-1887.png",
+      imageAlt:
+        "The Allen family posed on the front steps of their Sphinx Ranch house, Altadena, 1887.",
+      imageCaption: "The Allen family at Sphinx Ranch.",
+      imageCredit:
+        "Security Pacific National Bank Collection \u2014 Los Angeles Public Library, 1887",
     },
     {
       id: "archive-5",
-      type: "researcher",
-      researcherName: "Hugo",
-      body: "I was surprised about how a large part of the Altadena Historical Society's archive was about land and ownership. There are plenty of pictures of the ranches, their owners and families — nothing about the Chinese workers. The archival process chose not to record their presence, not out of malice, I think, but out of indifference, which is its own form of violence.",
+      type: "text",
+      align: "left",
+      body: "The laborers appear once, in a passing clause, and then vanish.",
+    },
+    {
+      id: "archive-6",
+      type: "image",
+      imagePath: "/images/archive-keeps/allen-dining-room-christmas-day.png",
+      imageAlt:
+        "The Allen family dining room set for Christmas Day, with garlanded chandeliers and a fully laid table.",
+      imageCaption: "The Allen dining room on Christmas Day.",
+      imageCredit:
+        "Robert H. Peterson, Altadena\u2019s Golden Years \u2014 1976",
+    },
+    {
+      id: "archive-7",
+      type: "text",
+      align: "left",
+      body: "What was documented instead was the Allen dining room on Christmas Day. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made more than a century ago through ordinary acts of documentation and non-documentation, is still the shape of the silence we encountered.",
+    },
+    {
+      id: "archive-8",
+      type: "image",
+      imagePath: "/images/archive-keeps/fs-allen-bungalow-altadena.png",
+      imageAlt:
+        "Exterior view of the F. S. Allen bungalow in Altadena: a two-story stucco house with a pergola and arranged garden in the foreground.",
+      imageCaption: "Exterior view of the F. S. Allen bungalow, Altadena.",
+      imageCredit:
+        "University of Southern California Special Collections",
+    },
+    {
+      id: "archive-9",
+      type: "quote",
+      align: "center",
+      headline:
+        "The record-keeping was thorough about property.\nIt was indifferent to labor.",
+    },
+    {
+      id: "archive-10",
+      type: "text",
+      align: "left",
+      body: "What surprised us was how much of the Altadena Historical Society archive was about land and ownership. There were photographs of ranches, owners, and families, but almost nothing about the Chinese workers. The archival process did not record their presence \u2014 not necessarily out of malice, but out of indifference, which is its own form of violence.",
     },
   ],
 };
@@ -574,6 +618,7 @@ export const storyItems: StoryItem[] = [
   },
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
+  { kind: "portal", slug: "black-community-archive-silence" },
   {
     kind: "interlude",
     data: {
@@ -598,7 +643,6 @@ export const storyItems: StoryItem[] = [
     },
   },
   { kind: "pullThread", slug: "the-work-of-looking" },
-  { kind: "pullThread", slug: "black-community-archive-silence" },
 
   // ACT V — THE UNFINISHED ARCHIVE
   { kind: "chapter", data: trees },

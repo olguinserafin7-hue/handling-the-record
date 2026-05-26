@@ -1,0 +1,78 @@
+Update the main thread section “07 — What the Archive Keeps” with the text below, but clean it into polished public-facing prose.
+
+TARGET SECTION:
+07 — What the Archive Keeps
+
+GOAL:
+This section should explain how the archive preserved landowners, ranches, family interiors, ceremonies, maps, and property records while barely preserving the laborers who planted the deodars. It should also introduce the connection to Black Community and Archive Silence, but do not dump the entire subthread onto the main page.
+
+REPLACE / EXPAND THE CURRENT “07 — What the Archive Keeps” BODY WITH:
+
+The trees had a story, and the story had a gap in it.
+
+We knew who had the vision: Woodbury, Italy, the seeds. We knew who threw the switch every Christmas. What we did not know was who had done the actual work of putting these trees in the ground, and the not-knowing nagged at us.
+
+We went looking for the people who planted the deodars, and what we found first was their absence.
+
+At the Altadena Historical Society, the shelves hold a history of the “Golden Years” of Altadena. The story begins with the Spanish rancho, as if it all began there. Then come property maps, subdivision plans, portraits of landowners, ranch houses, family interiors, and Christmas ceremonies.
+
+The laborers appear once, in a passing clause, and then vanish.
+
+What was documented instead was The Allen Dining Room on Christmas Day. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made more than a century ago through ordinary acts of documentation and non-documentation, is still the shape of the silence we encountered.
+
+The record-keeping was thorough about property. It was indifferent to labor.
+
+I was surprised by how much of the Altadena Historical Society archive was about land and ownership. There were photographs of ranches, owners, and families, but almost nothing about the Chinese workers. The archival process did not record their presence, not necessarily out of malice, but out of indifference — which is its own form of violence.
+
+ARCHIVE ITEMS FOR THIS SECTION:
+Use these as captions/source notes where relevant:
+- Allen family, Sphinx Ranch — 1887 — Security Pacific National Bank Collection — Los Angeles Public Library.
+- The Allen Dining Room on Christmas Day — Altadena’s Golden Years — Robert H. Peterson — 1976.
+- Exterior view of the F. S. Allen bungalow in Altadena — [s.d.] — University of Southern California Special Collections.
+- EXTERNAL LINK: Altadena Historical Society.
+
+STYLE:
+Do not show “Hugo’s Note” as a public label.
+Fold the note into the section voice.
+Keep the tone serious, reflective, and editorial.
+
+BLACK COMMUNITY CONNECTION:
+After this section, add a short “Follow a Thread” portal or inline transition to:
+
+The Black Community and the Archive’s Silence
+
+Use this short portal text on the main page:
+
+The same logic that made the Chinese workers nearly invisible in 1885 also shaped later archival silences around Altadena’s Black community. In the digital archives we searched, zoning maps and redlining maps were easy to find. Daily life, family photographs, church networks, mutual aid, and ordinary Black domestic life were much harder to locate.
+
+Button/link:
+Follow this thread →
+
+DO NOT paste the entire Black Community text into the main page.
+Move or keep the full Black Community material on the dedicated subthread page:
+/subthreads/black-community-archive-silence
+
+BLACK COMMUNITY SUBTHREAD:
+Make sure the full subthread page includes:
+- 1939 HOLC / redlining map
+- West Altadena
+- Black families moving into Altadena after the Fair Housing Act
+- archival absence in digital collections
+- Eldridge Cleaver family photograph
+- kindergarten class of 1960
+- Radiant Royalty photograph of 1978
+- Altadena Historical Society documenting Black family stories after the Eaton Fire
+- Octavia’s Bookshelf
+- Little Red Hen Coffee Shop
+- ghost markers / social infrastructure / church networks / mutual aid
+
+IMPORTANT:
+Do not add draft language such as:
+- “Possible entry point”
+- “Sarahy’s sub-thread”
+- “I think it could be cool”
+- raw URLs in the body text
+
+External links should be embedded in words, not shown as raw URLs.
+Keep the main page concise and paced.
+Keep the full Black Community discussion in the subthread.

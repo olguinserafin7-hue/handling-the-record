@@ -110,7 +110,7 @@ export default function SubthreadPortal({ slug, subthread }: SubthreadPortalProp
               marginBottom: "1.5rem",
             }}
           >
-            {subthread.summary}
+            {subthread.portalSummary ?? subthread.summary}
           </p>
 
           <div

@@ -52,6 +52,7 @@ export interface Subthread {
   openingImageDate?: string;
   openingImageInstitution?: string;
   portalImage?: string;
+  portalSummary?: string;
   sections: SubthreadSection[];
 }
 
@@ -639,48 +640,130 @@ export const subthreads: Subthread[] = [
     id: "black-community-archive-silence",
     slug: "black-community-archive-silence",
     title: "The Black Community and the Archive's Silence",
-    subtitle: "Archival absence does not end in 1885.",
-    threadLabel: "Subthread E",
+    subtitle:
+      "The archival silence around Chinese labor in 1885 opens onto a broader problem: what official and digital archives have failed to preserve about Altadena's Black community.",
+    threadLabel: "Subthread \u2014",
     category: "Memory & Silence",
     summary:
-      "The archival silence around Chinese labor opens onto a broader problem: what official and digital archives fail to preserve about Altadena's Black community.",
-    openingImage: "/images/christmas-tree-lane/ctl-spnb-c1930.jpg",
-    openingImageCaption: "Altadena's Christmas Tree Lane, c. 1930",
-    openingImageDate: "c. 1930",
-    openingImageInstitution: "Security Pacific National Bank Collection — Los Angeles Public Library",
-    portalImage: "/images/christmas-tree-lane/ctl-spnb-c1930.jpg",
+      "The same logic that made the Chinese workers nearly invisible in 1885 also shaped later archival silences around Altadena's Black community: zoning and redlining maps were easy to find; daily life was not.",
+    portalSummary:
+      "The same logic that made the Chinese workers nearly invisible in 1885 also shaped later archival silences around Altadena's Black community. In the digital archives we searched, zoning maps and redlining maps were easy to find. Daily life, family photographs, church networks, mutual aid, and ordinary Black domestic life were much harder to locate.",
+    openingImage:
+      "/images/black-community-archive-silence/holc-redlining-altadena-1939.png",
+    openingImageCaption:
+      "Residential Security Map of Altadena \u2014 Home Owners' Loan Corporation, September 30, 1939. The neighborhoods graded \u201cC\u201d and \u201cD\u201d were systematically denied federally insured mortgages.",
+    openingImageDate: "1939",
+    openingImageInstitution:
+      "Mapping Inequality \u2014 Home Owners' Loan Corporation",
+    portalImage:
+      "/images/black-community-archive-silence/holc-redlining-altadena-1939.png",
     sections: [
+      { type: "heading", content: "What the Archive Made Easy to Find" },
       {
         type: "text",
         content:
-          "By the mid-twentieth century, Altadena had become home to a significant Black community — families who had moved into the unincorporated area north of Pasadena, where restrictive covenants that governed neighboring cities were sometimes less rigorously enforced. This community built West Altadena. Their history is almost invisible in the digital archives we searched in 2025.",
+          "Searching the digital collections for Altadena's Black community in 2025 produced a strange asymmetry. Zoning maps were easy to find. Redlining maps were easy to find. The instruments of restriction had been preserved with bureaucratic care. The lives those instruments shaped \u2014 family photographs, church networks, mutual aid, ordinary domestic life \u2014 were much harder to locate.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/black-community-archive-silence/holc-redlining-altadena-1939.png",
+        imageCaption:
+          "Residential Security Map of Altadena and vicinity. Neighborhoods graded \u201cC\u201d (yellow) and \u201cD\u201d (red) were systematically denied federally insured mortgages.",
+        imageDate: "September 30, 1939",
+        imageInstitution:
+          "Home Owners' Loan Corporation \u2014 Mapping Inequality",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/black-community-archive-silence/altadena-zoning-map-regional-planning.png",
+        imageCaption:
+          "Zoning Map of the Altadena District in Los Angeles County, prepared by the Regional Planning Commission.",
+        imageInstitution:
+          "Los Angeles County Regional Planning Commission",
       },
       {
         type: "pull-quote",
         quote:
-          "The same logic that made the Chinese workers invisible in 1885 made the Black community of Altadena almost invisible in the digital archives we searched in 2025.",
+          "The instruments of restriction had been preserved with bureaucratic care. The lives those instruments shaped were much harder to locate.",
         attribution: "Project research note",
+      },
+
+      { type: "heading", content: "West Altadena" },
+      {
+        type: "text",
+        content:
+          "By the mid-twentieth century, Altadena had become home to a significant Black community. Families moved into the unincorporated area north of Pasadena, where the restrictive covenants that governed neighboring cities were sometimes less rigorously enforced. The community that took shape \u2014 schools, churches, businesses, mutual aid networks \u2014 became known as West Altadena.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/black-community-archive-silence/black-population-altadena-1940.png",
+        imageCaption:
+          "Black population in Altadena, 1940. Lake Avenue marks the long-standing east/west dividing line; the densest Black settlement was concentrated west of Lake.",
+        imageDate: "1940 census visualization",
       },
       {
         type: "text",
         content:
-          "Searching 'Black community Altadena' across the digital collections we consulted returned almost nothing. The archives were not designed to document it. The emptiness of a search result is itself a form of evidence — evidence of what the archive was built to preserve, and what it was not.",
+          "After the federal Fair Housing Act of 1968, Black families moved into Altadena in larger numbers, buying homes in neighborhoods that had previously been closed to them. By the late twentieth century, Altadena was one of the most economically and culturally significant Black homeowner communities in Southern California.",
+      },
+
+      { type: "heading", content: "What the Search Did Not Return" },
+      {
+        type: "text",
+        content:
+          "The Eldridge Cleaver family lived in Altadena. There are photographs of his Altadena childhood that document a Black family's domestic life in the foothills in the 1940s and 1950s. A kindergarten class photograph from 1960 records a generation of Black children attending an Altadena public school. A 1978 photograph of the Radiant Royalty pageant records civic life organized by and for Altadena's Black community. None of these images surfaced easily in the digital archives we searched. They exist in family albums, in private collections, and in institutions that have not yet been digitized.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/black-community-archive-silence/altadena-community-gathering.png",
+        imageCaption:
+          "Community gathering in Altadena, photographer and date unrecorded. Images of ordinary Black social life in Altadena are common in family collections and rare in institutional archives.",
       },
       {
         type: "archive-note",
         archiveStatus: "ghost",
         archiveNote:
-          "Calisphere search: 'black community Altadena' — results minimal. The absence of digital documentation does not mean the absence of history; it means the absence of digitization, of collection, of institutional priority.",
+          "Calisphere search: \u201cblack community Altadena\u201d \u2014 results minimal. The absence of digital documentation does not mean the absence of history. It means the absence of digitization, of collection, of institutional priority.",
+        inlineExternalLink: {
+          word: "Calisphere search",
+          href: "https://calisphere.org/search/?q=black%20community%20Altadena",
+          ariaLabel: "Calisphere search for 'black community Altadena'",
+        },
       },
+
+      { type: "heading", content: "Ghost Markers" },
       {
         type: "text",
         content:
-          "The Black community of West Altadena built schools, churches, businesses, and a distinct cultural life in the decades between the 1940s and the 1980s. The Eaton Fire of January 2025, which destroyed hundreds of homes in West Altadena, burned through this community's material history as well as its present.",
+          "What the digital archive could not show, the neighborhood itself still carries. The infrastructure of West Altadena's Black community is visible in the form of ghost markers \u2014 churches still standing, social halls converted to other uses, the locations of barbershops and beauty salons remembered by the people who used them. Octavia's Bookshelf, opened in 2023 and named for Altadena-raised writer Octavia E. Butler, is a recent addition to a long lineage of Black-owned cultural space. The Little Red Hen Coffee Shop, a fixture of West Altadena civic life, served as a gathering place across decades.",
+      },
+
+      { type: "heading", content: "After the Fire" },
+      {
+        type: "text",
+        content:
+          "The Eaton Fire of January 2025 destroyed hundreds of homes in West Altadena and burned through the material history of this community: family photographs, letters, deeds, certificates, church records, and the unindexed memory of ordinary life. In its aftermath, the Altadena Historical Society has begun an active effort to document the stories of the Black families affected, soliciting photographs and oral histories that the previous century of archival practice did not seek out.",
+        inlineExternalLink: {
+          word: "Altadena Historical Society",
+          href: "https://www.altadenahistoricalsociety.org/",
+          ariaLabel: "Altadena Historical Society website",
+        },
+      },
+
+      { type: "heading", content: "Documentation Is Still Possible" },
+      {
+        type: "text",
+        content:
+          "An archival silence is not an empty space. It is the cumulative result of a hundred years of decisions about what was worth keeping, who counted as a subject, and which lives the institutions were built to hold. Those decisions can be revised. If you hold photographs, letters, or memories of the Black community of Altadena, they belong to this history. The archive is still being made.",
       },
       {
         type: "pull-quote",
         quote:
-          "Documentation is still possible. If you have photographs, letters, or memories of the Black community of Altadena, they matter.",
+          "The emptiness of a search result is itself a form of evidence \u2014 evidence of what the archive was built to preserve, and what it was not.",
         attribution: "Project research note",
       },
     ],

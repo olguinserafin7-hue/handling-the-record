@@ -143,7 +143,10 @@ function Section({ section }: { section: SubthreadSection }) {
               fontStyle: "italic",
             }}
           >
-            {section.archiveNote}
+            {renderLineWithExternalLink(
+              section.archiveNote ?? "",
+              section.inlineExternalLink,
+            )}
           </p>
         </div>
       </div>
