@@ -1,0 +1,27 @@
+Revise the “00 — Ten Weeks of Archives” opening text so it more clearly explains that this was a ten-week archival research project and that the site shares both the story we found and our experience of working in the archive.
+
+Also fix the spacing bugs:
+- “Follow a Threadsection” should read “Follow a Thread section”
+- “Method Noteappears” should read “Method Note appears”
+
+REPLACE THE CURRENT 00 — TEN WEEKS OF ARCHIVES BODY TEXT WITH:
+
+This website comes out of ten weeks of archival research into Altadena, Christmas Tree Lane, and the people the record barely held. We entered the archive through one question — why did these trees survive, and who planted them? — and found ourselves moving through boxes, folders, photographs, maps, silences, and partial traces.
+
+This story moves along three related paths. The main thread follows Christmas Tree Lane backward: from the surviving deodars, to Woodbury’s vision, to the seed network, to the workers the archive barely recorded.
+
+When a Follow a Thread section appears, it opens a subthread: a deeper path into land, water, fire, Black community memory, imagined Altadenas, or the work of looking itself. You can enter a subthread and return to the same place in the main story.
+
+When a Method Note appears, the story turns toward process — how the record was handled, how a question became boxes, folders, labels, partial traces, and absences, and what it felt like to search through an archive that was both generous and incomplete.
+
+We share this not as a finished history, but as an account of an archival experience: what we found, what we could not find, and what questions remain open.
+
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+
+Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres
+
+STYLE:
+Keep the same design and spacing.
+Keep “Follow a Thread” and “Method Note” styled as inline labels, but make sure there is visible spacing before and after each phrase.
+Do not add a large title.
+Do not change the hero, navigation, subthread routing, or scrolling behavior.

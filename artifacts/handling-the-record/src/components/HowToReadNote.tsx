@@ -73,8 +73,22 @@ export default function HowToReadNote() {
         </p>
       </div>
 
-      {/* Beat 1 */}
+      {/* Beat 0 — framing: ten weeks of archival research */}
       <div style={{ ...beatWrap, marginTop: 0 }}>
+        <div style={beatColumn}>
+          <p style={serifBody}>
+            This website comes out of ten weeks of archival research into
+            Altadena, Christmas Tree Lane, and the people the record barely
+            held. We entered the archive through one question — why did
+            these trees survive, and who planted them? — and found ourselves
+            moving through boxes, folders, photographs, maps, silences, and
+            partial traces.
+          </p>
+        </div>
+      </div>
+
+      {/* Beat 1 — three related paths */}
+      <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
             This story moves along three related paths. The main thread
@@ -85,26 +99,39 @@ export default function HowToReadNote() {
         </div>
       </div>
 
-      {/* Beat 2 */}
+      {/* Beat 2 — Follow a Thread */}
       <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
-            When a <span style={inlineLabel}>Follow a Thread</span>section appears, it opens a subthread: a deeper path into land,
-            water, fire, Black community memory, imagined Altadenas, or the
-            work of looking itself. You can enter a subthread and return to
-            the same place in the main story.
+            When a <span style={inlineLabel}>Follow a Thread</span> section
+            appears, it opens a subthread: a deeper path into land, water,
+            fire, Black community memory, imagined Altadenas, or the work of
+            looking itself. You can enter a subthread and return to the same
+            place in the main story.
           </p>
         </div>
       </div>
 
-      {/* Beat 3 */}
+      {/* Beat 3 — Method Note */}
       <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
-            When a <span style={inlineLabel}>Method Note</span>appears,
-            the story turns toward process — how the record was handled, how
-            a question became boxes, folders, labels, partial traces, and
-            absences, and how a reader might begin a search of their own.
+            When a <span style={inlineLabel}>Method Note</span> appears, the
+            story turns toward process — how the record was handled, how a
+            question became boxes, folders, labels, partial traces, and
+            absences, and what it felt like to search through an archive
+            that was both generous and incomplete.
+          </p>
+        </div>
+      </div>
+
+      {/* Beat 4 — closing framing */}
+      <div style={beatWrap}>
+        <div style={beatColumn}>
+          <p style={serifBody}>
+            We share this not as a finished history, but as an account of
+            an archival experience: what we found, what we could not find,
+            and what questions remain open.
           </p>
         </div>
       </div>
