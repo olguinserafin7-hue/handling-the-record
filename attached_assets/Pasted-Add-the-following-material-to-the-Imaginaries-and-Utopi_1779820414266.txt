@@ -1,0 +1,96 @@
+Add the following material to the “Imaginaries and Utopias” subthread page.
+
+TARGET PAGE:
+/subthreads/imaginaries-and-utopias
+
+If that page does not exist yet, create it and add it to the Subthreads index. Do not add this full text to the main homepage.
+
+SUBTHREAD TITLE:
+Imaginaries and Utopias
+
+DECK:
+Altadena has repeatedly attracted projected futures: railways into the mountains, modernist domestic experiments, cinematic backdrops, artist compounds, and dreams of what the landscape could become.
+
+IMPORTANT:
+Do not show “SUBTHREAD,” “PROPOSITION,” or drafting notes as public-facing text.
+Clean the language into the same serious editorial tone as the rest of the website.
+
+CONTENT STRUCTURE:
+
+1. A Landscape for Projection
+
+Text:
+The landscape has attracted projectors of many kinds. Altadena has been imagined through real estate schemes, mountain tourism, modernist domestic experiments, film sets, and artist-built worlds. Each projection used the same foothill landscape differently, turning it into a resort, a home, a backdrop, or a private utopia.
+
+2. Mount Lowe
+
+Text:
+In 1893, entrepreneur Thaddeus Lowe built an electric railway up the side of the San Gabriel Mountains above Altadena, carrying tourists to resort hotels where they could sleep above the clouds. The mountain became democratic in one sense: accessible to anyone who could pay the fare. The railway closed in 1938. Its ruins are reachable today by trail from the top of Lake Avenue: a Victorian utopia visible as fragments from the street below.
+
+Archive items:
+- Hikers on Mount Lowe, Altadena — [s.d.] — University of Southern California Digital Library.
+- First Mount Lowe Railway car to leave Altadena for Rubio Canyon — July 4, 1893 — University of Southern California Digital Library.
+- Dick Stagg — Mount Lowe’s Alpine Tavern — 1936 — Security Pacific National Bank Collection — Los Angeles Public Library.
+- Mount Lowe Observatory and its director — 1905 — Herald Examiner Collection — Digital Collection of the Los Angeles Public Library.
+
+3. Modernist Domestic Futures
+
+Text:
+In 1934, architect Richard Neutra built the Beard House in Altadena, a modernist glass-and-steel domestic ideal. It imagined the house as a new kind of environment: transparent, hygienic, open to light, and ordered by modern life. If the Woodburys’ deodar avenue projected an Italianate estate onto the foothills, Neutra’s house projected another future onto the same landscape.
+
+Archive item:
+- Architect Richard J. Neutra holding photograph of Beard House and smoking pipe, Los Angeles — 1935 — University of California, Los Angeles Library Digital Collections.
+
+4. Altadena as Backdrop
+
+Text:
+For decades, Hollywood used Altadena’s streets as an unnamed backdrop for other people’s stories. Films and television shows such as Interstellar, Lady Bird, Big Little Lies, Catch Me If You Can, and Beverly Hills 90210 used the trees, houses, and foothill atmosphere without necessarily naming the place. The landscape absorbed these projections without becoming any one of them.
+
+5. Artist-Built Worlds
+
+Text:
+The Armenian-American muralist Jirayr Zorthian spent decades building his own compound in the hills above Altadena: a deliberately anti-monumental artist’s utopia that is still inhabited. Like Mount Lowe, the Beard House, and the filmic versions of Altadena, Zorthian’s compound marks another attempt to make a world within the foothills.
+
+6. Closing
+
+Text:
+Each of these imaginaries took shape in the same landscape, layered over one another without ever fully resolving. Each one is the trace of a different dream of what this place could be. Altadena has always been, among other things, a place where people came to imagine.
+
+VISUAL / LAYOUT:
+Use the same editorial subthread style:
+- warm ivory background
+- serif titles and body text
+- small uppercase labels
+- thin rules
+- quiet captions
+- no app-style cards
+- no heavy shadows
+- no default blue links
+
+Use uploaded images if available:
+- Mount Lowe railway image
+- Mount Lowe observatory image
+- Alpine Tavern image
+- Neutra / Beard House image
+- Zorthian image if available
+- film/backdrop image only if already uploaded and properly sourced
+
+For historical photographs and documents, use object-fit: contain when needed so the whole image remains legible.
+
+SUBTHREAD INDEX:
+Add or update this Subthreads index entry:
+
+Title:
+Imaginaries and Utopias
+
+Summary:
+From Mount Lowe’s railway and Neutra’s Beard House to Hollywood backdrops and Zorthian’s artist compound, this thread follows Altadena as a landscape repeatedly used to project possible worlds.
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom of the page.
+When returning, bring the reader back to the place where they entered the subthread, not the top of the homepage.
+
+DO NOT:
+- Do not add this full material to the main homepage.
+- Do not overwrite Imagined Altadenas unless I explicitly ask.
+- Do not show internal drafting language.

@@ -1197,12 +1197,93 @@ export const subthreads: Subthread[] = [
     id: "imaginaries-and-utopias",
     slug: "imaginaries-and-utopias",
     title: "Imaginaries and Utopias",
+    subtitle:
+      "Altadena has repeatedly attracted projected futures: railways into the mountains, modernist domestic experiments, cinematic backdrops, artist compounds, and dreams of what the landscape could become.",
     threadLabel: "Subthread —",
     category: "Imagination",
-    status: "in-preparation",
     summary:
-      "The visionary projections — religious, agrarian, technological — that successive generations have laid over the foothill landscape.",
-    sections: [],
+      "From Mount Lowe's railway and Neutra's Beard House to Hollywood backdrops and Zorthian's artist compound, this thread follows Altadena as a landscape repeatedly used to project possible worlds.",
+    openingImage:
+      "/images/imaginaries-and-utopias/mount-lowe-first-railway-car-1893.png",
+    openingImageCaption:
+      "First Mount Lowe Railway car to leave Altadena for Rubio Canyon.",
+    openingImageInstitution:
+      "University of Southern California Digital Library \u2014 July 4, 1893",
+    portalImage:
+      "/images/imaginaries-and-utopias/mount-lowe-first-railway-car-1893.png",
+    sections: [
+      { type: "heading", content: "A Landscape for Projection" },
+      {
+        type: "text",
+        content:
+          "The landscape has attracted projectors of many kinds. Altadena has been imagined through real estate schemes, mountain tourism, modernist domestic experiments, film sets, and artist-built worlds. Each projection used the same foothill landscape differently, turning it into a resort, a home, a backdrop, or a private utopia.",
+      },
+
+      { type: "heading", content: "Mount Lowe" },
+      {
+        type: "text",
+        content:
+          "In 1893, entrepreneur Thaddeus Lowe built an electric railway up the side of the San Gabriel Mountains above Altadena, carrying tourists to resort hotels where they could sleep above the clouds. The mountain became democratic in one sense: accessible to anyone who could pay the fare. The railway closed in 1938. Its ruins are reachable today by trail from the top of Lake Avenue: a Victorian utopia visible as fragments from the street below.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/imaginaries-and-utopias/mount-lowe-first-railway-car-1893.png",
+        imageCaption:
+          "First Mount Lowe Railway car to leave Altadena for Rubio Canyon.",
+        imageDate: "July 4, 1893",
+        imageInstitution:
+          "University of Southern California Digital Library",
+      },
+
+      { type: "heading", content: "Modernist Domestic Futures" },
+      {
+        type: "text",
+        content:
+          "In 1934, architect Richard Neutra built the Beard House in Altadena, a modernist glass-and-steel domestic ideal. It imagined the house as a new kind of environment: transparent, hygienic, open to light, and ordered by modern life. If the Woodburys' deodar avenue projected an Italianate estate onto the foothills, Neutra's house projected another future onto the same landscape.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/imaginaries-and-utopias/beard-house-altadena-1934.jpg",
+        imageCaption:
+          "Beard House, Altadena, California \u2014 architectural drawing.",
+        imageDate: "1934",
+        imageInstitution:
+          "University of California, Los Angeles Library Digital Collections",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/imaginaries-and-utopias/richard-neutra-with-beard-house-photo-1935.png",
+        imageCaption:
+          "Architect Richard J. Neutra holding a photograph of the Beard House, Los Angeles.",
+        imageDate: "1935",
+        imageInstitution:
+          "University of California, Los Angeles Library Digital Collections",
+      },
+
+      { type: "heading", content: "Altadena as Backdrop" },
+      {
+        type: "text",
+        content:
+          "For decades, Hollywood used Altadena's streets as an unnamed backdrop for other people's stories. Films and television shows such as Interstellar, Lady Bird, Big Little Lies, Catch Me If You Can, and Beverly Hills 90210 used the trees, houses, and foothill atmosphere without necessarily naming the place. The landscape absorbed these projections without becoming any one of them.",
+      },
+
+      { type: "heading", content: "Artist-Built Worlds" },
+      {
+        type: "text",
+        content:
+          "The Armenian-American muralist Jirayr Zorthian spent decades building his own compound in the hills above Altadena: a deliberately anti-monumental artist's utopia that is still inhabited. Like Mount Lowe, the Beard House, and the filmic versions of Altadena, Zorthian's compound marks another attempt to make a world within the foothills.",
+      },
+
+      { type: "heading", content: "Closing" },
+      {
+        type: "text",
+        content:
+          "Each of these imaginaries took shape in the same landscape, layered over one another without ever fully resolving. Each one is the trace of a different dream of what this place could be. Altadena has always been, among other things, a place where people came to imagine.",
+      },
+    ],
   },
   {
     id: "tongva-map-1962",
