@@ -1940,6 +1940,11 @@ export const subthreads: Subthread[] = [
     category: "Landscape",
     summary:
       "California poppies as a native return \u2014 what blooms after fire, what the postwar landscape industry sold, and what the hills remember.",
+    openingImage: "/images/poppies/poppy-field-color-lantern-slide.png",
+    openingImageCaption:
+      "Poppy field at the foot of the San Gabriels \u2014 hand-tinted lantern slide.",
+    openingImageDate: "c. 1900",
+    openingImageInstitution: "Lantern-slide collection",
     sections: [
       { type: "heading", content: "Dormant Memory in the Soil" },
       {
@@ -1955,9 +1960,25 @@ export const subthreads: Subthread[] = [
           "Before the subdivision, Altadena was known as the \u201CAltar Cloth of San Pasqual\u201D \u2014 a name given, it is said, by Spanish explorers, because California poppies covered the land so densely they were visible from the sea.",
       },
       {
+        type: "image",
+        imagePath: "/images/poppies/poppyfield-mount-lowe.png",
+        imageCaption:
+          "\u201CPoppyfield, Mount Lowe\u201D \u2014 handwritten caption on a glass-plate negative.",
+        imageInstitution:
+          "Natural History Museum of Los Angeles County",
+      },
+      {
         type: "text",
         content:
           "Early photographs show families gathering them in armfuls, standing waist-deep in gold at the foot of the mountains.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/poppies/poppy-fields-near-altadena-figures.png",
+        imageCaption:
+          "\u201CPoppy fields near Altadena\u201D \u2014 figures standing in the bloom, handwritten caption beneath the print.",
+        imageInstitution: "Album print, archival collection",
       },
 
       { type: "heading", content: "Poppies as Promotion" },
@@ -1966,12 +1987,28 @@ export const subthreads: Subthread[] = [
         content:
           "These images also served as good advertising for the Mount Lowe Railway. The same fields that made the foothills sacred made them legible as scenery, then as destination, then as real estate. The poppy was a flower and a brochure at once.",
       },
+      {
+        type: "image",
+        imagePath:
+          "/images/poppies/field-of-poppies-mt-lowe-postcard.png",
+        imageCaption:
+          "\u201CField of Poppies. Foot of Mt. Lowe, California \u2014 On the Road of a Thousand Wonders.\u201D Postcard no. 6605.",
+        imageDate: "c. 1900\u20131915",
+        imageInstitution: "Mount Lowe Railway promotional postcard",
+      },
 
       { type: "heading", content: "Under Pavement and Houses" },
       {
         type: "text",
         content:
           "The poppies disappeared under pavement and houses. The hills kept their seed bank anyway, beneath the lawns and the asphalt, waiting for the kind of disturbance the subdivision had been built to prevent.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/poppies/poppy-field-foothills-377.png",
+        imageCaption:
+          "A single house at the edge of the bloom \u2014 the foothills before subdivision filled the meadow. Negative no. 377.",
+        imageInstitution: "Archival glass-plate negative",
       },
 
       { type: "heading", content: "Return After the 2025 Fire" },
@@ -2011,7 +2048,7 @@ export const subthreads: Subthread[] = [
         type: "archive-note",
         archiveStatus: "partial",
         archiveNote:
-          "Historical poppy-field photographs referenced here \u2014 Poppy Field, Mount Lowe (Seaver Center for Western History Research, Los Angeles County Museum of Natural History); Charles Pierce, Altadena poppy field with, possibly, the Forsyth home (USC Digital Library); Poppy field near Echo Mountain in Altadena (USC Digital Library); Postcard of a poppy field at the foot of Mt. Lowe, 1893\u20131900 (Department of Archives and Special Collections, William H. Hannon Library, Loyola Marymount University); The Poppy Fields of Altadena, California, between 1959\u20131960 (Henry Peabody Collection, Department of the Interior, National Park Service) \u2014 are named in the text but not reproduced on this page. Recovery references: The Great Altadena Poppy Project; Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil\u201D (Smithsonian Magazine, 2025).",
+          "Historical poppy-field photographs reproduced on this page are drawn from public archival holdings including Poppy Field, Mount Lowe (Seaver Center for Western History Research, Los Angeles County Museum of Natural History); Charles Pierce, Altadena poppy field with, possibly, the Forsyth home (USC Digital Library); Poppy field near Echo Mountain in Altadena (USC Digital Library); Postcard of a poppy field at the foot of Mt. Lowe, 1893\u20131900 (Department of Archives and Special Collections, William H. Hannon Library, Loyola Marymount University); and The Poppy Fields of Altadena, California, between 1959\u20131960 (Henry Peabody Collection, Department of the Interior, National Park Service). Specific attribution per image is approximate where the original caption was handwritten or the source plate was unmarked. Recovery references: The Great Altadena Poppy Project; Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil\u201D (Smithsonian Magazine, 2025).",
       },
     ],
   },
