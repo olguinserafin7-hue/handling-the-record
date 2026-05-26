@@ -1,0 +1,101 @@
+Update the “Land and Its Claims” subthread with the links and images I uploaded/provided.
+
+GOAL:
+Add the uploaded images and relevant external links into the dedicated subthread page:
+
+/subthreads/land-and-claims
+
+Do not add all of this material to the main homepage. The main homepage should only keep a short “Follow a Thread” portal for Land and Its Claims.
+
+SUBTHREAD TITLE:
+Land and Its Claims
+
+SUBTITLE / DECK:
+Before the deodar seeds arrived, the land beneath them had already been claimed, surveyed, divided, sold, and racially organized.
+
+CONTENT STRUCTURE:
+Organize the subthread into clear editorial sections:
+
+1. Before the Deed
+Focus:
+Tongva land before Spanish, Mexican, or American property systems.
+
+2. Rancho San Pasqual
+Focus:
+Spanish/Mexican land grant history and the transformation of Indigenous land into legal property.
+
+3. Survey Lines
+Focus:
+American survey systems, maps, section lines, and the conversion of land into parcels.
+
+4. Lake Avenue
+Focus:
+Lake Avenue as a survey line, later becoming a social and racial boundary.
+
+5. Subdivision and Sale
+Focus:
+Woodbury, real estate speculation, the Pasadena Improvement Company, subdivision maps, and the sale of Altadena land.
+
+6. Redlining
+Focus:
+Twentieth-century racial geography, West Altadena, HOLC maps, mortgage access, and the uneven production of homeownership.
+
+7. Return to the Main Thread
+Close by connecting back to Christmas Tree Lane:
+The deodars were planted into a landscape already shaped by older claims, erased claims, and new systems of ownership.
+
+IMAGES:
+Use the uploaded images I provided for this subthread.
+Place them where they fit conceptually:
+- maps near Survey Lines / Rancho San Pasqual
+- land sale or subdivision documents near Subdivision and Sale
+- redlining map near Redlining
+- street maps near Lake Avenue
+- archival documents near Before the Deed / property transfer sections
+
+For each image:
+- display it large enough to read
+- avoid awkward cropping
+- add a quiet caption underneath
+- use object-fit: contain for maps/documents when needed
+- keep the same editorial style as the rest of the site
+
+LINKS:
+Add the provided external link(s) into the relevant section.
+For the Mapping Inequality / redlining link, embed it in the words:
+
+Mapping Inequality
+
+Do not display the raw URL in the body text.
+
+Suggested sentence:
+Readers can also explore the University of Richmond’s Mapping Inequality project to see how federal mortgage risk maps shaped neighborhoods across Los Angeles County.
+
+STYLE:
+Keep the subthread consistent with the website:
+- warm ivory background
+- serif titles and body copy
+- small uppercase labels
+- thin rules
+- muted red only for small labels or hover states
+- no bright blue default hyperlinks
+- no app-like cards
+- no heavy shadows
+
+LINK STYLE:
+External links should use the same quiet editorial link style:
+- inherit text color
+- subtle dotted underline only on hover
+- no default blue
+- open external links in a new tab
+- use target="_blank" and rel="noopener noreferrer"
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom of the subthread page.
+When clicked, it should return the reader to the same place where they entered the Land and Its Claims thread, not the top of the homepage.
+
+IMPORTANT:
+Do not overwrite other subthreads.
+Do not break existing routing.
+Do not add this full text to the main page.
+Only update the Land and Its Claims subthread page and its entry in the Subthreads index.
