@@ -264,7 +264,14 @@ function DarkBeat({
               marginBottom: "1.2rem",
             }}
           >
-            {beat.headline}
+            {renderBodyWithExternalLink(
+              renderBodyWithInlineLink(
+                beat.headline,
+                beat.inlineThreadLink,
+                handleInlineNavigate,
+              ),
+              beat.inlineExternalLink,
+            )}
           </h2>
         )}
         {beat.body && (

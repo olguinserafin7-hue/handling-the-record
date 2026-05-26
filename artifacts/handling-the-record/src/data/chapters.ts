@@ -455,6 +455,11 @@ const sphinx: Chapter = {
       align: "left",
       headline: "At the Huntington Library, the Sphinx Ranch journals run from 1878 to 1883.",
       body: "They belong to the collection of Benjamin Eaton — whose name now marks the fire that burned through Altadena in January 2025.",
+      inlineThreadLink: {
+        word: "Sphinx Ranch journals",
+        slug: "sphinx-ranch-journals",
+        tooltip: "Open the Sphinx Ranch journals subthread",
+      },
     },
     {
       id: "sphinx-2",
