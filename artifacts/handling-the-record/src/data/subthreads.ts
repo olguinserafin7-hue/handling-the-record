@@ -1940,6 +1940,7 @@ export const subthreads: Subthread[] = [
     category: "Landscape",
     summary:
       "California poppies as a native return \u2014 what blooms after fire, what the postwar landscape industry sold, and what the hills remember.",
+    portalImage: "/images/poppies/poppies-portal-mountains.png",
     openingImage: "/images/poppies/poppy-field-color-lantern-slide.png",
     openingImageCaption:
       "Poppy field at the foot of the San Gabriels \u2014 hand-tinted lantern slide.",
