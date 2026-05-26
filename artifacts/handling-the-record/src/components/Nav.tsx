@@ -45,6 +45,7 @@ export default function Nav() {
           <a
             href="#story"
             onClick={(e) => scrollTo(e, "story")}
+            className="eyebrow"
             style={linkStyle}
             onMouseEnter={onHoverEnter}
             onMouseLeave={onHoverLeave}
@@ -52,13 +53,14 @@ export default function Nav() {
             Main Thread
           </a>
         ) : (
-          <Link href="/" style={linkStyle}>
+          <Link href="/" className="eyebrow" style={linkStyle}>
             Main Thread
           </Link>
         )}
 
         <Link
           href="/subthreads"
+          className="eyebrow"
           style={linkStyle}
           onMouseEnter={onHoverEnter}
           onMouseLeave={onHoverLeave}
@@ -71,6 +73,7 @@ export default function Nav() {
             <a
               href="#sources"
               onClick={(e) => scrollTo(e, "sources")}
+              className="eyebrow"
               style={linkStyle}
               onMouseEnter={onHoverEnter}
               onMouseLeave={onHoverLeave}
@@ -80,6 +83,7 @@ export default function Nav() {
             <a
               href="#contribute"
               onClick={(e) => scrollTo(e, "contribute")}
+              className="eyebrow"
               style={linkStyle}
               onMouseEnter={onHoverEnter}
               onMouseLeave={onHoverLeave}
@@ -89,6 +93,7 @@ export default function Nav() {
             <a
               href="#about"
               onClick={(e) => scrollTo(e, "about")}
+              className="eyebrow"
               style={linkStyle}
               onMouseEnter={onHoverEnter}
               onMouseLeave={onHoverLeave}
@@ -156,14 +161,8 @@ const linkStyle: React.CSSProperties = {
   display: "inline-flex",
   alignItems: "center",
   height: "100%",
-  lineHeight: 1,
   margin: 0,
   padding: 0,
-  fontFamily: "'IBM Plex Sans', sans-serif",
-  fontSize: "0.72rem",
-  fontWeight: 400,
-  letterSpacing: "0.16em",
-  textTransform: "uppercase",
   color: "rgba(216, 209, 196, 0.72)",
   textDecoration: "none",
   cursor: "pointer",

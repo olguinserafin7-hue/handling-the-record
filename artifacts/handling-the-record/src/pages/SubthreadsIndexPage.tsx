@@ -63,16 +63,7 @@ export default function SubthreadsIndexPage() {
           </span>
         </Link>
         <Link href="/">
-          <span
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.1em",
-              textTransform: "uppercase",
-              color: "#9d3b32",
-              cursor: "pointer",
-            }}
-          >
+          <span className="eyebrow" style={{ color: "#9d3b32", cursor: "pointer" }}>
             ← Main Thread
           </span>
         </Link>
@@ -89,38 +80,20 @@ export default function SubthreadsIndexPage() {
         }}
       >
         <p
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.22em",
-            textTransform: "uppercase",
-            color: "#9d3b32",
-            marginBottom: "1.2rem",
-          }}
+          className="eyebrow"
+          style={{ color: "#9d3b32", marginBottom: "1.2rem" }}
         >
           Handling the Record — Subthreads
         </p>
         <h1
-          style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(2.5rem, 6vw, 5rem)",
-            fontWeight: 300,
-            lineHeight: 1.0,
-            letterSpacing: "-0.025em",
-            color: "hsl(30 10% 12%)",
-            marginBottom: "1.5rem",
-          }}
+          className="chapter-title"
+          style={{ color: "hsl(30 10% 12%)", marginBottom: "1.5rem" }}
         >
           The Subthreads
         </h1>
         <p
-          style={{
-            fontFamily: "'Cormorant Garamond', Georgia, serif",
-            fontSize: "clamp(1rem, 1.6vw, 1.2rem)",
-            lineHeight: 1.8,
-            color: "hsl(30 10% 35%)",
-            maxWidth: "560px",
-          }}
+          className="body-copy"
+          style={{ color: "hsl(30 10% 35%)", maxWidth: "560px" }}
         >
           The main thread carries the central argument. These subthreads pull
           deeper — land, water, fire, indigenous knowledge, imagination,
@@ -181,28 +154,19 @@ export default function SubthreadsIndexPage() {
               <div style={{ flex: 1 }}>
                 {subthread.category && (
                   <p
-                    style={{
-                      fontFamily: "'IBM Plex Sans', sans-serif",
-                      fontSize: "0.72rem",
-                      letterSpacing: "0.22em",
-                      textTransform: "uppercase",
-                      color: "#9d3b32",
-                      marginBottom: "0.5rem",
-                    }}
+                    className="eyebrow"
+                    style={{ color: "#9d3b32", marginBottom: "0.5rem" }}
                   >
                     {subthread.category}
                   </p>
                 )}
                 <h2
+                  className="chapter-title"
                   style={{
-                    fontFamily:
-                      "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                    fontSize: "clamp(1.5rem, 3.5vw, 2.8rem)",
-                    fontWeight: 300,
-                    lineHeight: 1.1,
-                    letterSpacing: "-0.015em",
                     color: "hsl(30 10% 12%)",
                     marginBottom: "0.75rem",
+                    fontSize: "clamp(1.8rem, 3.5vw, 2.8rem)",
+                    lineHeight: 1.05,
                   }}
                 >
                   {subthread.title}
@@ -210,11 +174,11 @@ export default function SubthreadsIndexPage() {
                 {subthread.subtitle && (
                   <p
                     style={{
-                      fontFamily: "'Cormorant Garamond', Georgia, serif",
-                      fontSize: "1rem",
+                      fontFamily: "var(--font-serif-body)",
+                      fontSize: "clamp(1rem, 1.25vw, 1.2rem)",
                       fontStyle: "italic",
                       color: "hsl(30 10% 42%)",
-                      lineHeight: 1.55,
+                      lineHeight: 1.5,
                       marginBottom: "0.75rem",
                     }}
                   >
@@ -222,24 +186,16 @@ export default function SubthreadsIndexPage() {
                   </p>
                 )}
                 <p
-                  style={{
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.95rem",
-                    color: "hsl(30 10% 35%)",
-                    lineHeight: 1.65,
-                    maxWidth: "480px",
-                  }}
+                  className="body-copy"
+                  style={{ color: "hsl(30 10% 35%)", maxWidth: "480px" }}
                 >
                   {subthread.summary}
                 </p>
                 <p
+                  className="eyebrow"
                   style={{
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                    fontSize: "0.72rem",
-                    letterSpacing: "0.12em",
-                    textTransform: "uppercase",
                     color: isInPrep ? "hsl(30 10% 60%)" : "hsl(30 10% 40%)",
-                    marginTop: "1.2rem",
+                    marginTop: "1.4rem",
                     fontStyle: isInPrep ? "italic" : "normal",
                   }}
                 >

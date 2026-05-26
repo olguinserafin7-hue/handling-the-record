@@ -119,14 +119,8 @@ function DarkBeat({
         <div style={{ maxWidth: "640px" }}>
           {beat.label && (
             <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.22em",
-                textTransform: "uppercase",
-                color: "hsl(0 55% 55%)",
-                marginBottom: "1.2rem",
-              }}
+              className="eyebrow"
+              style={{ color: "hsl(0 55% 55%)", marginBottom: "1.2rem" }}
             >
               {beat.label}
             </p>
@@ -135,25 +129,14 @@ function DarkBeat({
             const hasLink = Boolean(
               beat.inlineThreadLink || beat.inlineExternalLink,
             );
-            const baseStyle: React.CSSProperties = {
-              fontFamily:
-                "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-              fontWeight: 300,
-              letterSpacing: "-0.02em",
-              color: "#f2ede4",
-              whiteSpace: "pre-line",
-              textAlign: beat.align === "center" ? "center" : "left",
-            };
-            const sizeStyle: React.CSSProperties = hasLink
-              ? {}
-              : {
-                  fontSize: "clamp(1.5rem, 3vw, 2.4rem)",
-                  lineHeight: 1.25,
-                };
             return (
               <h2
-                className={hasLink ? "linked-story-beat" : undefined}
-                style={{ ...baseStyle, ...sizeStyle }}
+                className={hasLink ? "linked-story-beat" : "story-beat"}
+                style={{
+                  color: "#f2ede4",
+                  whiteSpace: "pre-line",
+                  textAlign: beat.align === "center" ? "center" : "left",
+                }}
               >
                 {headlineContent}
               </h2>
@@ -188,25 +171,23 @@ function DarkBeat({
           />
           {(beat.imageCaption || beat.imageCredit) && (
             <figcaption
+              className="caption"
               style={{
-                marginTop: "0.85rem",
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.06em",
-                color: "rgba(220, 210, 196, 0.72)",
+                marginTop: "0.75rem",
+                color: "rgb(220, 210, 196)",
                 fontStyle: "italic",
-                lineHeight: 1.5,
               }}
             >
               {beat.imageCaption}
               {beat.imageCredit && (
                 <span
+                  className="caption"
                   style={{
                     display: "block",
                     marginTop: "0.25rem",
                     fontStyle: "normal",
-                    color: "rgba(200, 192, 178, 0.5)",
-                    letterSpacing: "0.08em",
+                    color: "rgb(200, 192, 178)",
+                    opacity: 0.55,
                   }}
                 >
                   {beat.imageCredit}
@@ -231,12 +212,11 @@ function DarkBeat({
         >
           {beat.archiveStatus && (
             <p
+              className="eyebrow"
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
                 color: ARCHIVE_BADGE[beat.archiveStatus].color,
                 fontStyle: "italic",
-                letterSpacing: "0.05em",
+                letterSpacing: "0.12em",
                 marginBottom: "0.6rem",
               }}
             >
@@ -244,11 +224,9 @@ function DarkBeat({
             </p>
           )}
           <p
+            className="body-copy"
             style={{
-              fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
-              color: "rgba(210, 200, 185, 0.78)",
-              lineHeight: 1.75,
+              color: "rgba(210, 200, 185, 0.82)",
               fontStyle: "italic",
             }}
           >
@@ -261,32 +239,19 @@ function DarkBeat({
 
   return (
     <div style={wrapStyle}>
-      <div style={{ maxWidth: "520px" }}>
+      <div style={{ maxWidth: "640px" }}>
         {beat.label && (
           <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.22em",
-              textTransform: "uppercase",
-              color: "hsl(0 55% 55%)",
-              marginBottom: "1rem",
-            }}
+            className="eyebrow"
+            style={{ color: "hsl(0 55% 55%)", marginBottom: "1rem" }}
           >
             {beat.label}
           </p>
         )}
         {beat.headline && (
           <h2
-            style={{
-              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-              fontSize: "clamp(1.6rem, 3.5vw, 3rem)",
-              fontWeight: 300,
-              lineHeight: 1.12,
-              letterSpacing: "-0.015em",
-              color: "#f2ede4",
-              marginBottom: "1.2rem",
-            }}
+            className="chapter-title"
+            style={{ color: "#f2ede4", marginBottom: "1.4rem" }}
           >
             {renderBodyWithExternalLink(
               renderBodyWithInlineLink(
@@ -306,35 +271,21 @@ function DarkBeat({
               ) : (
                 <p
                   key={i}
-                  className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
-                  style={
+                  className={
                     beat.editorial
-                      ? {
-                          fontFamily:
-                            "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                          fontSize: "clamp(1.75rem, 3vw, 3.6rem)",
-                          fontWeight: 400,
-                          letterSpacing: "-0.01em",
-                          color: "#f2ede4",
-                          lineHeight: 1.28,
-                          maxWidth: "850px",
-                        }
+                      ? "story-beat"
                       : beat.inlineThreadLink
-                      ? {
-                          fontFamily: "'Cormorant Garamond', Georgia, serif",
-                          fontSize: "clamp(1.35rem, 2vw, 2.4rem)",
-                          color: "rgba(232, 222, 208, 0.92)",
-                          lineHeight: 1.38,
-                          letterSpacing: "-0.01em",
-                          maxWidth: "920px",
-                        }
-                      : {
-                          fontFamily: "'Cormorant Garamond', Georgia, serif",
-                          fontSize: "clamp(1.125rem, 1.5vw, 1.3rem)",
-                          color: "rgba(220, 210, 196, 0.78)",
-                          lineHeight: 1.82,
-                        }
+                      ? "linked-story-beat"
+                      : "body-copy"
                   }
+                  style={{
+                    color: beat.editorial
+                      ? "#f2ede4"
+                      : beat.inlineThreadLink
+                      ? "rgba(232, 222, 208, 0.94)"
+                      : "rgba(220, 210, 196, 0.82)",
+                    marginTop: i > 0 ? "1.25em" : 0,
+                  }}
                 >
                   {renderBodyWithExternalLink(
                     renderBodyWithInlineLink(
@@ -413,12 +364,8 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
             }}
           >
             <p
+              className="eyebrow"
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                fontWeight: 500,
-                letterSpacing: "0.22em",
-                textTransform: "uppercase",
                 color: "rgba(238, 232, 220, 0.92)",
                 textShadow: "0 1px 3px rgba(0,0,0,0.4)",
               }}
@@ -445,10 +392,10 @@ export default function StickyChapter({ chapter }: StickyChapterProps) {
             }}
           >
             <p
+              className="caption"
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
                 color: "rgba(230, 224, 212, 0.85)",
+                opacity: 1,
                 textShadow: "0 1px 2px rgba(0,0,0,0.35)",
                 maxWidth: "360px",
                 marginLeft: "auto",

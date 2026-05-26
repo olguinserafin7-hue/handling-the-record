@@ -88,12 +88,10 @@ function Section({ section }: { section: SubthreadSection }) {
         {section.content?.split("\n\n").map((para, i) => (
           <p
             key={i}
+            className="body-copy"
             style={{
-              fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(1.125rem, 1.5vw, 1.25rem)",
-              lineHeight: 1.75,
               color: "hsl(30 10% 15%)",
-              marginTop: i > 0 ? "1.4rem" : 0,
+              marginTop: i > 0 ? "1.25em" : 0,
             }}
           >
             {para.split("\n").map((line, li, arr) => (
@@ -121,13 +119,9 @@ function Section({ section }: { section: SubthreadSection }) {
         }}
       >
         <blockquote
+          className="story-beat"
           style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(1.4rem, 3.2vw, 2.6rem)",
-            fontWeight: 300,
             fontStyle: "italic",
-            lineHeight: 1.25,
-            letterSpacing: "-0.01em",
             color: "hsl(30 10% 14%)",
             marginBottom: section.attribution ? "1rem" : 0,
           }}
@@ -136,13 +130,11 @@ function Section({ section }: { section: SubthreadSection }) {
         </blockquote>
         {section.attribution && (
           <p
+            className="caption"
             style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
               color: "hsl(30 10% 48%)",
-              letterSpacing: "0.03em",
               fontStyle: "italic",
-              lineHeight: 1.6,
+              opacity: 1,
             }}
           >
             — {section.attribution}
@@ -163,25 +155,24 @@ function Section({ section }: { section: SubthreadSection }) {
         >
           {section.archiveStatus && (
             <p
+              className="eyebrow"
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.1em",
                 color: ARCHIVE_BADGE[section.archiveStatus].color,
                 marginBottom: "0.4rem",
                 fontStyle: "italic",
+                letterSpacing: "0.12em",
               }}
             >
               {ARCHIVE_BADGE[section.archiveStatus].label}
             </p>
           )}
           <p
+            className="caption"
             style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.95rem",
               color: "hsl(30 10% 35%)",
-              lineHeight: 1.65,
               fontStyle: "italic",
+              opacity: 1,
+              maxWidth: "640px",
             }}
           >
             {renderLineWithExternalLink(
@@ -198,14 +189,8 @@ function Section({ section }: { section: SubthreadSection }) {
     return (
       <div style={{ ...col, marginBottom: "clamp(1.8rem, 3svh, 2.5rem)" }}>
         <p
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.18em",
-            textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
-            marginBottom: "0.7rem",
-          }}
+          className="eyebrow"
+          style={{ color: "hsl(0 55% 42%)", marginBottom: "0.7rem" }}
         >
           {section.researcherName}&apos;s note
         </p>
@@ -219,13 +204,11 @@ function Section({ section }: { section: SubthreadSection }) {
           {section.content?.split("\n\n").map((para, i) => (
             <p
               key={i}
+              className="method-note-body"
               style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
                 color: "hsl(30 10% 28%)",
-                lineHeight: 1.82,
                 fontStyle: "italic",
-                marginTop: i > 0 ? "1rem" : 0,
+                marginTop: i > 0 ? "1.25em" : 0,
               }}
             >
               {para}
@@ -278,14 +261,13 @@ function Section({ section }: { section: SubthreadSection }) {
                 }}
               />
               <figcaption
+                className="caption"
                 style={{
                   marginTop: "0.55rem",
-                  fontFamily: "'Cormorant Garamond', Georgia, serif",
-                  fontStyle: "italic",
-                  fontSize: "0.78rem",
                   color: "hsl(30 10% 42%)",
                   textAlign: "center",
-                  lineHeight: 1.4,
+                  fontStyle: "italic",
+                  opacity: 1,
                 }}
               >
                 {cover.title}
@@ -315,11 +297,11 @@ function Section({ section }: { section: SubthreadSection }) {
         />
         <h3
           style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(1.4rem, 2.8vw, 2.2rem)",
-            fontWeight: 300,
+            fontFamily: "var(--font-serif-display)",
+            fontSize: "clamp(1.6rem, 3vw, 2.4rem)",
+            fontWeight: 400,
             lineHeight: 1.1,
-            letterSpacing: "-0.01em",
+            letterSpacing: "-0.02em",
             color: "hsl(30 10% 14%)",
           }}
         >
@@ -346,25 +328,18 @@ function Section({ section }: { section: SubthreadSection }) {
             style={{ margin: 0 }}
           >
             <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.66rem",
-                letterSpacing: "0.14em",
-                textTransform: "uppercase",
-                color: "hsl(30 10% 42%)",
-                margin: 0,
-              }}
+              className="eyebrow"
+              style={{ color: "hsl(30 10% 42%)", margin: 0, letterSpacing: "0.18em" }}
             >
               {item.label ?? "Archival Document"}
             </p>
             <h4
               style={{
-                fontFamily:
-                  "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                fontSize: "clamp(1.15rem, 2vw, 1.55rem)",
+                fontFamily: "var(--font-serif-display)",
+                fontSize: "clamp(1.3rem, 2.4vw, 1.8rem)",
                 fontWeight: 400,
                 lineHeight: 1.18,
-                letterSpacing: "-0.005em",
+                letterSpacing: "-0.02em",
                 color: "hsl(30 10% 14%)",
                 margin: "0.5rem 0 0.15rem",
               }}
@@ -373,12 +348,11 @@ function Section({ section }: { section: SubthreadSection }) {
             </h4>
             {item.dateRange && (
               <p
+                className="caption"
                 style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.72rem",
                   color: "hsl(30 10% 45%)",
-                  letterSpacing: "0.02em",
                   margin: "0 0 0.85rem",
+                  opacity: 1,
                 }}
               >
                 {item.dateRange}
@@ -392,13 +366,8 @@ function Section({ section }: { section: SubthreadSection }) {
             />
             <div className="pdf-mobile-fallback">
               <p
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.78rem",
-                  color: "hsl(30 10% 38%)",
-                  lineHeight: 1.5,
-                  margin: 0,
-                }}
+                className="caption"
+                style={{ color: "hsl(30 10% 38%)", margin: 0, opacity: 1 }}
               >
                 Embedded PDF viewers are unreliable on small screens.{" "}
                 <a
@@ -425,14 +394,13 @@ function Section({ section }: { section: SubthreadSection }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Open PDF: ${item.title}`}
+                className="eyebrow"
                 style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.78rem",
-                  letterSpacing: "0.04em",
                   color: "hsl(30 10% 22%)",
                   textDecoration: "none",
                   borderBottom: "1px solid hsl(30 10% 55%)",
                   paddingBottom: "1px",
+                  letterSpacing: "0.14em",
                 }}
               >
                 Open PDF \u2192
@@ -467,12 +435,11 @@ function Section({ section }: { section: SubthreadSection }) {
             }}
           >
             <p
+              className="caption"
               style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
                 color: "hsl(30 10% 50%)",
-                lineHeight: 1.55,
                 fontStyle: "italic",
+                opacity: 1,
               }}
             >
               {section.imageAuthor && <span>{section.imageAuthor} — </span>}
@@ -525,26 +492,13 @@ export default function SubthreadPage() {
         }}
       >
         <p
-          style={{
-            fontFamily: "'Cormorant Garamond', Georgia, serif",
-            fontSize: "2rem",
-            fontWeight: 300,
-            color: "hsl(30 10% 28%)",
-          }}
+          className="chapter-title"
+          style={{ color: "hsl(30 10% 28%)", fontSize: "clamp(1.8rem, 3vw, 2.6rem)" }}
         >
           Subthread not found.
         </p>
         <Link href="/subthreads">
-          <span
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.1em",
-              textTransform: "uppercase",
-              color: "#9d3b32",
-              cursor: "pointer",
-            }}
-          >
+          <span className="eyebrow" style={{ color: "#9d3b32", cursor: "pointer" }}>
             ← Back to Subthreads
           </span>
         </Link>
@@ -592,16 +546,7 @@ export default function SubthreadPage() {
             Handling the Record
           </a>
           <Link href="/subthreads">
-            <span
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.1em",
-                textTransform: "uppercase",
-                color: "#9d3b32",
-                cursor: "pointer",
-              }}
-            >
+            <span className="eyebrow" style={{ color: "#9d3b32", cursor: "pointer" }}>
               ← All Subthreads
             </span>
           </Link>
@@ -619,52 +564,32 @@ export default function SubthreadPage() {
           <div style={{ maxWidth: "560px", textAlign: "center" }}>
             {subthread.category && (
               <p
-                style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.72rem",
-                  letterSpacing: "0.22em",
-                  textTransform: "uppercase",
-                  color: "#9d3b32",
-                  marginBottom: "1.2rem",
-                }}
+                className="eyebrow"
+                style={{ color: "#9d3b32", marginBottom: "1.2rem" }}
               >
                 {subthread.category}
               </p>
             )}
             <h1
-              style={{
-                fontFamily:
-                  "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                fontSize: "clamp(2rem, 5vw, 3.6rem)",
-                fontWeight: 300,
-                lineHeight: 1.05,
-                letterSpacing: "-0.02em",
-                color: "hsl(30 10% 12%)",
-                marginBottom: "1.5rem",
-              }}
+              className="chapter-title"
+              style={{ color: "hsl(30 10% 12%)", marginBottom: "1.5rem" }}
             >
               {subthread.title}
             </h1>
             <p
+              className="body-copy"
               style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "1.1rem",
-                lineHeight: 1.75,
                 color: "hsl(30 10% 35%)",
                 marginBottom: "2.5rem",
+                marginLeft: "auto",
+                marginRight: "auto",
               }}
             >
               {subthread.summary}
             </p>
             <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.18em",
-                textTransform: "uppercase",
-                color: "hsl(30 10% 55%)",
-                fontStyle: "italic",
-              }}
+              className="eyebrow"
+              style={{ color: "hsl(30 10% 55%)", fontStyle: "italic" }}
             >
               This subthread is in preparation.
             </p>
@@ -709,11 +634,8 @@ export default function SubthreadPage() {
         <a
           href="/"
           onClick={handleReturnToMain}
+          className="eyebrow"
           style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.1em",
-            textTransform: "uppercase",
             color: "hsl(0 55% 42%)",
             cursor: "pointer",
             textDecoration: "none",
@@ -763,11 +685,10 @@ export default function SubthreadPage() {
               }}
             >
               <p
+                className="caption"
                 style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.72rem",
-                  color: "rgba(228, 220, 205, 0.75)",
-                  lineHeight: 1.5,
+                  color: "rgba(228, 220, 205, 0.85)",
+                  opacity: 1,
                   textShadow: "0 1px 4px rgba(0,0,0,0.45)",
                 }}
               >
@@ -805,37 +726,24 @@ export default function SubthreadPage() {
         }}
       >
         <p
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.22em",
-            textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
-            marginBottom: "1rem",
-          }}
+          className="eyebrow"
+          style={{ color: "hsl(0 55% 42%)", marginBottom: "1rem" }}
         >
           {subthread.threadLabel} — Handling the Record
         </p>
         <h1
-          style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(2.2rem, 6vw, 5rem)",
-            fontWeight: 300,
-            lineHeight: 1.02,
-            letterSpacing: "-0.025em",
-            color: "hsl(30 10% 10%)",
-            marginBottom: "1.2rem",
-          }}
+          className="chapter-title"
+          style={{ color: "hsl(30 10% 10%)", marginBottom: "1.2rem" }}
         >
           {subthread.title}
         </h1>
         {subthread.subtitle && (
           <p
             style={{
-              fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "clamp(1.0625rem, 1.8vw, 1.3rem)",
+              fontFamily: "var(--font-serif-body)",
+              fontSize: "clamp(1.1rem, 1.6vw, 1.4rem)",
               fontStyle: "italic",
-              lineHeight: 1.55,
+              lineHeight: 1.5,
               color: "hsl(30 10% 38%)",
               marginBottom: "1.2rem",
             }}
@@ -843,14 +751,7 @@ export default function SubthreadPage() {
             {subthread.subtitle}
           </p>
         )}
-        <p
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.95rem",
-            color: "hsl(30 10% 42%)",
-            lineHeight: 1.65,
-          }}
-        >
+        <p className="body-copy" style={{ color: "hsl(30 10% 42%)" }}>
           {subthread.summary}
         </p>
       </div>
@@ -894,24 +795,19 @@ export default function SubthreadPage() {
         >
           <div>
             <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.2em",
-                textTransform: "uppercase",
-                color: "hsl(0 55% 42%)",
-                marginBottom: "0.5rem",
-              }}
+              className="eyebrow"
+              style={{ color: "hsl(0 55% 42%)", marginBottom: "0.5rem" }}
             >
               Return to main thread
             </p>
             <p
               style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "clamp(1.4rem, 3vw, 2.2rem)",
-                fontWeight: 300,
+                fontFamily: "var(--font-serif-display)",
+                fontSize: "clamp(1.6rem, 3vw, 2.4rem)",
+                fontWeight: 400,
                 color: "hsl(30 10% 18%)",
-                letterSpacing: "-0.01em",
+                letterSpacing: "-0.02em",
+                lineHeight: 1.1,
               }}
             >
               Handling the Record ↗

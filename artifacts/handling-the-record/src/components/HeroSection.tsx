@@ -45,15 +45,8 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.22em",
-            textTransform: "uppercase",
-            fontWeight: 400,
-            color: "#d8d1c4",
-            marginBottom: "1.2rem",
-          }}
+          className="eyebrow"
+          style={{ color: "#d8d1c4", marginBottom: "1.2rem" }}
         >
           UHI Altadena Archive
         </motion.p>
@@ -63,14 +56,8 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.0, delay: 0.5 }}
-          style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-            fontSize: "clamp(3rem, 7.5vw, 5.8rem)",
-            fontWeight: 500,
-            letterSpacing: "-0.015em",
-            lineHeight: 0.98,
-            color: "#f2ede4",
-          }}
+          className="hero-title"
+          style={{ color: "#f2ede4" }}
         >
           Handling the Record
         </motion.h1>
@@ -81,13 +68,13 @@ export default function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.75 }}
           style={{
-            fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+            fontFamily: "var(--font-serif-display)",
             fontSize: "clamp(1.0625rem, 2.2vw, 1.4rem)",
             fontStyle: "italic",
             fontWeight: 400,
             color: "#e0d8cb",
             lineHeight: 1.4,
-            marginTop: "1.4rem",
+            marginTop: "1.6rem",
           }}
         >
           Christmas Tree Lane, archival gaps, and the labor the archive failed to hold
@@ -98,15 +85,13 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.95 }}
+          className="caption"
           style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "1rem",
-            fontWeight: 300,
-            color: "#9e9488",
-            lineHeight: 1.8,
+            color: "#bdb3a4",
+            opacity: 1,
             maxWidth: "440px",
-            marginTop: "1.5rem",
-            letterSpacing: "0.01em",
+            marginTop: "1.8rem",
+            lineHeight: 1.7,
           }}
         >
           We entered the archive through a street lined with surviving deodars. We left with a set of questions about land, labor, memory, and the people the archive barely recorded.

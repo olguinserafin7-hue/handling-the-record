@@ -1,0 +1,131 @@
+Redo the website typography so it has a clear, consistent hierarchy and fewer competing text styles.
+
+CURRENT ISSUE:
+The site has too many different text sizes and treatments. Some important text is too small, while labels, captions, body copy, method notes, and large story beats do not feel consistently ranked.
+
+GOAL:
+Create a restrained editorial typography system with clear hierarchy. Use serif type for the narrative and sans-serif only for navigation, labels, captions, and metadata.
+
+TYPOGRAPHIC SYSTEM:
+
+1. HERO TITLE
+Use only for the main landing title “Handling the Record.”
+font-size: clamp(4rem, 8vw, 8rem);
+line-height: 0.95;
+letter-spacing: -0.035em;
+font-family: serif display face;
+font-weight: 400;
+
+2. CHAPTER / SUBTHREAD TITLE
+Use for main thread chapter titles and subthread page titles.
+Examples: “Wood of the Gods,” “The Seeds Arrive,” “Poppies.”
+font-size: clamp(2.6rem, 5vw, 5rem);
+line-height: 1.02;
+letter-spacing: -0.03em;
+font-family: serif display face;
+font-weight: 400;
+
+3. LARGE SCROLLYTELLING BEAT
+Use for short dramatic text panels and paragraphs with embedded inline links.
+Examples:
+- “We looked for the closest images we could find.”
+- paragraphs containing inline links like “Himalayas,” “irrigation channels,” “Eaton Fire,” etc.
+font-size: clamp(2rem, 3.5vw, 4rem);
+line-height: 1.18;
+letter-spacing: -0.025em;
+font-family: serif display face;
+font-weight: 400;
+max-width: 950px;
+
+4. STANDARD BODY COPY
+Use for normal paragraphs throughout main thread and subthreads.
+font-size: clamp(1.1rem, 1.35vw, 1.35rem);
+line-height: 1.65;
+letter-spacing: -0.005em;
+font-family: readable serif body face;
+font-weight: 400;
+max-width: 720px;
+
+5. METHOD NOTE BODY
+Use same size as standard body copy or slightly larger.
+font-size: clamp(1.15rem, 1.45vw, 1.45rem);
+line-height: 1.6;
+font-family: readable serif body face;
+max-width: 760px;
+
+6. CAPTIONS / ARCHIVE CREDITS
+Use for image captions, archive citations, source notes.
+font-size: clamp(0.78rem, 0.85vw, 0.9rem);
+line-height: 1.45;
+font-family: sans-serif;
+letter-spacing: 0.02em;
+opacity: 0.72;
+
+7. LABELS / NAVIGATION / EYEBROWS
+Use for:
+- MAIN THREAD
+- SUBTHREADS
+- SOURCES
+- METHOD NOTE
+- FOLLOW A THREAD
+- 02 — WOOD OF THE GODS
+font-size: clamp(0.72rem, 0.8vw, 0.85rem);
+line-height: 1.3;
+font-family: sans-serif;
+font-weight: 600;
+letter-spacing: 0.22em;
+text-transform: uppercase;
+
+8. INLINE LINKS
+Inline subthread and external links should not look like default web links.
+Use:
+color: inherit;
+font-style: italic;
+text-decoration: none;
+cursor: pointer;
+
+On hover/focus only:
+text-decoration: underline;
+text-decoration-style: dotted;
+text-underline-offset: 0.18em;
+text-decoration-thickness: 1px;
+
+Do not use default blue links.
+Do not use loud red links inside body copy.
+
+SPACING:
+Add more vertical breathing room between major text beats.
+
+Suggested spacing:
+- between full-screen scrollytelling sections: 10–16vh
+- between body paragraphs: 1.25em
+- between method note blocks: 12–18vh
+- between subthread sections: 8–12rem
+- between image and caption: 0.75rem
+
+IMPORTANT:
+Reduce the number of custom one-off text styles.
+Create reusable classes instead:
+.hero-title
+.chapter-title
+.story-beat
+.body-copy
+.method-note-body
+.caption
+.eyebrow
+.inline-thread-link
+
+Apply these consistently across:
+- main thread
+- subthreads
+- method notes
+- subthread index
+- archive/source sections
+
+Do not change the written content.
+Do not change routing.
+Do not change return-to-main behavior.
+Do not change image placement unless needed to preserve spacing.
+
+FINAL EFFECT:
+The website should feel like a serious editorial scrollytelling project: large, slow, legible, and restrained. The reader should immediately understand what is title, what is narrative, what is metadata, what is caption, and what is clickable.

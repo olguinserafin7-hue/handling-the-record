@@ -77,25 +77,15 @@ function LightBeat({
         <div style={{ ...colStyle, textAlign: beat.align === "center" ? "center" : "left" }}>
           {beat.label && (
             <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.72rem",
-                letterSpacing: "0.22em",
-                textTransform: "uppercase",
-                color: "hsl(0 55% 42%)",
-                marginBottom: "1.2rem",
-              }}
+              className="eyebrow"
+              style={{ color: "hsl(0 55% 42%)", marginBottom: "1.2rem" }}
             >
               {beat.label}
             </p>
           )}
           <h2
+            className="story-beat"
             style={{
-              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-              fontSize: "clamp(1.8rem, 4.5vw, 4rem)",
-              fontWeight: 300,
-              lineHeight: 1.08,
-              letterSpacing: "-0.02em",
               color: "hsl(30 10% 12%)",
               whiteSpace: "pre-line",
             }}
@@ -119,12 +109,11 @@ function LightBeat({
           >
             {beat.archiveStatus && (
               <p
+                className="eyebrow"
                 style={{
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontSize: "0.72rem",
                   color: ARCHIVE_BADGE[beat.archiveStatus].color,
                   fontStyle: "italic",
-                  letterSpacing: "0.05em",
+                  letterSpacing: "0.12em",
                   marginBottom: "0.5rem",
                 }}
               >
@@ -132,13 +121,8 @@ function LightBeat({
               </p>
             )}
             <p
-              style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
-                color: "hsl(30 10% 30%)",
-                lineHeight: 1.75,
-                fontStyle: "italic",
-              }}
+              className="body-copy"
+              style={{ color: "hsl(30 10% 30%)", fontStyle: "italic" }}
             >
               {beat.archiveNote}
             </p>
@@ -153,14 +137,8 @@ function LightBeat({
       <div style={beatWrap}>
         <div style={colStyle}>
           <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.18em",
-              textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
-              marginBottom: "0.7rem",
-            }}
+            className="eyebrow"
+            style={{ color: "hsl(0 55% 42%)", marginBottom: "0.7rem" }}
           >
             Researcher reflection
           </p>
@@ -174,13 +152,11 @@ function LightBeat({
             {beat.body?.split("\n\n").map((para, i) => (
               <p
                 key={i}
+                className="body-copy"
                 style={{
-                  fontFamily: "'Cormorant Garamond', Georgia, serif",
-                  fontSize: "clamp(1.0625rem, 1.4vw, 1.2rem)",
                   color: "hsl(30 10% 25%)",
-                  lineHeight: 1.78,
                   fontStyle: "italic",
-                  marginTop: i > 0 ? "1rem" : 0,
+                  marginTop: i > 0 ? "1.25em" : 0,
                 }}
               >
                 {para}
@@ -198,30 +174,16 @@ function LightBeat({
       <div style={colStyle}>
         {beat.label && (
           <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.22em",
-              textTransform: "uppercase",
-              color: "hsl(0 55% 42%)",
-              marginBottom: "1rem",
-            }}
+            className="eyebrow"
+            style={{ color: "hsl(0 55% 42%)", marginBottom: "1rem" }}
           >
             {beat.label}
           </p>
         )}
         {beat.headline && (
           <h2
-            style={{
-              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-              fontSize: "clamp(1.5rem, 3.2vw, 2.8rem)",
-              fontWeight: 300,
-              lineHeight: 1.12,
-              letterSpacing: "-0.015em",
-              color: "hsl(30 10% 12%)",
-              marginBottom: "1.4rem",
-              maxWidth: "580px",
-            }}
+            className="chapter-title"
+            style={{ color: "hsl(30 10% 12%)", marginBottom: "1.4rem" }}
           >
             {beat.headline}
           </h2>
@@ -231,38 +193,17 @@ function LightBeat({
             {beat.body.split("\n\n").map((para, pi) => (
               <p
                 key={pi}
-                className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
-                style={
+                className={
                   beat.editorial
-                    ? {
-                        fontFamily:
-                          "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                        fontSize: "clamp(1.75rem, 3vw, 3.6rem)",
-                        fontWeight: 400,
-                        letterSpacing: "-0.01em",
-                        color: "hsl(30 10% 12%)",
-                        lineHeight: 1.28,
-                        maxWidth: "850px",
-                        marginTop: pi > 0 ? "1.6rem" : 0,
-                      }
+                    ? "story-beat"
                     : beat.inlineThreadLink
-                    ? {
-                        fontFamily: "'Cormorant Garamond', Georgia, serif",
-                        fontSize: "clamp(1.35rem, 2vw, 2.4rem)",
-                        color: "hsl(30 10% 14%)",
-                        lineHeight: 1.38,
-                        letterSpacing: "-0.01em",
-                        maxWidth: "920px",
-                        marginTop: pi > 0 ? "1.6rem" : 0,
-                      }
-                    : {
-                        fontFamily: "'Cormorant Garamond', Georgia, serif",
-                        fontSize: "clamp(1.125rem, 1.5vw, 1.3rem)",
-                        color: "hsl(30 10% 15%)",
-                        lineHeight: 1.8,
-                        marginTop: pi > 0 ? "1.4rem" : 0,
-                      }
+                    ? "linked-story-beat"
+                    : "body-copy"
                 }
+                style={{
+                  color: "hsl(30 10% 15%)",
+                  marginTop: pi > 0 ? "1.25em" : 0,
+                }}
               >
                 {para.split("\n").map((line, li, arr) => (
                   <span key={li}>
@@ -305,15 +246,7 @@ export default function LightChapter({ chapter }: LightChapterProps) {
             padding: "clamp(3rem, 6svh, 5rem) clamp(1.5rem, 5vw, 3rem) 0",
           }}
         >
-          <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.2em",
-              textTransform: "uppercase",
-              color: "hsl(30 10% 60%)",
-            }}
-          >
+          <p className="eyebrow" style={{ color: "hsl(30 10% 60%)" }}>
             {chapter.chapterLabel}
           </p>
         </div>

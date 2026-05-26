@@ -1,1 +1,1 @@
-- [Sticky beat inline links](sticky-beat-inline-links.md) — every beat-type branch in StickyChapter must call the inline-link helpers itself; new branches silently drop links.
+- [Handling the Record typography system](handling-the-record-typography.md) — 8 canonical CSS classes in index.css are the single source of font sizing; components set color/margin only.
