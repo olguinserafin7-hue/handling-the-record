@@ -16,9 +16,12 @@ export default function HowToReadNote() {
   };
 
   const beatWrap: React.CSSProperties = {
+    minHeight: "68svh",
     display: "flex",
+    alignItems: "center",
     justifyContent: "center",
-    padding: "clamp(5rem, 12svh, 8rem) clamp(1.5rem, 6vw, 5rem)",
+    padding: "0 clamp(1.5rem, 6vw, 5rem)",
+    marginTop: "8svh",
   };
 
   const beatColumn: React.CSSProperties = {
@@ -33,14 +36,14 @@ export default function HowToReadNote() {
       id="ten-weeks-of-archives"
       style={{
         background: "hsl(40 30% 94%)",
-        padding: "clamp(4rem, 10svh, 6rem) 0 clamp(3rem, 8svh, 5rem)",
+        padding: "clamp(5rem, 12svh, 8rem) 0 clamp(5rem, 12svh, 8rem)",
       }}
     >
       {/* Small chapter label */}
       <div
         style={{
           padding: "0 clamp(1.5rem, 6vw, 5rem)",
-          marginBottom: "clamp(2rem, 6svh, 4rem)",
+          marginBottom: "clamp(4rem, 10svh, 7rem)",
         }}
       >
         <p
@@ -59,7 +62,7 @@ export default function HowToReadNote() {
       </div>
 
       {/* Beat 1 */}
-      <div style={beatWrap}>
+      <div style={{ ...beatWrap, marginTop: 0 }}>
         <div style={beatColumn}>
           <p style={serifBody}>
             This story moves along three related paths. The main thread
@@ -99,8 +102,8 @@ export default function HowToReadNote() {
       <div
         style={{
           ...beatWrap,
-          paddingTop: "clamp(6rem, 14svh, 9rem)",
-          paddingBottom: "clamp(4rem, 10svh, 6rem)",
+          minHeight: "42svh",
+          marginTop: "14svh",
         }}
       >
         <div style={{ maxWidth: "640px", width: "100%", textAlign: "center" }}>
