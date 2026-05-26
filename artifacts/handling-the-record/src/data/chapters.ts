@@ -84,13 +84,6 @@ const ctl: Chapter = {
       align: "left",
       body: "That small, stubborn fact — a street of old trees surviving a catastrophic fire, unexplained — was the beginning of our research.",
     },
-    {
-      id: "ctl-5",
-      type: "archive",
-      archiveStatus: "partial",
-      archiveNote:
-        "The deodars were planted in 1885, according to documents in the Altadena Historical Society archive. The document names one foreman. It refers to the laborers only as being \"of Chinese and Spanish descent.\" No individual worker is named.",
-    },
   ],
 };
 
@@ -260,6 +253,12 @@ const planting: Chapter = {
       type: "quote",
       align: "center",
       headline: "The archive stops there.",
+    },
+    {
+      id: "planting-7",
+      type: "quote",
+      align: "center",
+      headline: "The trees were remembered.\nThe workers were not.",
     },
   ],
 };
@@ -489,12 +488,6 @@ const outro: Chapter = {
     },
     {
       id: "outro-2",
-      type: "text",
-      align: "center",
-      body: "If you have photographs, letters, or memories of the Chinese or Spanish labor communities of the San Gabriel foothills in the 1880s, they matter.\n\nIf you have documents about the Black community of Altadena, they matter.\n\nIf you have anything that belongs in this archive and isn't yet there, we want to hear from you.",
-    },
-    {
-      id: "outro-3",
       type: "quote",
       align: "center",
       headline: "Your question is as valid as ours was.\nStart somewhere small, and follow what nags at you.",
@@ -505,8 +498,10 @@ const outro: Chapter = {
 // ── Story sequence ────────────────────────────────────────────────────────────
 
 export const storyItems: StoryItem[] = [
-  // ACT I — THE QUESTION
+  // ACT I — THE STREET AND THE TREE
   { kind: "howToRead" },
+  { kind: "chapter", data: ctl },
+  { kind: "chapter", data: deodar },
   {
     kind: "interlude",
     data: {
@@ -517,14 +512,14 @@ export const storyItems: StoryItem[] = [
         "What place, object, name, or story in your own community would you want to follow?",
     },
   },
-  { kind: "chapter", data: ctl },
 
-  // ACT II — FOLLOWING THE THREAD
-  { kind: "chapter", data: deodar },
+  // ACT II — FOLLOWING THE THREAD BACKWARD
   { kind: "chapter", data: imagined },
   { kind: "pullThread", slug: "imagined-altadenas" },
   { kind: "chapter", data: seeds },
   { kind: "pullThread", slug: "land-and-claims" },
+
+  // ACT III — THE LABOR GAP AT THE HINGE
   { kind: "chapter", data: planting },
   {
     kind: "interlude",
@@ -536,8 +531,6 @@ export const storyItems: StoryItem[] = [
         "What does this archive make easy to find? What does it make difficult to find?",
     },
   },
-
-  // ACT III — THE GAP BECOMES THE ARGUMENT
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
   {
@@ -550,8 +543,10 @@ export const storyItems: StoryItem[] = [
         "What changes when history is encountered as a physical object?",
     },
   },
-  { kind: "pullThread", slug: "the-work-of-looking" },
-  { kind: "pullThread", slug: "black-community-archive-silence" },
+
+  // ACT IV — THE PARTIAL TRACES
+  { kind: "chapter", data: sphinx },
+  { kind: "chapter", data: closest },
   {
     kind: "interlude",
     data: {
@@ -561,17 +556,10 @@ export const storyItems: StoryItem[] = [
       question: "What happens when the missing term produces no result?",
     },
   },
-  { kind: "chapter", data: sphinx },
-  { kind: "chapter", data: closest },
+  { kind: "pullThread", slug: "the-work-of-looking" },
+  { kind: "pullThread", slug: "black-community-archive-silence" },
+
+  // ACT V — THE UNFINISHED ARCHIVE
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
-  {
-    kind: "interlude",
-    data: {
-      layout: "A",
-      title: "The Archive Is Unfinished",
-      body: "This project began with a tree and a question. It led us to more questions than answers. The archive remains unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
-      question: "What record could you add?",
-    },
-  },
 ];

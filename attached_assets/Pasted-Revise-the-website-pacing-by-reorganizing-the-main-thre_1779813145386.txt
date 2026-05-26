@@ -1,0 +1,154 @@
+Revise the website pacing by reorganizing the main thread, subthreads, and method notes.
+
+CURRENT ISSUE:
+The website is much clearer, but some information is revealed too early, some sections repeat, and too many interruptions occur before the Sphinx Ranch / Fair Oaks evidence trail.
+
+GOAL:
+Make the main thread feel like a controlled investigation:
+1. begin with the surviving trees
+2. follow the tree backward
+3. reveal the labor gap at the central hinge
+4. follow partial traces
+5. end with the unfinished archive and reader contribution
+
+DO NOT redesign the site.
+Do not change the visual language.
+Do not break subthread routing, return-to-main behavior, images, or navigation.
+Only reorganize pacing and remove redundancy.
+
+SPECIFIC CHANGES:
+
+1. Move “METHOD NOTE — Start Somewhere Small”
+Move it from before 01 to after 02 — Wood of the Gods.
+
+New order:
+01 — A Street We Did Not Know
+02 — Wood of the Gods
+METHOD NOTE — Start Somewhere Small
+03 — A Vision to Transpose
+
+2. Edit 01 — A Street We Did Not Know
+Keep this section focused on:
+- Christmas Tree Lane
+- the deodar cedars
+- the Eaton Fire
+- the trees surviving
+- the beginning question
+
+Remove the early [Partial Trace] paragraph about the laborers being “of Chinese and Spanish descent.”
+Remove “The trees were photographed, celebrated, and remembered. The people who planted them were not” from 01.
+
+Save that reveal for 05.
+
+3. Strengthen 05 — The Labor the Archive Failed to Hold
+This should be the central hinge of the website.
+
+Include:
+- In 1885, the seedlings were planted along Santa Rosa Avenue.
+- Thomas Hoag was named.
+- The landowners were named.
+- The laborers were described only once as being “of Chinese and Spanish descent.”
+- No names.
+- No photographs.
+- No wage records.
+- No full account.
+- The archive stops there.
+
+Place this line here:
+The trees were remembered.
+The workers were not.
+
+Make this section slow, dramatic, and visually important.
+
+4. Move “METHOD NOTE — When Nothing Appears”
+Move it to after 09 — The Closest Traces.
+
+Current placement before 08 interrupts the evidence trail too early.
+The reader should first see:
+08 — A Nearby Trace
+09 — The Closest Traces
+then the method note about absence.
+
+5. Reduce interruptions between 07 and 08
+After 07 — What the Archive Keeps, do not stack too many portals before Sphinx Ranch.
+
+Preferred order:
+07 — What the Archive Keeps
+METHOD NOTE — Handling the Record
+08 — A Nearby Trace
+09 — The Closest Traces
+METHOD NOTE — When Nothing Appears
+PULL THIS THREAD — The Work of Looking
+PULL THIS THREAD — Black Community and Archive Silence
+
+6. Fix 09 — The Closest Traces image logic
+Use Fair Oaks Ranch / Chinese agricultural laborer imagery for 09.
+Do not use a Christmas Tree Lane night image for this section unless it is a transitional background.
+The visual should support the idea of “closest traces” of Chinese labor in the San Gabriel foothills.
+
+7. Merge the ending
+Remove duplication between:
+- 11 — The Archive Is Unfinished
+- Method Note — The Archive Is Unfinished
+- Your Turn
+- What We Would Still Like to Know
+
+Create one strong final sequence:
+
+11 — The Archive Is Unfinished
+Many of our questions remain unanswered. Some may have no answers left. Some might — and for those, we might need you.
+
+Include the four questions:
+- Who planted the deodars?
+- What did Thomas Hoag know about the workers?
+- What did Altadena’s Black community look like in daily life?
+- Where exactly were the Tongva settlements in Altadena?
+
+Then end with:
+Your question is as valid as ours was.
+Start somewhere small, and follow what nags at you.
+
+Keep the contribution form after this section.
+
+8. Keep Sources / Archive Index separate
+Sources should remain as an index, not part of the emotional ending.
+Do not let the final story dissolve into a long bibliography.
+
+FINAL STRUCTURE:
+Hero
+00 — Ten Weeks of Archives
+01 — A Street We Did Not Know
+02 — Wood of the Gods
+METHOD NOTE — Start Somewhere Small
+03 — A Vision to Transpose
+PULL THIS THREAD — Imagined Altadenas
+04 — The Seeds Arrive
+PULL THIS THREAD — Land and Its Claims
+05 — The Labor the Archive Failed to Hold
+METHOD NOTE — What the Archive Makes Visible
+06 — A Driveway to Nowhere
+07 — What the Archive Keeps
+METHOD NOTE — Handling the Record
+08 — A Nearby Trace
+09 — The Closest Traces
+METHOD NOTE — When Nothing Appears
+PULL THIS THREAD — The Work of Looking
+PULL THIS THREAD — Black Community and Archive Silence
+10 — The Trees Remain
+PULL THIS THREAD — Fire
+PULL THIS THREAD — Poppies
+11 — The Archive Is Unfinished
+Contribute
+Sources
+About
+
+FINAL EFFECT:
+The reader should feel the investigation opening gradually:
+first the street,
+then the tree,
+then the imagined landscape,
+then the seed network,
+then the missing labor,
+then the archive’s bias,
+then the partial traces,
+then the unfinished invitation.

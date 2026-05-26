@@ -39,30 +39,7 @@ export default function ContributeSection() {
           color: "hsl(0 55% 42%)",
         }}
       >
-        What We Would Still Like to Know
-      </p>
-
-      <h2
-        className="mb-6 font-normal"
-        style={{
-          fontFamily: "'Cormorant Garamond', Georgia, serif",
-          fontSize: "clamp(1.5rem, 3.5vw, 2.1rem)",
-          lineHeight: 1.2,
-        }}
-      >
-        Many of our questions remain unanswered.
-      </h2>
-
-      <p
-        className="mb-10"
-        style={{
-          fontFamily: "'Cormorant Garamond', Georgia, serif",
-          fontSize: "1.0625rem",
-          lineHeight: 1.85,
-          color: "hsl(30 10% 22%)",
-        }}
-      >
-        Some may have no answers left. But some might — and for those, we might need you.
+        Open Questions
       </p>
 
       {/* Questions */}
@@ -288,58 +265,6 @@ export default function ContributeSection() {
         </form>
       )}
 
-      {/* Your Turn section */}
-      <div className="mt-20">
-        <hr className="border-0 mb-8" style={{ borderTop: "1px solid hsl(30 10% 80%)" }} />
-
-        <p
-          className="mb-4"
-          style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.65rem",
-            letterSpacing: "0.18em",
-            textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
-          }}
-        >
-          Your Turn
-        </p>
-
-        <h3
-          className="mb-6 font-normal"
-          style={{
-            fontFamily: "'Cormorant Garamond', Georgia, serif",
-            fontSize: "clamp(1.3rem, 3vw, 1.8rem)",
-            lineHeight: 1.25,
-          }}
-        >
-          What Story Do You Want to Tell?
-        </h3>
-
-        <div className="space-y-5 mb-8">
-          <p
-            style={{
-              fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "1.0625rem",
-              lineHeight: 1.85,
-              color: "hsl(30 10% 22%)",
-            }}
-          >
-            This project began with a tree and a nagging question, and it led us to many more questions than we started with. What we have built here is not an authoritative account of Altadena. It is one story, shaped by our own obsessions, our positionality as outsiders, our particular fascination with what archives keep and what they forget.
-          </p>
-          <p
-            style={{
-              fontFamily: "'Cormorant Garamond', Georgia, serif",
-              fontSize: "1.0625rem",
-              lineHeight: 1.85,
-              color: "hsl(30 10% 22%)",
-            }}
-          >
-            There are so many stories in this landscape, and you can tell them. Your question is as valid as ours was. Start somewhere small, and follow what nags at you.
-          </p>
-        </div>
-
-      </div>
     </motion.section>
   );
 }
