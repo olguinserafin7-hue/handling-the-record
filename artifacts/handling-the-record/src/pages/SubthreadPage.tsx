@@ -4,6 +4,53 @@ import { subthreads } from "../data/subthreads";
 import type { SubthreadSection, InlineExternalLink } from "../data/subthreads";
 import { markReturnToMain } from "../lib/scrollRestore";
 
+function externalLinkNode(
+  link: InlineExternalLink,
+  key: string | number,
+): React.ReactNode {
+  return (
+    <a
+      key={key}
+      className="inline-thread-link"
+      href={link.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={link.ariaLabel}
+    >
+      {link.word}
+    </a>
+  );
+}
+
+function renderLineWithExternalLinks(
+  line: string,
+  links: InlineExternalLink[],
+): React.ReactNode {
+  const hits: { start: number; end: number; link: InlineExternalLink }[] = [];
+  for (const link of links) {
+    const idx = line.indexOf(link.word);
+    if (idx === -1) continue;
+    hits.push({ start: idx, end: idx + link.word.length, link });
+  }
+  hits.sort((a, b) => a.start - b.start);
+  const placed: typeof hits = [];
+  for (const h of hits) {
+    if (placed.length === 0 || h.start >= placed[placed.length - 1]!.end) {
+      placed.push(h);
+    }
+  }
+  if (placed.length === 0) return line;
+  const nodes: React.ReactNode[] = [];
+  let cursor = 0;
+  placed.forEach((h, i) => {
+    if (h.start > cursor) nodes.push(line.slice(cursor, h.start));
+    nodes.push(externalLinkNode(h.link, `ext-${i}`));
+    cursor = h.end;
+  });
+  if (cursor < line.length) nodes.push(line.slice(cursor));
+  return <>{nodes}</>;
+}
+
 function renderLineWithExternalLink(
   line: string,
   link: InlineExternalLink | undefined,
@@ -15,15 +62,7 @@ function renderLineWithExternalLink(
   return (
     <>
       {before}
-      <a
-        className="inline-thread-link"
-        href={link.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={link.ariaLabel}
-      >
-        {link.word}
-      </a>
+      {externalLinkNode(link, "ext")}
       {after}
     </>
   );
@@ -59,7 +98,9 @@ function Section({ section }: { section: SubthreadSection }) {
           >
             {para.split("\n").map((line, li, arr) => (
               <span key={li}>
-                {renderLineWithExternalLink(line, section.inlineExternalLink)}
+                {section.inlineExternalLinks && section.inlineExternalLinks.length > 0
+                  ? renderLineWithExternalLinks(line, section.inlineExternalLinks)
+                  : renderLineWithExternalLink(line, section.inlineExternalLink)}
                 {li < arr.length - 1 && <br />}
               </span>
             ))}

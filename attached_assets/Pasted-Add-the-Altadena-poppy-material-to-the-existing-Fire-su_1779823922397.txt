@@ -1,0 +1,61 @@
+Add the Altadena poppy material to the existing Fire subthread.
+
+TARGET PAGE:
+/subthreads/fire
+
+PLACEMENT:
+Add this as the closing section after the fire ecology / chaparral section.
+
+SECTION TITLE:
+Poppies After Fire
+
+SECTION DECK:
+After the Eaton Fire, recovery appeared through seeds: dormant, scattered, waiting for disturbance.
+
+BODY TEXT:
+After the 2025 fire, René Amy, who had lost his own home, sowed 250 million poppy seeds across the fire-scarred lots of Altadena. The poppies bloomed in spring 2026.
+
+Poppy seeds can lie dormant in the soil for years, waiting for the disturbance that opens them. Fire is their condition, here again. Each thing waits for what will make it possible.
+
+SOURCE / LINK SENTENCE:
+Embed the external links directly into the text, not as raw URLs:
+
+The Great Altadena Poppy Project documented the effort, and Smithsonian Magazine later reported on how Altadena residents turned to native plants after the fires.
+
+Make “The Great Altadena Poppy Project” link to:
+https://pasadenajaycees.org/poppy/
+
+Make “Smithsonian Magazine” link to:
+https://www.smithsonianmag.com/science-nature/in-altadena-residents-look-to-native-plants-to-help-buffer-homes-from-fire-and-clean-up-toxic-contaminants-180987512/
+
+SOURCE LIST:
+Add these to the Fire subthread source list:
+
+- EXTERNAL LINK: The Great Altadena Poppy Project.
+- EXTERNAL LINK: Amber X. Chen — After the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil — 2025 — Smithsonian Magazine.
+
+STYLE:
+Keep the same editorial style as the Fire subthread:
+- warm ivory background
+- serif body text
+- small uppercase labels
+- thin rules
+- quiet captions
+- no app-like cards
+- no default blue links
+- no visible raw URLs
+
+LINK STYLE:
+External links should:
+- inherit text color
+- no blue default styling
+- subtle dotted underline only on hover/focus
+- open in a new tab with target="_blank" and rel="noopener noreferrer"
+
+IMAGE:
+If I upload poppy-related images, place one near this section with a quiet caption.
+
+IMPORTANT:
+Do not add this to the main homepage.
+Do not create a separate Poppies subthread unless I ask.
+Keep it inside the Fire subthread as the closing movement: fire, chaparral, dormancy, return.
