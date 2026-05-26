@@ -7,6 +7,7 @@ export interface PullThreadPanel {
   caption?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
 }
 
 export interface PullThreadModule {
@@ -44,10 +45,12 @@ export const pullThreads: Record<string, PullThreadModule> = {
         kind: "beat",
         eyebrow: "Octavia Butler · Martine Syms",
         title: "Speculative futures, returning to the place",
-        body: "Octavia Butler imagined Altadena as the burning ground of Parable of the Sower. Martine Syms kept returning to it as a site of Black domestic life. The neighborhood keeps being rewritten — not just as it was, but as it could be.",
-        image: "/images/imagined-altadenas/martine-syms-zane-grey-quote.png",
-        imageAlt: "Martine Syms, referencing Zane Grey, on Altadena",
-        caption: "Martine Syms",
+        body: "Octavia Butler imagined Altadena through speculative fiction and disaster futures — the burning ground of Parable of the Sower. Martine Syms keeps returning to Altadena as a site of Black domestic life, memory, and future-making. The neighborhood is repeatedly rewritten — through literature, image, and place — not just as it was, but as it could be.",
+        image: "/images/imagined-altadenas/martine-syms-solitude.webp",
+        imageAlt:
+          "Title page of Martine Syms's online publication 'Solitude' — the word SOLITUDE set over a photograph of Altadena foothills with rising smoke from a fire, palm trees and stucco houses in the foreground.",
+        imageFit: "contain",
+        caption: "Martine Syms — Solitude — Online publication — 2015.",
       },
       {
         id: "imag-outro",

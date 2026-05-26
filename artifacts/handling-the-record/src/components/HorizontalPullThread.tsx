@@ -254,8 +254,9 @@ function BeatPanel({ panel }: { panel: PullThreadPanel }) {
             style={{
               width: "100%",
               aspectRatio: "4 / 3",
-              background: `url('${panel.image}') center/cover no-repeat hsl(30 8% 14%)`,
-              filter: "grayscale(20%)",
+              background: `url('${panel.image}') center/${panel.imageFit ?? "cover"} no-repeat hsl(30 8% 14%)`,
+              filter:
+                panel.imageFit === "contain" ? "none" : "grayscale(20%)",
             }}
             role="img"
             aria-label={panel.imageAlt ?? ""}
