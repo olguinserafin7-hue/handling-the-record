@@ -135,22 +135,25 @@ function DarkBeat({
             const hasLink = Boolean(
               beat.inlineThreadLink || beat.inlineExternalLink,
             );
+            const baseStyle: React.CSSProperties = {
+              fontFamily:
+                "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+              fontWeight: 300,
+              letterSpacing: "-0.02em",
+              color: "#f2ede4",
+              whiteSpace: "pre-line",
+              textAlign: beat.align === "center" ? "center" : "left",
+            };
+            const sizeStyle: React.CSSProperties = hasLink
+              ? {}
+              : {
+                  fontSize: "clamp(1.5rem, 3vw, 2.4rem)",
+                  lineHeight: 1.25,
+                };
             return (
               <h2
                 className={hasLink ? "linked-story-beat" : undefined}
-                style={{
-                  fontFamily:
-                    "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-                  fontSize: hasLink
-                    ? "clamp(2rem, 5.5vw, 4.8rem)"
-                    : "clamp(1.5rem, 3vw, 2.4rem)",
-                  fontWeight: 300,
-                  lineHeight: hasLink ? 1.05 : 1.25,
-                  letterSpacing: "-0.02em",
-                  color: "#f2ede4",
-                  whiteSpace: "pre-line",
-                  textAlign: beat.align === "center" ? "center" : "left",
-                }}
+                style={{ ...baseStyle, ...sizeStyle }}
               >
                 {headlineContent}
               </h2>
