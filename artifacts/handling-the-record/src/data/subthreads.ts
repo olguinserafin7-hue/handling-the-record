@@ -1557,11 +1557,51 @@ export const subthreads: Subthread[] = [
         content:
           "These plants evolved with fire cycles of roughly thirty to one hundred years: time enough to mature, produce seeds, and rebuild their reserves. When fires arrive too frequently, the plants cannot complete their cycle. Chaparral converts to non-native grassland. Something that took thousands of years to develop can disappear within a generation. The archive has no photograph of that conversion. It happens too slowly and too quickly at once.",
       },
+
+      { type: "heading", content: "Poppies After Fire" },
+      {
+        type: "text",
+        content:
+          "After the Eaton Fire, recovery appeared through seeds: dormant, scattered, waiting for disturbance.",
+      },
+      {
+        type: "text",
+        content:
+          "After the 2025 fire, Ren\u00e9 Amy, who had lost his own home, sowed 250 million poppy seeds across the fire-scarred lots of Altadena. The poppies bloomed in spring 2026.",
+      },
+      {
+        type: "text",
+        content:
+          "Poppy seeds can lie dormant in the soil for years, waiting for the disturbance that opens them. Fire is their condition, here again. Each thing waits for what will make it possible.",
+      },
+      {
+        type: "text",
+        content:
+          "The Great Altadena Poppy Project documented the effort across the burn footprint.",
+        inlineExternalLink: {
+          word: "The Great Altadena Poppy Project",
+          href: "https://pasadenajaycees.org/poppy/",
+          ariaLabel:
+            "Open The Great Altadena Poppy Project (Pasadena Jaycees)",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "Smithsonian Magazine later reported on how Altadena residents turned to native plants after the fires \u2014 to shield homes from future flames and to help clean contaminated soil.",
+        inlineExternalLink: {
+          word: "Smithsonian Magazine",
+          href: "https://www.smithsonianmag.com/science-nature/in-altadena-residents-look-to-native-plants-to-help-buffer-homes-from-fire-and-clean-up-toxic-contaminants-180987512/",
+          ariaLabel:
+            "Open Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants to Help Shield Homes From Flames and Clean Contaminated Soil\u201D \u2014 Smithsonian Magazine, 2025",
+        },
+      },
+
       {
         type: "archive-note",
         archiveStatus: "partial",
         archiveNote:
-          "Photographs from the 1924 San Gabriel fire (USC), the 1933\u20131935 sequence of Mt Lukens, Brown Mtn, and La Vi\u00f1a fires (Altadena Heritage; UCLA Daily News Negatives; Herald Examiner Collection at LAPL; Los Angeles Times Photographic Collection at UCLA), the 1959 Valley Times night-fire image (LAPL), and ecology references from the Wieslander Vegetation Type Mapping Collection (UC Berkeley) and the National Park Service. Additional events referenced in text \u2014 the 1954 Eaton Wash Dam fire survey (USC), the 1993 fires, Luis Sinco\u2019s 2009 Station Fire (Los Angeles Times), and the 2025 Eaton Fire \u2014 are part of the same returning record but not reproduced here.",
+          "Photographs from the 1924 San Gabriel fire (USC), the 1933\u20131935 sequence of Mt Lukens, Brown Mtn, and La Vi\u00f1a fires (Altadena Heritage; UCLA Daily News Negatives; Herald Examiner Collection at LAPL; Los Angeles Times Photographic Collection at UCLA), the 1959 Valley Times night-fire image (LAPL), and ecology references from the Wieslander Vegetation Type Mapping Collection (UC Berkeley) and the National Park Service. Recovery references: The Great Altadena Poppy Project; Amber X. Chen, \u201CAfter the L.A. Fires, Locals Turn to Native Plants\u2026\u201D (Smithsonian Magazine, 2025). Additional events referenced in text \u2014 the 1954 Eaton Wash Dam fire survey (USC), the 1993 fires, Luis Sinco\u2019s 2009 Station Fire (Los Angeles Times), and the 2025 Eaton Fire \u2014 are part of the same returning record but not reproduced here.",
       },
     ],
   },
