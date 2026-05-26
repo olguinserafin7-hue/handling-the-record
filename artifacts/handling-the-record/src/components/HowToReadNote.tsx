@@ -7,19 +7,14 @@ export default function HowToReadNote() {
     margin: 0,
   };
 
-  const inlineRedLabel: React.CSSProperties = {
-    fontFamily: "'IBM Plex Sans', sans-serif",
-    fontSize: "0.7em",
-    letterSpacing: "0.2em",
-    textTransform: "uppercase",
-    color: "hsl(0 55% 42%)",
-  };
-
-  const inlineThreadLabel: React.CSSProperties = {
+  const inlineLabel: React.CSSProperties = {
+    display: "inline-block",
+    margin: "0 0.35em",
     fontFamily: "'IBM Plex Sans', sans-serif",
     fontSize: "0.72em",
     letterSpacing: "0.14em",
     textTransform: "uppercase",
+    whiteSpace: "nowrap",
     color: "#9d3b32",
   };
 
@@ -94,8 +89,7 @@ export default function HowToReadNote() {
       <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
-            When a <span style={inlineThreadLabel}>Follow a Thread</span>{" "}
-            section appears, it opens a subthread: a deeper path into land,
+            When a <span style={inlineLabel}>Follow a Thread</span>section appears, it opens a subthread: a deeper path into land,
             water, fire, Black community memory, imagined Altadenas, or the
             work of looking itself. You can enter a subthread and return to
             the same place in the main story.
@@ -107,7 +101,7 @@ export default function HowToReadNote() {
       <div style={beatWrap}>
         <div style={beatColumn}>
           <p style={serifBody}>
-            When a <span style={inlineRedLabel}>Method Note</span> appears,
+            When a <span style={inlineLabel}>Method Note</span>appears,
             the story turns toward process — how the record was handled, how
             a question became boxes, folders, labels, partial traces, and
             absences, and how a reader might begin a search of their own.
