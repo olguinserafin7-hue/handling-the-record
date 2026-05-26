@@ -138,6 +138,17 @@ const deodar: Chapter = {
         "USDA seed distribution records document the transfer of Cedrus deodara through federal horticultural networks in the 1880s. The same network moved seeds and seedlings across the continent, facilitating settler-colonial agricultural transformation.",
     },
     {
+      id: "deodar-pivot",
+      type: "text",
+      align: "left",
+      inlineThreadLink: {
+        word: "what already lived here",
+        slug: "what-lives-here",
+        tooltip: "Follow thread: What Lives Here",
+      },
+      body: "Before asking how a Himalayan tree arrived on a California street, it is worth asking what already lived here.",
+    },
+    {
       id: "deodar-5",
       type: "text",
       align: "left",
