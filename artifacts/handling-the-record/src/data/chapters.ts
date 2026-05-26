@@ -299,7 +299,12 @@ const mansion: Chapter = {
   id: "mansion",
   chapterLabel: "06 — A Driveway to Nowhere",
   title: "A Driveway to Nowhere",
-  theme: "light",
+  theme: "dark-sticky",
+  image: "/images/christmas-tree-lane/santa-rosa-postcard-ppl.webp",
+  imageAlt:
+    "Hand-tinted postcard, Santa Rosa Avenue, Altadena — the avenue of deodar cedars in full canopy with the San Gabriel Mountains in the distance and an early automobile on the road.",
+  imageCredit: "Pasadena Public Library — Santa Rosa Avenue postcard",
+  overlayOpacity: 0.4,
   beats: [
     {
       id: "mansion-1",
