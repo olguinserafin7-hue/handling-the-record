@@ -236,16 +236,16 @@ html.is-restoring-scroll body {
 }
 
 .inline-thread-link {
-  color: inherit;
+  color: #9d3b32;
   text-decoration: underline;
   text-decoration-style: dotted;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(140, 55, 45, 0.65);
+  text-decoration-color: rgba(157, 59, 50, 0.85);
   cursor: pointer;
   transition: color 0.18s ease, text-decoration-color 0.18s ease;
 }
 .inline-thread-link:hover {
-  color: #8c372d;
-  text-decoration-color: #8c372d;
+  color: #7f2f28;
+  text-decoration-color: #7f2f28;
 }

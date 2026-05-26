@@ -1,0 +1,80 @@
+Fix the inline Mountains link on the word “Himalayas” in 02 — Wood of the Gods.
+
+CURRENT ISSUE:
+The paragraph appears, but the word “Himalayas” does not visibly read as a clickable embedded link. I need the word itself to be clickable and visibly styled as an inline thread link.
+
+TARGET SECTION:
+02 — WOOD OF THE GODS
+
+TARGET PARAGRAPH:
+European botanists arrived in the Himalayas in the early nineteenth century and found a tree already named, already sacred, already known. They gave it a Latin classification and preserved the original word inside it — and all its poetry.
+
+REQUIRED CHANGE:
+Render the word “Himalayas” as an actual clickable link to the Mountains subthread.
+
+The sentence should render like:
+European botanists arrived in the [Himalayas] in the early nineteenth century...
+
+Only the word “Himalayas” should be linked.
+
+LINK TARGET:
+Use the existing Mountains subthread route.
+If it exists, use:
+/subthreads/mountains
+
+If the route uses a different slug, find the existing Mountains subthread slug and link to that.
+
+IMPORTANT:
+Do not just add a tooltip.
+Do not just style the word.
+Make it a real clickable link or button that navigates to the Mountains subthread.
+
+RETURN BEHAVIOR:
+When clicked, save the current main-thread scroll position using the same return-to-main logic used by the existing subthread portals.
+When returning from the Mountains subthread, return to this same place in 02 — Wood of the Gods.
+
+VISUAL STYLE:
+Make the link clearly visible for now so I can confirm it works.
+
+Use:
+- muted red text
+- dotted underline
+- underline offset
+- pointer cursor
+- hover state
+
+Suggested CSS:
+
+.inline-thread-link {
+  color: #9d3b32;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(157, 59, 50, 0.85);
+  cursor: pointer;
+}
+
+.inline-thread-link:hover {
+  color: #7f2f28;
+  text-decoration-color: #7f2f28;
+}
+
+IMPLEMENTATION:
+Find the actual component rendering the 02 — Wood of the Gods paragraph. It may be in a chapter data file, LightChapter component, MainStoryPage, or storyItems array.
+
+If the paragraph is currently stored as a plain string, convert this one paragraph to support inline JSX / rich text / inlineLinks.
+
+Example desired rendering:
+
+European botanists arrived in the <InlineThreadLink slug="mountains">Himalayas</InlineThreadLink> in the early nineteenth century and found a tree already named, already sacred, already known. They gave it a Latin classification and preserved the original word inside it — and all its poetry.
+
+If there is already an InlineThreadLink component, use it.
+If not, create one.
+
+DEBUG CHECK:
+After updating, confirm:
+1. The word “Himalayas” appears in muted red with a dotted underline.
+2. The cursor changes on hover.
+3. Clicking it navigates to the Mountains subthread.
+4. Returning from the subthread brings the reader back to 02 — Wood of the Gods.
