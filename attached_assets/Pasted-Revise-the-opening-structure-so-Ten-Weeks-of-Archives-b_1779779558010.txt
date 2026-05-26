@@ -1,0 +1,67 @@
+Revise the opening structure so “Ten Weeks of Archives” becomes the first main-thread chapter.
+
+CURRENT ISSUE:
+Right now “Ten Weeks of Archives” and “How to Read This Site” feel like separate intro blocks. I want them merged so the opening feels cleaner and more intentional.
+
+GOAL:
+Make “00 — Ten Weeks of Archives” the first main-thread section, and use the “How to Read This Site” text as the main body text of that section.
+
+STRUCTURE:
+After the hero and thesis beat, show one clean intro section:
+
+Small label:
+00 — TEN WEEKS OF ARCHIVES
+
+Title:
+Ten Weeks of Archives
+
+Subtitle / metadata:
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+
+Names:
+Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres
+
+Body text:
+This story moves along three related paths. The main thread follows Christmas Tree Lane backward: from the surviving deodars, to Woodbury’s vision, to the seed network, to the workers the archive barely recorded. The method notes pause the story to show how the record was handled: how a question became boxes, folders, labels, partial traces, and absences.
+
+When a PULL THIS THREAD section appears, it opens a subthread: a deeper path into land, water, fire, Black community memory, imagined Altadenas, or the work of looking itself. You can enter a subthread and return to the same point in the main story.
+
+When a METHOD NOTE appears, the site turns toward process — how we searched, what we found, what we failed to find, and how you might begin a search of your own.
+
+DESIGN:
+Make this section feel like a main-thread chapter, not an app instruction panel.
+
+Use:
+- warm ivory background
+- generous vertical spacing
+- small uppercase label
+- large serif title
+- project metadata below title
+- names below metadata
+- body text in a readable serif column
+- thin rule or subtle left rule if needed
+- no card shadow
+- no button styling
+- no bright red body text
+
+TYPOGRAPHY:
+Keep “PULL THIS THREAD” and “METHOD NOTE” in small muted red uppercase styling within the paragraph.
+Keep the rest charcoal / serif.
+
+REMOVE:
+Remove the separate standalone “How to Read This Site” block if it remains after this merge.
+Do not duplicate the same explanation twice.
+
+ORDER AFTER CHANGE:
+1. Hero
+2. Thesis beat:
+   The trees were remembered.
+   The workers were not.
+3. 00 — Ten Weeks of Archives
+4. Start Somewhere Small
+5. A Street We Did Not Know
+6. Continue the main story
+
+IMPORTANT:
+Do not break scrolling behavior, subthread routing, return-to-main-thread behavior, or existing images.
+Only merge the intro/how-to-read content into the 00 main-thread section.

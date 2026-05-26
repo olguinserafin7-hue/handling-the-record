@@ -52,7 +52,7 @@ export type StoryItem =
 const thesis: Chapter = {
   id: "thesis",
   chapterLabel: "",
-  title: "Ten Weeks of Archives",
+  title: "",
   theme: "light",
   beats: [
     {
@@ -60,19 +60,6 @@ const thesis: Chapter = {
       type: "quote",
       align: "center",
       headline: "The trees were remembered.\nThe workers were not.",
-    },
-    {
-      id: "thesis-2",
-      type: "text",
-      align: "center",
-      body: "We entered the archive through a street lined with surviving deodars. We left with a set of questions about land, labor, memory, and the people the archive barely recorded.",
-    },
-    {
-      id: "thesis-3",
-      type: "text",
-      align: "center",
-      label: "00 — Ten Weeks of Archives",
-      body: "A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.\nEvan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres",
     },
   ],
 };
@@ -542,7 +529,6 @@ export const storyItems: StoryItem[] = [
   // ACT I — THE QUESTION
   { kind: "chapter", data: thesis },
   { kind: "howToRead" },
-  { kind: "chapter", data: ctl },
   {
     kind: "interlude",
     data: {
@@ -553,6 +539,7 @@ export const storyItems: StoryItem[] = [
         "What place, object, name, or story in your own community would you want to follow?",
     },
   },
+  { kind: "chapter", data: ctl },
 
   // ACT II — FOLLOWING THE THREAD
   { kind: "chapter", data: deodar },
