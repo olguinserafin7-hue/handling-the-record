@@ -520,6 +520,16 @@ export const subthreads: Subthread[] = [
         content:
           "The line that had begun as a surveyor's pencil stroke in the 1840s — Lake Avenue — became, in the twentieth century, a de facto racial boundary. West of Lake was accessible, and therefore where Black families came when elsewhere was closed.\n\nThe same geography that shaped the planting of the deodars in 1885 continued to shape who could live in Altadena a century later.",
       },
+      {
+        type: "text",
+        content:
+          "Today, on land still shaped by these older claims, neighbors exchange seeds through the Altadena Seed Library — a small contemporary practice of returning plants to common circulation.",
+        inlineExternalLink: {
+          word: "Altadena Seed Library",
+          href: "https://www.altadenaseedlibrary.com/",
+          ariaLabel: "Open the Altadena Seed Library website",
+        },
+      },
     ],
   },
 
