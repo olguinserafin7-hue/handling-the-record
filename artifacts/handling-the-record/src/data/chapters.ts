@@ -630,7 +630,7 @@ export const storyItems: StoryItem[] = [
   },
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
-  { kind: "portal", slug: "black-community-archive-silence" },
+  { kind: "pullThread", slug: "black-community-archive-silence" },
   {
     kind: "interlude",
     data: {
