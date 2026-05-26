@@ -818,6 +818,80 @@ export const subthreads: Subthread[] = [
           "Acorn woodpecker (Melanerpes formicivorus) at a granary tree.",
       },
 
+      { type: "heading", content: "The plants that were there first" },
+      {
+        type: "text",
+        content:
+          "European botanists began classifying the chaparral of the San Gabriel Mountains in the 1850s. Among them was Charles Christopher Parry, whose name persists in several plants he collected in these canyons: Delphinium parryi, Parry's larkspur, still growing in the same places where he gathered specimens nearly two centuries ago. The University and Jepson Herbaria hold pressed specimens collected specifically at Altadena \u2014 fragile sheets from Rubio Canyon, Millard Canyon, and the slopes above Echo Mountain, mounted on archival paper and labeled in pencil with the canyon and the elevation where they were gathered.",
+      },
+      {
+        type: "text",
+        content:
+          "The manzanita (Arctostaphylos glandulosa) stores energy in a woody root burl underground. The above-ground shrub can burn entirely and the plant will resprout. The canyon dudleya (Dudleya cymosa) grows from rock faces and cliff edges, holding water in its leaves through the long dry summers. It is found in the San Gabriel Mountains and almost nowhere else. The paintbrush (Castilleja applegatei) is semi-parasitic, drawing nutrients from the roots of neighboring plants \u2014 an organism whose life depends on relations the eye cannot see, on a community older than any deed.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/delphinium-parryi-rubio-canyon-1918.png",
+        imageAuthor: "Frank W. Peirson",
+        imageCaption: "Delphinium parryi, Rubio Canyon, Altadena.",
+        imageDate: "1918",
+        imageInstitution:
+          "University and Jepson Herbaria Specimen Portal, University of California, Berkeley",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/arctostaphylos-glandulosa-altadena-1918.png",
+        imageAuthor: "Frank W. Peirson",
+        imageCaption: "Arctostaphylos glandulosa, Altadena.",
+        imageDate: "1918",
+        imageInstitution:
+          "University and Jepson Herbaria Specimen Portal, University of California, Berkeley",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/delphinium-cardinale-rubio-canyon-1918.png",
+        imageAuthor: "Frank W. Peirson",
+        imageCaption: "Delphinium cardinale, Rubio Canyon, Altadena.",
+        imageDate: "1918",
+        imageInstitution:
+          "University and Jepson Herbaria Specimen Portal, University of California, Berkeley",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/what-lives-here/dudleya-cymosa-millard-canyon-2003.png",
+        imageAuthor: "Dean W. Taylor",
+        imageCaption: "Dudleya cymosa, Millard Canyon, Altadena.",
+        imageDate: "2003",
+        imageInstitution:
+          "University and Jepson Herbaria Specimen Portal, University of California, Berkeley",
+      },
+      {
+        type: "text",
+        content:
+          "Parry's own field notebooks from 1849\u20131850 survive in the Charles Christopher Parry Collection at Iowa State University Library \u2014 the original handwritten record of a botanist moving through California, naming what he found.",
+        inlineExternalLink: {
+          word: "Charles Christopher Parry Collection",
+          href: "https://digitalcollections.lib.iastate.edu/ccparry/",
+          ariaLabel:
+            "Open the Charles Christopher Parry Collection at Iowa State University Library",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "For a living catalog of what still grows in these canyons today, the Eaton Canyon Nature Center Associates maintain a Plants of Eaton Canyon list \u2014 a continuation, in a quieter register, of the work Parry began.",
+        inlineExternalLink: {
+          word: "Plants of Eaton Canyon",
+          href: "https://www.ecnca.org/plants-2/",
+          ariaLabel:
+            "Open the Plants of Eaton Canyon list, Eaton Canyon Nature Center Associates",
+        },
+      },
+
       {
         type: "pull-quote",
         quote:
@@ -826,7 +900,7 @@ export const subthreads: Subthread[] = [
       {
         type: "text",
         content:
-          "These creatures carry knowledge of this landscape that no document holds: the reliable streams, the productive slopes, the corridors that remain passable after fire.",
+          "These creatures \u2014 and these plants \u2014 carry knowledge of this landscape that no document holds: the reliable streams, the productive slopes, the corridors that remain passable after fire.",
       },
     ],
   },
