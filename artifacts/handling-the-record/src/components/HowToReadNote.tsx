@@ -37,13 +37,18 @@ export default function HowToReadNote() {
       style={{
         background: "hsl(40 30% 94%)",
         padding: "clamp(5rem, 12svh, 8rem) 0 clamp(5rem, 12svh, 8rem)",
+        position: "relative",
       }}
     >
-      {/* Small chapter label */}
+      {/* Sticky chapter label — stays visible while beats scroll past */}
       <div
         style={{
+          position: "sticky",
+          top: "5rem",
+          zIndex: 2,
           padding: "0 clamp(1.5rem, 6vw, 5rem)",
           marginBottom: "clamp(4rem, 10svh, 7rem)",
+          pointerEvents: "none",
         }}
       >
         <p
@@ -53,8 +58,12 @@ export default function HowToReadNote() {
             fontWeight: 500,
             letterSpacing: "0.28em",
             textTransform: "uppercase",
-            color: "hsl(30 10% 35%)",
+            color: "hsl(30 10% 45%)",
             margin: 0,
+            display: "inline-block",
+            background: "hsl(40 30% 94% / 0.92)",
+            backdropFilter: "blur(2px)",
+            padding: "0.4rem 0.6rem 0.4rem 0",
           }}
         >
           00 — Ten Weeks of Archives

@@ -1,0 +1,67 @@
+Revise Chapter 00 so the small label “00 — TEN WEEKS OF ARCHIVES” stays visible while the intro text beats scroll.
+
+CURRENT PROBLEM:
+The Chapter 00 intro text is now spaced better, but the small label disappears as the user scrolls through the explanatory beats. I want the label to remain present so the reader knows they are still inside Chapter 00.
+
+GOAL:
+Keep “00 — TEN WEEKS OF ARCHIVES” visible as a sticky chapter marker while the user scrolls through the Chapter 00 text beats.
+
+DO NOT bring back the large “Ten Weeks of Archives” title.
+Only keep the small label.
+
+BEHAVIOR:
+- The small label “00 — TEN WEEKS OF ARCHIVES” should stick near the top of the section while the Chapter 00 text scrolls.
+- It should stop sticking once Chapter 00 ends.
+- It should not overlap the fixed top navigation.
+- It should not overlap the body text.
+- It should feel like a quiet editorial chapter marker.
+
+LAYOUT:
+Use a two-column or rail layout if needed:
+
+Left/top rail:
+00 — TEN WEEKS OF ARCHIVES
+
+Main text column:
+Beat 1: main thread explanation
+Beat 2: PULL THIS THREAD explanation
+Beat 3: METHOD NOTE explanation
+Final beat: project line and names
+
+CSS direction:
+.chapter-00 {
+  position: relative;
+  min-height: 280vh;
+}
+
+.chapter-00-label {
+  position: sticky;
+  top: 96px;
+  z-index: 2;
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(30, 28, 24, 0.55);
+}
+
+.chapter-00-beat {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+If the label is currently above the beats, convert it into a sticky label inside the Chapter 00 wrapper.
+
+STYLE:
+- small uppercase
+- muted charcoal or gray
+- not red
+- no background box unless needed for legibility
+- align it consistently with the text column or slightly left of it
+- keep the warm ivory background
+
+IMPORTANT:
+Do not make the whole section sticky.
+Only the small chapter label should stay visible.
+The text beats should scroll normally with generous spacing.
+Do not change hero, navigation, images, subthread routing, or return-to-main-thread behavior.
