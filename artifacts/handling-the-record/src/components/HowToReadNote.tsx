@@ -46,11 +46,38 @@ export default function HowToReadNote() {
               margin: "0 0 1.4rem",
             }}
           >
-            This story moves along two paths. One follows Christmas Tree Lane
-            backward: from the surviving deodars, to Woodbury's vision, to the
-            seed network, to the workers the archive barely recorded. The
-            other follows our method: how a question became boxes, folders,
+            This story moves along three related paths. The main thread
+            follows Christmas Tree Lane backward: from the surviving deodars,
+            to Woodbury's vision, to the seed network, to the workers the
+            archive barely recorded. The method notes pause the story to show
+            how the record was handled: how a question became boxes, folders,
             labels, partial traces, and absences.
+          </p>
+          <p
+            style={{
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
+              fontSize: "clamp(1.05rem, 1.55vw, 1.22rem)",
+              lineHeight: 1.78,
+              color: "hsl(30 10% 22%)",
+              margin: "0 0 1.4rem",
+            }}
+          >
+            When a{" "}
+            <span
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.72em",
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                color: "hsl(0 55% 42%)",
+              }}
+            >
+              Pull This Thread
+            </span>{" "}
+            section appears, it opens a subthread: a deeper path into land,
+            water, fire, Black community memory, imagined Altadenas, or the
+            work of looking itself. You can enter a subthread and return to
+            the same point in the main story.
           </p>
           <p
             style={{
@@ -73,8 +100,9 @@ export default function HowToReadNote() {
             >
               Method Note
             </span>{" "}
-            appears, the story pauses to show how the record was handled — and
-            how you might begin a search of your own.
+            appears, the site turns toward process — how we searched, what we
+            found, what we failed to find, and how you might begin a search of
+            your own.
           </p>
         </div>
       </div>
