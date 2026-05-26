@@ -1054,12 +1054,95 @@ export const subthreads: Subthread[] = [
     id: "tongva-knowledge",
     slug: "tongva-knowledge",
     title: "Tongva Knowledge About This Landscape",
+    subtitle:
+      "Before the land was channeled, surveyed, sold, or planted with deodars, it was already known, tended, and inhabited.",
     threadLabel: "Subthread —",
     category: "Indigenous Knowledge",
-    status: "in-preparation",
     summary:
-      "Place names, plant uses, and seasonal practices held by Tongva descendants — and what the colonial archive could not hold.",
-    sections: [],
+      "Before the foothills were surveyed, irrigated, or planted with deodars, they were already known through Tongva practices of land management, oral knowledge, and seasonal care.",
+    openingImage:
+      "/images/tongva-knowledge/harrington-gabrielino-field-notes-p33.png",
+    openingImageCaption:
+      "Page of field notes on the Gabrielino people.",
+    openingImageAuthor: "John Peabody Harrington",
+    openingImageInstitution:
+      "National Museum of Natural History, Smithsonian Institution \u2014 1914\u20131922, 1933",
+    portalImage:
+      "/images/tongva-knowledge/harrington-gabrielino-field-notes-p33.png",
+    sections: [
+      { type: "heading", content: "Not a Blank Slate" },
+      {
+        type: "text",
+        content:
+          "The land Benjamin Eaton channeled in the 1860s was not a blank slate waiting for infrastructure. It had been managed for thousands of years by people who understood it in ways no irrigation canal could replicate.",
+      },
+
+      { type: "heading", content: "Landscape as Knowledge" },
+      {
+        type: "text",
+        content:
+          "The Tongva inhabited the San Gabriel foothills for thousands of years before the first Spanish expedition arrived in 1769. They did not simply live here; they managed the landscape actively, burning specific slopes in specific seasons to maintain the plant communities that provided food, fiber, and medicine. This practice kept the landscape in a state of productive diversity. The San Gabriel Mountains had an Indigenous dawn long before anyone thought to name them.",
+        inlineExternalLink: {
+          word: "an Indigenous dawn",
+          href: "https://www.pbssocal.org/shows/departures/the-indigenous-dawn-of-the-san-gabriel-mountains",
+          ariaLabel:
+            "Open Daniel Medina's PBS SoCal essay: The Indigenous Dawn of the San Gabriel Mountains",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "Anderson and Keeley's chapter Native Peoples' Relationship to the California Chaparral, in the Springer volume Valuing Chaparral, traces these burning practices and their ecological consequences in detail \u2014 a scholarly companion to what the oral record carries.",
+        inlineExternalLink: {
+          word:
+            "Native Peoples' Relationship to the California Chaparral",
+          href: "https://link.springer.com/chapter/10.1007/978-3-319-68303-4_4",
+          ariaLabel:
+            "Open Anderson and Keeley, Native Peoples' Relationship to the California Chaparral (Springer, 2018)",
+        },
+      },
+
+      { type: "heading", content: "Repertoire, Field Notes, and Distance" },
+      {
+        type: "text",
+        content:
+          "That knowledge is oral. It was transmitted as repertoire \u2014 body to body, season to season \u2014 and it survives now in fragments of field notes taken in the early twentieth century by J. P. Harrington, a linguist who recorded what the last fluent Tongva speakers remembered. Six thousand pages, held at the Smithsonian Institution in Washington, D.C., two thousand seven hundred miles from the land they document. We have not been able to consult them. They may hold more than we know.",
+        inlineExternalLink: {
+          word: "Six thousand pages",
+          href: "https://learninglab.si.edu/resources/view/216634",
+          ariaLabel:
+            "Open the John Peabody Harrington Papers: Gabrielino, Smithsonian Institution",
+        },
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/tongva-knowledge/harrington-gabrielino-field-notes-p33.png",
+        imageAuthor: "John Peabody Harrington",
+        imageCaption: "Page of field notes on the Gabrielino people.",
+        imageDate: "1914\u20131922, 1933",
+        imageInstitution:
+          "National Museum of Natural History, Smithsonian Institution",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/tongva-knowledge/harrington-gabrielino-field-notes-p35.png",
+        imageAuthor: "John Peabody Harrington",
+        imageCaption:
+          "Page of field notes on the Gabrielino people \u2014 on village and tribal dialects.",
+        imageDate: "1914\u20131922, 1933",
+        imageInstitution:
+          "National Museum of Natural History, Smithsonian Institution",
+      },
+
+      { type: "heading", content: "What Remains Unconsulted" },
+      {
+        type: "text",
+        content:
+          "This thread remains unfinished. The records we found are mediated through colonial expeditions, anthropological fieldwork, museums, and institutions far from the landscape they describe. A Gabrielino-Tongva basket woven before 1900 sits in the Southwest Museum of the American Indian Collection at the Autry Museum of the American West; the Harrington papers sit at the Smithsonian. What they preserve matters. What they cannot hold matters too.",
+      },
+    ],
   },
   {
     id: "imaginaries-and-utopias",

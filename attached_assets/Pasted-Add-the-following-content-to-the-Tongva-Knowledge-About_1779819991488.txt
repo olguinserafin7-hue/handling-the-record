@@ -1,0 +1,89 @@
+Add the following content to the “Tongva Knowledge About This Landscape” subthread page.
+
+TARGET PAGE:
+/subthreads/tongva-knowledge
+
+If the route uses a different slug, use the existing Tongva subthread route.
+
+IMPORTANT:
+Do not add this full text to the main homepage.
+Do not show “Hugo’s Sub-thread” as public text.
+Do not overwrite other subthreads.
+Only update the dedicated Tongva Knowledge subthread page and its listing in the Subthreads index.
+
+SUBTHREAD TITLE:
+Tongva Knowledge About This Landscape
+
+DECK:
+Before the land was channeled, surveyed, sold, or planted with deodars, it was already known, tended, and inhabited.
+
+CONTENT STRUCTURE:
+Organize the page into four clear editorial sections:
+
+1. Not a Blank Slate
+
+Text:
+The land Benjamin Eaton channeled in the 1860s was not a blank slate waiting for infrastructure. It had been managed for thousands of years by people who understood it in ways no irrigation canal could replicate.
+
+2. Landscape as Knowledge
+
+Text:
+The Tongva inhabited the San Gabriel foothills for thousands of years before the first Spanish expedition arrived in 1769. They did not simply live here; they managed the landscape actively, burning specific slopes in specific seasons to maintain the plant communities that provided food, fiber, and medicine. This practice kept the landscape in a state of productive diversity. The San Gabriel Mountains had an Indigenous dawn long before anyone thought to name them.
+
+3. Repertoire, Field Notes, and Distance
+
+Text:
+That knowledge is oral. It was transmitted as repertoire — body to body, season to season — and it survives now in fragments of field notes taken in the early twentieth century by J. P. Harrington, a linguist who recorded what the last fluent Tongva speakers remembered. Six thousand pages, held at the Smithsonian Institution in Washington, D.C., two thousand seven hundred miles from the land they document. We have not been able to consult them. They may hold more than we know.
+
+4. What Remains Unconsulted
+
+Text:
+This thread remains unfinished. The records we found are mediated through colonial expeditions, anthropological fieldwork, museums, and institutions far from the landscape they describe. What they preserve matters. What they cannot hold matters too.
+
+ARCHIVE ITEMS:
+Add these archive/source items to the subthread’s source list or image captions:
+
+- John Peabody Harrington — Page of field notes on the Gabrielino people — 1914–1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+- John Peabody Harrington — Page of field notes on the Gabrielino people — 1914–1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+- John Peabody Harrington — Page of field notes on the Gabrielino people — 1914–1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+- EXTERNAL LINK: John Peabody Harrington Papers: Gabrielino — 1914–1922, 1933 — National Museum of Natural History, Smithsonian Institution.
+- Gabrielino-Tongva Basket — before 1900 — Southwest Museum of the American Indian Collection, Autry Museum of the American West.
+- EXTERNAL LINK: Daniel Medina — The Indigenous Dawn of the San Gabriel Mountains — 2013 — PBS SoCal.
+- EXTERNAL LINK: Chris Clarke — Untold History: The Survival of California’s Indians — 2016 — PBS SoCal.
+- EXTERNAL LINK: Anderson, M. K. and Keeley, J. E. — Native Peoples’ Relationship to the California Chaparral — 2018.
+
+VISUAL / LAYOUT:
+Use the same editorial subthread format as the other subthreads:
+- warm ivory background
+- serif title and body text
+- small uppercase labels
+- quiet captions
+- thin rules
+- no app-style cards
+- no default blue links
+
+Use uploaded images if available:
+- Harrington field note pages
+- Tongva basket image
+- San Gabriel foothills / landscape image
+- map or archival document image if available
+
+For documents and maps, use object-fit: contain so the material remains readable.
+For landscape images, object-fit: cover is acceptable if the crop is strong.
+
+LINK STYLE:
+External links should be quiet and editorial:
+- no raw URLs in body text
+- no default blue
+- subtle dotted underline only on hover
+- open external links in a new tab with target="_blank" and rel="noopener noreferrer"
+
+SUBTHREAD INDEX:
+Add or update “Tongva Knowledge About This Landscape” in the Subthreads index page.
+
+Index summary:
+Before the foothills were surveyed, irrigated, or planted with deodars, they were already known through Tongva practices of land management, oral knowledge, and seasonal care.
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom of the page.
+When returning, bring the reader back to the place where they entered the subthread, not the top of the homepage.
