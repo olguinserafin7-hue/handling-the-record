@@ -562,4 +562,13 @@ export const storyItems: StoryItem[] = [
   // ACT V — THE UNFINISHED ARCHIVE
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
+  {
+    kind: "interlude",
+    data: {
+      layout: "A",
+      title: "The Archive Is Unfinished",
+      body: "This project began with a tree and a question. It led us to more questions than answers. The archive remains unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
+      question: "Your question is as valid as ours was. What record could you add?",
+    },
+  },
 ];

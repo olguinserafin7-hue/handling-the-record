@@ -1,0 +1,77 @@
+Organize the website into a clear production checklist and finish the remaining structure.
+
+Use the project script as source material, but do not paste everything into the homepage.
+
+MAIN THREAD:
+Keep the homepage as the central Christmas Tree Lane / deodar story:
+Hero
+00 — Ten Weeks of Archives
+01 — A Street We Did Not Know
+02 — Wood of the Gods
+METHOD NOTE — Start Somewhere Small
+03 — A Vision to Transpose
+PULL THIS THREAD — Imagined Altadenas
+04 — The Seeds Arrive
+PULL THIS THREAD — Land and Its Claims
+05 — The Labor the Archive Failed to Hold
+METHOD NOTE — What the Archive Makes Visible
+06 — A Driveway to Nowhere
+07 — What the Archive Keeps
+METHOD NOTE — Handling the Record
+08 — A Nearby Trace
+09 — The Closest Traces
+METHOD NOTE — When Nothing Appears
+PULL THIS THREAD — The Work of Looking
+PULL THIS THREAD — Black Community and Archive Silence
+10 — The Trees Remain
+PULL THIS THREAD — Fire
+PULL THIS THREAD — Poppies
+11 — The Archive Is Unfinished
+Contribute
+Sources
+About
+
+SUBTHREADS:
+Create or complete these full subthread pages:
+- Imagined Altadenas
+- Land and Its Claims
+- The Work of Looking
+- Black Community and Archive Silence
+- Fire
+- Poppies
+- Mountains
+- What Lives Here
+- Water and Mud
+- Tongva Knowledge About This Landscape
+- The Plants That Were There First
+- 1962 Tongva Map
+
+But only show about six subthread portals on the homepage:
+Imagined Altadenas, Land and Its Claims, The Work of Looking, Black Community and Archive Silence, Fire, Poppies.
+
+Move the remaining subthreads to the Subthreads index page so they do not interrupt the homepage.
+
+METHOD NOTES:
+Keep only five:
+Start Somewhere Small
+What the Archive Makes Visible
+Handling the Record
+When Nothing Appears
+The Archive Is Unfinished / Your Question Is Valid
+
+Make each method note a full-page pause with generous spacing.
+
+CLEANUP:
+Remove all drafting language from the public site:
+possible entry point, proposition, contributor notes, color key, Google Drive instructions, “can we link,” “I’m looking for this photo,” and Website Link Draft.
+
+IMAGE FIXES:
+Use Fair Oaks / Chinese laborer imagery for 09 — The Closest Traces.
+Use archive-process photos only in The Work of Looking or method notes.
+Do not use Christmas Tree Lane night imagery for the closest-traces labor section.
+
+FINAL EFFECT:
+The homepage should feel like a controlled investigation.
+The subthreads should feel optional.
+The method notes should feel like deliberate pauses.
+The ending should invite the reader to continue the archive without repeating itself.
