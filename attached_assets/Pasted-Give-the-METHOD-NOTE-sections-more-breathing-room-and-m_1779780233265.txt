@@ -1,0 +1,80 @@
+Give the METHOD NOTE sections more breathing room and make them feel like full editorial pauses.
+
+CURRENT PROBLEM:
+The method notes are still too compressed. The text block feels clean, but it does not have enough space around it to feel like an intentional chapter/interlude.
+
+GOAL:
+Make each METHOD NOTE feel like a full-page pause in the story, not a small block between image sections.
+
+SPACING CHANGES:
+For every MethodInterlude / METHOD NOTE section:
+
+- increase min-height to 100vh
+- center the content vertically within the viewport
+- add generous top and bottom padding
+- keep the text column narrow and elegant
+- give the left rule more breathing room from the text
+- avoid letting the next image section appear too quickly at the bottom of the viewport
+
+CSS direction:
+
+.method-interlude {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 18vh 8vw;
+}
+
+.method-interlude-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1px minmax(0, 720px);
+  column-gap: 4rem;
+  align-items: start;
+}
+
+.method-interlude-rule {
+  width: 1px;
+  min-height: 260px;
+  background: rgba(30, 28, 24, 0.18);
+}
+
+.method-interlude-content {
+  padding-top: 0.5rem;
+}
+
+.method-interlude h2 {
+  margin-bottom: 2rem;
+}
+
+.method-interlude p {
+  margin-bottom: 2rem;
+  line-height: 1.75;
+}
+
+.method-interlude .prompt {
+  margin-top: 2.5rem;
+}
+
+PACING:
+Each method note should take at least one full viewport before the next story image appears.
+
+If needed, add:
+margin-bottom: 10vh;
+
+Do not make the text larger.
+Do not add a card or background box.
+Do not add heavy decoration.
+Just create more spatial drama.
+
+IMPORTANT:
+Apply this to all METHOD NOTE sections, including:
+- Start Somewhere Small
+- What the Archive Makes Visible
+- Handling the Record
+- When Nothing Appears
+- The Archive Is Unfinished
+
+Do not change the content.
+Do not change the main images, subthread routing, or return behavior.
