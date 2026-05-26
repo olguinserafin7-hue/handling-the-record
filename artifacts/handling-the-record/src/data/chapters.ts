@@ -562,16 +562,11 @@ export const storyItems: StoryItem[] = [
   {
     kind: "interlude",
     data: {
-      layout: "B",
+      layout: "A",
       title: "What the Archive Makes Visible",
       body: "The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs. The absence of the laborers was not an oversight to correct; it was the shape the archive had been built to take.",
       question:
         "What does this archive make easy to find? What does it make difficult to find?",
-      image: "/images/archive-process/img_6858.webp",
-      imageAlt:
-        "Cabinet drawers and large-format photo boxes at the Altadena Historical Society, labelled by subject and decade.",
-      imageCaption:
-        "Cabinet drawers and large-format photo boxes — labelled by subject and decade. Altadena Historical Society.",
     },
   },
 
@@ -581,16 +576,11 @@ export const storyItems: StoryItem[] = [
   {
     kind: "interlude",
     data: {
-      layout: "B",
+      layout: "A",
       title: "Handling the Record",
       body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. To see the gap, we had to handle the record itself — to feel its weight, to read its labels, to encounter what it had been built to keep.",
       question:
         "What changes when history is encountered as a physical object?",
-      image: "/images/archive-process/img_6873.webp",
-      imageAlt:
-        "An archive box label — collection numbers added, partially obscured, and revised over time.",
-      imageCaption:
-        "An archive box label — collection numbers added, partially obscured, and revised. Altadena Historical Society.",
     },
   },
   { kind: "pullThread", slug: "the-work-of-looking" },
