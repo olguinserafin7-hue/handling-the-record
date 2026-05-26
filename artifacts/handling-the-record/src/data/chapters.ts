@@ -49,21 +49,6 @@ export type StoryItem =
 
 // ── Chapters ─────────────────────────────────────────────────────────────────
 
-const thesis: Chapter = {
-  id: "thesis",
-  chapterLabel: "",
-  title: "",
-  theme: "light",
-  beats: [
-    {
-      id: "thesis-1",
-      type: "quote",
-      align: "center",
-      headline: "The trees were remembered.\nThe workers were not.",
-    },
-  ],
-};
-
 const ctl: Chapter = {
   id: "christmas-tree-lane",
   chapterLabel: "01 — A Street We Did Not Know",
@@ -527,7 +512,6 @@ const outro: Chapter = {
 
 export const storyItems: StoryItem[] = [
   // ACT I — THE QUESTION
-  { kind: "chapter", data: thesis },
   { kind: "howToRead" },
   {
     kind: "interlude",
