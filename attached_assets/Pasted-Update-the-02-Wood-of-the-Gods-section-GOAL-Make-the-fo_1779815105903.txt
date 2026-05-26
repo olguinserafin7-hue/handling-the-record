@@ -1,0 +1,72 @@
+Update the “02 — Wood of the Gods” section.
+
+GOAL:
+Make the following paragraph more prominent, and turn the word “Himalayas” into an inline clickable thread link to the Mountains subthread.
+
+TARGET TEXT:
+European botanists arrived in the Himalayas in the early nineteenth century and found a tree already named, already sacred, already known. They gave it a Latin classification and preserved the original word inside it — and all its poetry.
+
+CHANGES:
+
+1. Increase the text size
+Make this paragraph read as a larger editorial statement, not normal body copy.
+
+Suggested styling:
+- font-size: clamp(1.65rem, 2.4vw, 3rem)
+- line-height: 1.28
+- max-width: 850px
+- font-family: the site’s editorial serif
+- font-weight: 400
+- letter-spacing: -0.01em
+
+It should feel like an important scrollytelling beat.
+
+2. Embed the Mountains subthread link
+Make only the word “Himalayas” clickable.
+
+The linked word should go to:
+
+/subthreads/mountains
+
+or the existing route for the Mountains subthread if different.
+
+3. Preserve return behavior
+When the user clicks “Himalayas,” save the current main-thread scroll position before navigating to the Mountains subthread.
+
+When the user clicks “Return to main thread” from the Mountains subthread, return them to this same place in the main story, not the top of the page.
+
+Use the same return-to-main-thread logic already used for other subthread links.
+
+4. Style the inline link quietly
+Do not use default blue hyperlink styling.
+
+Use the same editorial inline-thread-link style:
+- inherit text color
+- thin dotted underline
+- muted red underline
+- subtle hover color
+- no button styling
+
+Suggested CSS:
+
+.inline-thread-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(140, 55, 45, 0.65);
+  cursor: pointer;
+}
+
+.inline-thread-link:hover {
+  color: #8c372d;
+  text-decoration-color: #8c372d;
+}
+
+5. Optional hover title
+Add a title attribute or small tooltip:
+Follow thread: Mountains
+
+FINAL RESULT:
+The paragraph should appear larger and more dramatic, and the word “Himalayas” should function as a quiet inline doorway into the Mountains subthread.
