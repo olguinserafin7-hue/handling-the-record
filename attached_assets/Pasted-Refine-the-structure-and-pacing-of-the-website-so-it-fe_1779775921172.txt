@@ -1,0 +1,209 @@
+Refine the structure and pacing of the website so it feels less choppy and more narratively continuous.
+
+CURRENT PROBLEM:
+The website has strong pieces, but the order feels spotty and abrupt. It jumps from the hero to the thesis to a reader prompt, then to the intro, then to the main story. The result feels like separate blocks rather than one coherent scrollytelling argument.
+
+CORE GOAL:
+The website should hold two related meanings of “Handling the Record”:
+
+1. Handling the historical record of Christmas Tree Lane:
+the deodars, Woodbury, the seed network, the planting, Thomas Hoag, the unnamed Chinese and Spanish laborers, Sphinx Ranch, and the trees after the Eaton Fire.
+
+2. Handling records as an archival process:
+boxes, folders, labels, finding aids, reading rooms, partial traces, absence, and the reader’s own possible archival search.
+
+Do not make these feel like two separate websites.
+Weave them together as one story.
+
+STRUCTURAL FIX:
+Organize the main page into three acts.
+
+ACT I — THE QUESTION
+This act should introduce the place, the trees, and the initial question.
+
+Order:
+1. Hero
+Title: Handling the Record
+Subtitle: Christmas Tree Lane, archival gaps, and the labor the archive failed to hold.
+
+2. Thesis beat
+The trees were remembered.
+The workers were not.
+
+3. Ten Weeks of Archives
+Keep this short. It should introduce the project team and research frame, but not become a large disconnected block.
+
+4. A Street We Did Not Know
+Begin the actual story here. This should come before any large reader prompt.
+Use Christmas Tree Lane imagery and the story of Serafin bringing up the trees.
+
+5. Small Method Interlude: Start Somewhere Small
+This should be a quiet inset, not a huge full-screen interruption.
+Label: METHOD NOTE
+Title: Start Somewhere Small
+Text:
+Archival research rarely begins with certainty. It often begins with a question that nags: a street, a tree, a name, a photograph, a place you pass without fully understanding.
+Prompt:
+What place, object, name, or story in your own community would you want to follow?
+
+ACT II — FOLLOWING THE THREAD
+This act should follow the deodar story and occasionally introduce method notes.
+
+Order:
+6. Wood of the Gods
+The deodar’s Himalayan origin, Sanskrit name, botanical movement.
+
+7. A Vision to Transpose
+Woodbury in Italy, imagined landscape, imported vision.
+
+8. Pull This Thread: Imagined Altadenas
+Keep this as a subthread portal, not a full interruption.
+
+9. The Seeds Arrive
+USDA, federal seed network, Frederick Woodbury, cold frames.
+
+10. Pull This Thread: Land and Its Claims
+Subthread portal.
+
+11. The Labor the Archive Failed to Hold
+This is the central hinge. Slow this down.
+Use short beats:
+- In 1885, the seedlings were planted along Santa Rosa Avenue.
+- Thomas Hoag was named.
+- The laborers were described only once as being “of Chinese and Spanish descent.”
+- No names.
+- No photographs.
+- No wage records.
+- The archive stops there.
+
+12. Method Interlude: What the Archive Makes Visible
+Place this after the labor gap, not before the story starts.
+Use archive-process images subtly.
+Text:
+The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences.
+
+ACT III — THE GAP BECOMES THE ARGUMENT
+This act should follow what you found after the absence.
+
+Order:
+13. A Driveway to Nowhere
+The mansion was never built. The driveway became a street.
+
+14. What the Archive Keeps
+Use this to explain landowners, ranches, families, houses, celebrations, and spectacle.
+Do not clutter this section with archive-process images on top of the main image. Archive-process images belong in The Work of Looking subthread.
+
+15. Pull This Thread: The Work of Looking
+Subthread portal about archival process.
+This is where the archive-visiting guide belongs in full.
+
+16. Pull This Thread: Black Community and Archive Silence
+Subthread portal.
+
+17. A Nearby Trace
+Sphinx Ranch journals and partial traces of Chinese workers.
+
+18. The Closest Traces
+Fair Oaks Ranch images, visual proxy, not proof.
+
+19. The Trees Remain
+Return to the Eaton Fire and the deodars as a silent archive.
+
+20. The Archive Is Unfinished
+End with unresolved questions and contribution.
+
+21. Your Question Is As Valid As Ours
+This is where the reader invitation should become large.
+Move the fuller “A Note on Visiting Archives” / practical guide link here.
+Keep the full practical guide in The Work of Looking subthread.
+
+PACING FIX:
+Reduce abrupt full-screen blank text sections.
+
+For text-only sections:
+- Do not leave huge blank vertical areas unless it is an intentional dramatic beat.
+- Use min-height around 70vh to 90vh for quieter text sections.
+- Reserve 100vh or more for major cinematic moments:
+  - Hero
+  - The trees were remembered / The workers were not
+  - The Labor the Archive Failed to Hold
+  - The Trees Remain
+
+For reader prompts:
+- Do not make every prompt a full-screen chapter.
+- Use smaller inset blocks with thin rules.
+- Reader prompts should feel like marginal invitations, not like the main story has stopped.
+
+DESIGN LANGUAGE:
+Create two visual modes:
+
+1. STORY MODE
+For Christmas Tree Lane / deodar narrative.
+Use:
+- full-bleed images
+- large serif text
+- warm ivory text over dark images
+- quiet captions
+
+2. METHOD MODE
+For archive process / reader prompts.
+Use:
+- warm ivory background
+- smaller serif headings
+- charcoal body text
+- thin left rule
+- small uppercase label: METHOD NOTE or READER PROMPT
+- no bright red body text
+- no large empty blocks unless intentional
+
+CONNECTIVE TEXT:
+Add short transition lines between story and method so the page feels continuous.
+
+Examples:
+After the opening thesis:
+“To understand that imbalance, we had to follow the trees backward.”
+
+Before the first method note:
+“This is how the project began: not with certainty, but with a question that would not leave us alone.”
+
+Before What the Archive Keeps:
+“The gap did not appear all at once. It appeared through what the archive made easy to find.”
+
+Before The Work of Looking:
+“To see the gap, we had to handle the record itself.”
+
+Before the ending:
+“What we found is incomplete. That incompleteness is part of the record.”
+
+SUBTHREADS:
+Keep subthreads as optional pulled paths.
+Do not let subthread previews interrupt every few sections.
+Use only the most important subthread portals on the main page:
+- Imagined Altadenas
+- Land and Its Claims
+- The Work of Looking
+- Black Community and Archive Silence
+- Fire / Poppies if needed near The Trees Remain
+
+Other subthreads can remain accessible through the Subthreads page.
+
+NAVIGATION / RETURN:
+Preserve the return behavior:
+When a user enters a subthread, save the main page position.
+When they return, jump instantly back to the same point without visibly scrolling from the top.
+
+DO NOT:
+- Do not dump all updated group text directly onto the main page.
+- Do not turn the main page into a bibliography.
+- Do not put the archive-visiting guide as a giant early section.
+- Do not make the reader prompt appear before the user understands the Christmas Tree Lane question.
+- Do not place archive-process images over the main Christmas Tree Lane image sections.
+
+FINAL EFFECT:
+The main page should feel like one continuous argument:
+We began with a street of surviving trees.
+We followed the trees backward.
+The archive remembered owners, images, and ceremonies.
+It barely remembered the laborers.
+Handling the record revealed both a history and a method.
+The archive remains unfinished, and the reader is invited to continue it.

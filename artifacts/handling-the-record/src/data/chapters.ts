@@ -39,6 +39,8 @@ export type StoryItem =
         body?: string;
         question?: string;
         link?: { label: string; href: string };
+        label?: string;
+        variant?: "inset" | "invitation";
       };
     };
 
@@ -340,12 +342,6 @@ const archiveChapter: Chapter = {
       body: "The archive of Christmas Tree Lane is rich. Postcards, newspaper photographs, family pictures from holiday light displays, real estate promotional materials, civic celebration records, ceremony documentation stretching across 140 years.",
     },
     {
-      id: "archive-1b",
-      type: "text",
-      align: "left",
-      body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences.",
-    },
-    {
       id: "archive-2",
       type: "text",
       align: "left",
@@ -535,17 +531,22 @@ const outro: Chapter = {
 // ── Story sequence ────────────────────────────────────────────────────────────
 
 export const storyItems: StoryItem[] = [
+  // ACT I — THE QUESTION
   { kind: "chapter", data: thesis },
+  { kind: "chapter", data: ctl },
   {
     kind: "prompt",
     data: {
+      label: "Method Note",
+      variant: "inset",
       title: "Start Somewhere Small",
-      body: "Archival research rarely begins with certainty. It often begins with a question that nags: a street, a tree, a name, a photograph, a place you pass without fully understanding. Before we entered the archive, Christmas Tree Lane was simply that kind of question.",
+      body: "This is how the project began: not with certainty, but with a question that would not leave us alone. Archival research rarely begins differently. It begins with a street, a tree, a name, a photograph, a place you pass without fully understanding.",
       question:
         "What place, object, name, or story in your own community would you want to follow?",
     },
   },
-  { kind: "chapter", data: ctl },
+
+  // ACT II — FOLLOWING THE THREAD
   { kind: "chapter", data: deodar },
   { kind: "chapter", data: imagined },
   { kind: "pullThread", slug: "imagined-altadenas" },
@@ -555,35 +556,34 @@ export const storyItems: StoryItem[] = [
   {
     kind: "prompt",
     data: {
-      title: "On Absence",
+      label: "Method Note",
+      variant: "inset",
+      title: "What the Archive Makes Visible",
+      body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. The gap we found in the labor record was not an oversight to correct; it was the shape the archive took.",
       question:
         "Search for the missing term. What happens when nothing appears?",
     },
   },
+
+  // ACT III — THE GAP BECOMES THE ARGUMENT
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
-  {
-    kind: "prompt",
-    data: {
-      title: "On the Shape of the Record",
-      question:
-        "What does this archive make easy to find? What does it make difficult to find?",
-    },
-  },
   { kind: "pullThread", slug: "the-work-of-looking" },
-  { kind: "chapter", data: sphinx },
   { kind: "pullThread", slug: "black-community-archive-silence" },
+  { kind: "chapter", data: sphinx },
   { kind: "chapter", data: closest },
   { kind: "chapter", data: trees },
   { kind: "chapter", data: outro },
   {
     kind: "prompt",
     data: {
+      label: "Reader Invitation",
+      variant: "invitation",
       title: "Your Question Is As Valid As Ours Was",
-      body: "This project began with a tree and a question. It led us to more questions than answers. Your question is as valid as ours was. Start somewhere small, and follow what nags at you.",
+      body: "What we found is incomplete. That incompleteness is part of the record. This project began with a tree and a question; it led us to more questions than answers. Start somewhere small, and follow what nags at you.",
       link: {
         label: "How to visit an archive",
-        href: "/subthreads/the-work-of-looking#how-to-visit",
+        href: "/subthreads/the-work-of-looking#how-to-visit-an-archive",
       },
     },
   },
