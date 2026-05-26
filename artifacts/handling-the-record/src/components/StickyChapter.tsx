@@ -131,21 +131,31 @@ function DarkBeat({
               {beat.label}
             </p>
           )}
-          <h2
-            className={beat.inlineThreadLink ? "linked-story-beat" : undefined}
-            style={{
-              fontFamily: "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
-              fontSize: "clamp(2rem, 5.5vw, 4.8rem)",
-              fontWeight: 300,
-              lineHeight: 1.05,
-              letterSpacing: "-0.02em",
-              color: "#f2ede4",
-              whiteSpace: "pre-line",
-              textAlign: beat.align === "center" ? "center" : "left",
-            }}
-          >
-            {headlineContent}
-          </h2>
+          {(() => {
+            const hasLink = Boolean(
+              beat.inlineThreadLink || beat.inlineExternalLink,
+            );
+            return (
+              <h2
+                className={hasLink ? "linked-story-beat" : undefined}
+                style={{
+                  fontFamily:
+                    "'Cormorant Garamond', 'EB Garamond', Georgia, serif",
+                  fontSize: hasLink
+                    ? "clamp(2rem, 5.5vw, 4.8rem)"
+                    : "clamp(1.5rem, 3vw, 2.4rem)",
+                  fontWeight: 300,
+                  lineHeight: hasLink ? 1.05 : 1.25,
+                  letterSpacing: "-0.02em",
+                  color: "#f2ede4",
+                  whiteSpace: "pre-line",
+                  textAlign: beat.align === "center" ? "center" : "left",
+                }}
+              >
+                {headlineContent}
+              </h2>
+            );
+          })()}
         </div>
       </div>
     );
