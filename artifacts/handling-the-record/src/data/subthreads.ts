@@ -1691,7 +1691,7 @@ export const subthreads: Subthread[] = [
     slug: "sphinx-ranch-journals",
     title: "The Sphinx Ranch Journals",
     subtitle:
-      "Seven surviving pages from the 1879\u20131881 daybook of an Altadena ranch adjacent to the deodars \u2014 meticulous about weather, harvest, and accounts, and, on a handful of lines, noting the presence of Chinese workers.",
+      "Seven surviving pages from the 1879\u20131881 daybook of an Altadena ranch adjacent to the deodars \u2014 meticulous about weather, harvest, and accounts, and, on a handful of lines, noting the presence of Chinese workers. With the Allen family imagery the same record kept alongside the journals.",
     threadLabel: "Subthread \u2014",
     category: "Archive Process",
     summary:
@@ -1783,11 +1783,46 @@ export const subthreads: Subthread[] = [
         content:
           "Read together, these pages give a granular picture of a foothill ranch operation \u2014 the daily weather, the stock, the visitors, the money. They also give a picture of how the record was kept: precise about property, careful about accounts, and, where Chinese labor appears, naming the workers only by the category \u201CChinamen\u201D rather than by name. The journals\u2019 attention to detail is the same attention that produced the gap.",
       },
+
+      { type: "heading", content: "The Family the Record Kept" },
+      {
+        type: "text",
+        content:
+          "Alongside the journals, the institutional record around Sphinx Ranch keeps the Allen family in some detail \u2014 the household on the front steps in 1887, the dining room set for Christmas, the bungalow with its arranged garden. These are the images the archive made it easy to find. They are the counterpart to the unnamed workers in the daybook, and a measure of what the same record-keeping considered worth preserving.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/archive-keeps/allen-family-sphinx-ranch-1887.png",
+        imageCaption:
+          "The Allen family posed on the front steps of their Sphinx Ranch house, Altadena.",
+        imageDate: "1887",
+        imageInstitution:
+          "Security Pacific National Bank Collection, Los Angeles Public Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/archive-keeps/allen-dining-room-christmas-day.png",
+        imageCaption:
+          "The Allen family dining room set for Christmas Day, with garlanded chandeliers and a fully laid table.",
+        imageDate: "n.d.",
+        imageInstitution:
+          "Robert H. Peterson, Altadena\u2019s Golden Years, 1976",
+      },
+      {
+        type: "image",
+        imagePath: "/images/archive-keeps/fs-allen-bungalow-altadena.png",
+        imageCaption:
+          "Exterior view of the F. S. Allen bungalow, Altadena \u2014 a two-story stucco house with a pergola and arranged garden in the foreground.",
+        imageDate: "n.d.",
+        imageInstitution:
+          "University of Southern California Special Collections",
+      },
+
       {
         type: "archive-note",
         archiveStatus: "partial",
         archiveNote:
-          "Sphinx Ranch journals, 1878\u20131883, Benjamin Eaton collection, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations and name Chinese workers only as \u201CChinamen.\u201D A further page from July 26\u201328, 1880 is referenced in our notes but is not yet reproduced here.",
+          "Sphinx Ranch journals, 1878\u20131883, Benjamin Eaton collection, Huntington Library. No direct connection to Christmas Tree Lane confirmed. The journals document adjacent operations and name Chinese workers only as \u201CChinamen.\u201D A further page from July 26\u201328, 1880 is referenced in our notes but is not yet reproduced here. Allen family images: Security Pacific National Bank Collection (LAPL); Robert H. Peterson, Altadena\u2019s Golden Years (1976); USC Special Collections.",
       },
     ],
   },

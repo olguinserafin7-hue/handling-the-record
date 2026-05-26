@@ -381,46 +381,16 @@ const archiveChapter: Chapter = {
       },
     },
     {
-      id: "archive-4",
-      type: "image",
-      imagePath: "/images/archive-keeps/allen-family-sphinx-ranch-1887.png",
-      imageAlt:
-        "The Allen family posed on the front steps of their Sphinx Ranch house, Altadena, 1887.",
-      imageCaption: "The Allen family at Sphinx Ranch.",
-      imageCredit:
-        "Security Pacific National Bank Collection \u2014 Los Angeles Public Library, 1887",
-    },
-    {
       id: "archive-5",
       type: "text",
       align: "left",
       body: "The laborers appear once, in a passing clause, and then vanish.",
     },
     {
-      id: "archive-6",
-      type: "image",
-      imagePath: "/images/archive-keeps/allen-dining-room-christmas-day.png",
-      imageAlt:
-        "The Allen family dining room set for Christmas Day, with garlanded chandeliers and a fully laid table.",
-      imageCaption: "The Allen dining room on Christmas Day.",
-      imageCredit:
-        "Robert H. Peterson, Altadena\u2019s Golden Years \u2014 1976",
-    },
-    {
       id: "archive-7",
       type: "text",
       align: "left",
-      body: "What was documented instead was the Allen dining room on Christmas Day. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made more than a century ago through ordinary acts of documentation and non-documentation, is still the shape of the silence we encountered.",
-    },
-    {
-      id: "archive-8",
-      type: "image",
-      imagePath: "/images/archive-keeps/fs-allen-bungalow-altadena.png",
-      imageAlt:
-        "Exterior view of the F. S. Allen bungalow in Altadena: a two-story stucco house with a pergola and arranged garden in the foreground.",
-      imageCaption: "Exterior view of the F. S. Allen bungalow, Altadena.",
-      imageCredit:
-        "University of Southern California Special Collections",
+      body: "What was documented instead were the rooms of the people who held title \u2014 dining tables set for Christmas, garlanded chandeliers, front-step portraits of the families who lived there. The archive did not set out to erase anyone. It simply recorded what it considered worth keeping. That decision, made more than a century ago through ordinary acts of documentation and non-documentation, is still the shape of the silence we encountered.",
     },
     {
       id: "archive-9",
