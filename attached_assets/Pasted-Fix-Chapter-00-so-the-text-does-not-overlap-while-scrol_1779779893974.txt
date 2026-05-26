@@ -1,0 +1,71 @@
+Fix Chapter 00 so the text does not overlap while scrolling.
+
+CURRENT PROBLEM:
+In the “00 — Ten Weeks of Archives” section, the large title “Ten Weeks of Archives” stays on screen while the body text scrolls, causing the text to overlap and feel messy.
+
+GOAL:
+Make Chapter 00 a clean full-screen intro about how to read the site.
+
+Do not show the large “Ten Weeks of Archives” title in the middle of this scrolling section. Keep only the small label:
+
+00 — TEN WEEKS OF ARCHIVES
+
+Then let the explanatory text scroll cleanly through the still/pinned section.
+
+STRUCTURE:
+Chapter 00 should work like this:
+
+Small label at top:
+00 — TEN WEEKS OF ARCHIVES
+
+Then scrolling text beats:
+
+Beat 1:
+This story moves along three related paths. The main thread follows Christmas Tree Lane backward: from the surviving deodars, to Woodbury’s vision, to the seed network, to the workers the archive barely recorded.
+
+Beat 2:
+When a PULL THIS THREAD section appears, it opens a subthread: a deeper path into land, water, fire, Black community memory, imagined Altadenas, or the work of looking itself. You can enter a subthread and return to the same place in the main story.
+
+Beat 3:
+When a METHOD NOTE appears, the story turns toward process — how the record was handled, how a question became boxes, folders, labels, partial traces, and absences, and how a reader might begin a search of their own.
+
+Final Beat:
+A project by the UCLA Urban Humanities Initiative and cityLAB, Spring 2026.
+
+Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin · Sarahy Torres
+
+REMOVE:
+- Remove the large centered “Ten Weeks of Archives” title from this pinned/scrolling intro section.
+- Remove the duplicate metadata/names from the beginning of the section.
+- Do not let any title text overlap with the body text.
+- Do not leave a blank space where the title used to be.
+
+BEHAVIOR:
+The Chapter 00 section should feel like a still/pinned editorial panel where the text changes or scrolls through in a controlled way.
+
+Use one of these approaches:
+
+Option A:
+Use vertical text beats inside a pinned section. Each beat should have enough vertical space, around 70vh to 90vh, so the text never overlaps.
+
+Option B:
+If the current pinned behavior is causing overlap, simplify it: make Chapter 00 a normal vertical section with generous spacing and no sticky title.
+
+STYLE:
+- warm ivory background
+- small uppercase label
+- serif body text
+- thin left rule if useful
+- muted red styling only for “PULL THIS THREAD” and “METHOD NOTE”
+- names appear at the end of the section, not before the explanation
+- no card styling
+- no title overlap
+
+ORDER:
+1. Hero: Handling the Record
+2. 00 — Ten Weeks of Archives / how to read this site text
+3. Start Somewhere Small
+4. 01 — A Street We Did Not Know
+
+IMPORTANT:
+Do not change the hero, navigation, subthread routes, images, or return-to-main-thread behavior. Only fix Chapter 00 layout, text order, and overlap.

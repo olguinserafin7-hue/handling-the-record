@@ -1,10 +1,10 @@
 export default function HowToReadNote() {
   const serifBody: React.CSSProperties = {
     fontFamily: "'Cormorant Garamond', Georgia, serif",
-    fontSize: "clamp(1.12rem, 1.55vw, 1.3rem)",
+    fontSize: "clamp(1.18rem, 1.7vw, 1.42rem)",
     lineHeight: 1.78,
-    color: "hsl(30 10% 20%)",
-    margin: "0 0 1.6rem",
+    color: "hsl(30 10% 18%)",
+    margin: 0,
   };
 
   const inlineRedLabel: React.CSSProperties = {
@@ -15,231 +15,129 @@ export default function HowToReadNote() {
     color: "hsl(0 55% 42%)",
   };
 
+  const beatWrap: React.CSSProperties = {
+    display: "flex",
+    justifyContent: "center",
+    padding: "clamp(5rem, 12svh, 8rem) clamp(1.5rem, 6vw, 5rem)",
+  };
+
+  const beatColumn: React.CSSProperties = {
+    maxWidth: "640px",
+    width: "100%",
+    borderLeft: "1px solid hsl(30 10% 72%)",
+    paddingLeft: "clamp(1.5rem, 3vw, 2.4rem)",
+  };
+
   return (
     <section
       id="ten-weeks-of-archives"
       style={{
-        position: "relative",
         background: "hsl(40 30% 94%)",
+        padding: "clamp(4rem, 10svh, 6rem) 0 clamp(3rem, 8svh, 5rem)",
       }}
     >
-      {/* ── Sticky title panel — stays still while body scrolls past ── */}
+      {/* Small chapter label */}
       <div
         style={{
-          position: "sticky",
-          top: 0,
-          height: "100vh",
-          overflow: "hidden",
-          zIndex: 0,
+          padding: "0 clamp(1.5rem, 6vw, 5rem)",
+          marginBottom: "clamp(2rem, 6svh, 4rem)",
         }}
       >
-        {/* Chapter label — top left, same position as other sticky chapters */}
-        <div
+        <p
           style={{
-            position: "absolute",
-            top: "5rem",
-            left: 0,
-            paddingLeft: "clamp(1.5rem, 6vw, 5rem)",
-            paddingRight: "clamp(3rem, 10vw, 8rem)",
+            fontFamily: "'IBM Plex Sans', sans-serif",
+            fontSize: "0.62rem",
+            fontWeight: 500,
+            letterSpacing: "0.28em",
+            textTransform: "uppercase",
+            color: "hsl(30 10% 35%)",
+            margin: 0,
           }}
         >
-          <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.6rem",
-              fontWeight: 500,
-              letterSpacing: "0.28em",
-              textTransform: "uppercase",
-              color: "hsl(30 10% 35%)",
-              margin: 0,
-            }}
-          >
-            00 — Ten Weeks of Archives
-          </p>
-        </div>
+          00 — Ten Weeks of Archives
+        </p>
+      </div>
 
-        {/* Centered editorial title card */}
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            padding: "0 clamp(1.5rem, 6vw, 5rem)",
-          }}
-        >
-          <div style={{ maxWidth: "780px", textAlign: "center" }}>
-            <h2
-              style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontWeight: 400,
-                fontSize: "clamp(2.8rem, 6.5vw, 5.2rem)",
-                lineHeight: 1.04,
-                letterSpacing: "-0.015em",
-                color: "hsl(30 10% 14%)",
-                margin: "0 0 2rem",
-              }}
-            >
-              Ten Weeks of Archives
-            </h2>
-
-            {/* Thin centered rule */}
-            <div
-              style={{
-                width: "60px",
-                height: "1px",
-                background: "hsl(30 10% 60%)",
-                margin: "0 auto 2rem",
-              }}
-            />
-
-            <p
-              style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontStyle: "italic",
-                fontSize: "clamp(1.05rem, 1.5vw, 1.2rem)",
-                lineHeight: 1.5,
-                color: "hsl(30 10% 30%)",
-                margin: "0 0 0.9rem",
-              }}
-            >
-              A project by the UCLA Urban Humanities Initiative and cityLAB,
-              Spring 2026.
-            </p>
-            <p
-              style={{
-                fontFamily: "'IBM Plex Sans', sans-serif",
-                fontSize: "0.78rem",
-                letterSpacing: "0.06em",
-                color: "hsl(30 10% 38%)",
-                margin: 0,
-              }}
-            >
-              Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin ·
-              Sarahy Torres
-            </p>
-          </div>
-        </div>
-
-        {/* Soft scroll cue at bottom */}
-        <div
-          style={{
-            position: "absolute",
-            bottom: "2.4rem",
-            left: 0,
-            right: 0,
-            textAlign: "center",
-          }}
-        >
-          <p
-            style={{
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              fontSize: "0.55rem",
-              letterSpacing: "0.3em",
-              textTransform: "uppercase",
-              color: "hsl(30 10% 50%)",
-              margin: 0,
-            }}
-          >
-            Scroll
+      {/* Beat 1 */}
+      <div style={beatWrap}>
+        <div style={beatColumn}>
+          <p style={serifBody}>
+            This story moves along three related paths. The main thread
+            follows Christmas Tree Lane backward: from the surviving deodars,
+            to Woodbury's vision, to the seed network, to the workers the
+            archive barely recorded.
           </p>
         </div>
       </div>
 
-      {/* ── Scrolling text column (overlaps the sticky panel) ── */}
+      {/* Beat 2 */}
+      <div style={beatWrap}>
+        <div style={beatColumn}>
+          <p style={serifBody}>
+            When a <span style={inlineRedLabel}>Pull This Thread</span>{" "}
+            section appears, it opens a subthread: a deeper path into land,
+            water, fire, Black community memory, imagined Altadenas, or the
+            work of looking itself. You can enter a subthread and return to
+            the same place in the main story.
+          </p>
+        </div>
+      </div>
+
+      {/* Beat 3 */}
+      <div style={beatWrap}>
+        <div style={beatColumn}>
+          <p style={serifBody}>
+            When a <span style={inlineRedLabel}>Method Note</span> appears,
+            the story turns toward process — how the record was handled, how
+            a question became boxes, folders, labels, partial traces, and
+            absences, and how a reader might begin a search of their own.
+          </p>
+        </div>
+      </div>
+
+      {/* Final beat — project credits & names */}
       <div
         style={{
-          position: "relative",
-          zIndex: 2,
-          marginTop: "-100vh",
+          ...beatWrap,
+          paddingTop: "clamp(6rem, 14svh, 9rem)",
+          paddingBottom: "clamp(4rem, 10svh, 6rem)",
         }}
       >
-        {/* Initial spacer — the title card is fully visible first */}
-        <div style={{ height: "100vh" }} />
-
-        {/* Body paragraphs scroll past, one viewport at a time */}
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            padding: "0 clamp(1.5rem, 6vw, 5rem)",
-            minHeight: "70vh",
-            alignItems: "center",
-          }}
-        >
+        <div style={{ maxWidth: "640px", width: "100%", textAlign: "center" }}>
           <div
             style={{
-              maxWidth: "640px",
-              borderLeft: "1px solid hsl(30 10% 72%)",
-              paddingLeft: "clamp(1.5rem, 3vw, 2.4rem)",
-              background: "hsl(40 30% 94%)",
+              width: "48px",
+              height: "1px",
+              background: "hsl(30 10% 60%)",
+              margin: "0 auto 1.8rem",
             }}
-          >
-            <p style={{ ...serifBody, color: "hsl(30 10% 16%)" }}>
-              This story moves along three related paths. The main thread
-              follows Christmas Tree Lane backward: from the surviving
-              deodars, to Woodbury's vision, to the seed network, to the
-              workers the archive barely recorded.
-            </p>
-          </div>
-        </div>
-
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            padding: "0 clamp(1.5rem, 6vw, 5rem)",
-            minHeight: "70vh",
-            alignItems: "center",
-          }}
-        >
-          <div
+          />
+          <p
             style={{
-              maxWidth: "640px",
-              borderLeft: "1px solid hsl(30 10% 72%)",
-              paddingLeft: "clamp(1.5rem, 3vw, 2.4rem)",
-              background: "hsl(40 30% 94%)",
+              fontFamily: "'Cormorant Garamond', Georgia, serif",
+              fontStyle: "italic",
+              fontSize: "clamp(1rem, 1.4vw, 1.15rem)",
+              lineHeight: 1.6,
+              color: "hsl(30 10% 30%)",
+              margin: "0 0 0.9rem",
             }}
           >
-            <p style={{ ...serifBody, margin: 0 }}>
-              When a <span style={inlineRedLabel}>Pull This Thread</span>{" "}
-              section appears, it opens a subthread: a deeper path into land,
-              water, fire, Black community memory, imagined Altadenas, or the
-              work of looking itself. You can enter a subthread and return to
-              the same place in the main story.
-            </p>
-          </div>
-        </div>
-
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            padding: "0 clamp(1.5rem, 6vw, 5rem)",
-            minHeight: "70vh",
-            alignItems: "center",
-          }}
-        >
-          <div
+            A project by the UCLA Urban Humanities Initiative and cityLAB,
+            Spring 2026.
+          </p>
+          <p
             style={{
-              maxWidth: "640px",
-              borderLeft: "1px solid hsl(30 10% 72%)",
-              paddingLeft: "clamp(1.5rem, 3vw, 2.4rem)",
-              background: "hsl(40 30% 94%)",
+              fontFamily: "'IBM Plex Sans', sans-serif",
+              fontSize: "0.78rem",
+              letterSpacing: "0.06em",
+              color: "hsl(30 10% 38%)",
+              margin: 0,
             }}
           >
-            <p style={{ ...serifBody, margin: 0 }}>
-              When a <span style={inlineRedLabel}>Method Note</span> appears,
-              the story turns toward process — how the record was handled, how
-              a question became boxes, folders, labels, partial traces, and
-              absences, and how a reader might begin a search of their own.
-            </p>
-          </div>
+            Evan Eshel · Isabel Filson · Hugo Fortin · Serafin Olguin ·
+            Sarahy Torres
+          </p>
         </div>
-
-        {/* Exit spacer */}
-        <div style={{ height: "20vh" }} />
       </div>
     </section>
   );
