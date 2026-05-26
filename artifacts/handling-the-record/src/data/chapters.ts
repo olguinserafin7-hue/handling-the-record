@@ -208,6 +208,11 @@ const seeds: Chapter = {
       align: "left",
       headline: "In 1883, Frederick Woodbury ordered deodar seedlings through the USDA.",
       body: "The paperwork exists. The correspondence exists. The seeds were ordered, shipped, germinated, and grown into seedlings over two years.",
+      inlineThreadLink: {
+        word: "seedlings",
+        slug: "land-and-claims",
+        tooltip: "Follow thread: Land and Its Claims",
+      },
     },
     {
       id: "seeds-2",
