@@ -1278,6 +1278,85 @@ export const subthreads: Subthread[] = [
           "National Museum of Natural History, Smithsonian Institution",
       },
 
+      { type: "heading", content: "The 1962 Map" },
+      {
+        type: "text",
+        content:
+          "A map can look authoritative while still carrying uncertainty, mediation, and distance from the landscape it claims to describe.",
+      },
+      {
+        type: "text",
+        content:
+          "The Sphinx Ranch journals did not record exactly what we were looking for, but they signaled a presence. The same kind of ghost haunts the archives concerning Tongva life in the San Gabriel Valley before the first Europeans arrived.",
+      },
+      {
+        type: "text",
+        content:
+          "In 1962, researchers Bernice Eastman Johnston and Allen Welts published a reconstruction of Tongva settlements at the time of the Portol\u00e1 expedition. The map was built from several layers of mediation.",
+      },
+      {
+        type: "text",
+        content:
+          "It begins with the Portol\u00e1 expedition diaries of 1769 \u2014 the earliest written record of European contact with the basin and its inhabitants.",
+        inlineExternalLink: {
+          word: "Portol\u00e1 expedition diaries",
+          href: "https://catalog.hathitrust.org/Record/000288788",
+          ariaLabel:
+            "Open the Diary of Gaspar de Portol\u00e1 (1769\u20131770) on HathiTrust",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "It draws on Alfred Kroeber\u2019s 1925 anthropological handbook, itself reconstructed from interviews with surviving community members, and on Johnston and Welts\u2019 own synthesis half a century later.",
+        inlineExternalLink: {
+          word: "Alfred Kroeber\u2019s 1925 anthropological handbook",
+          href: "https://digitalcommons.csumb.edu/hornbeck_ind_1/8/",
+          ariaLabel:
+            "Open Alfred L. Kroeber, Handbook of the Indians of California (1925), CSU Monterey Bay Digital Commons",
+        },
+      },
+      {
+        type: "text",
+        content:
+          "The map includes a note about the impossibility of exact accuracy. That note is important. It turns the map from a simple historical diagram into a layered archival object: useful, uncertain, and haunted by its own conditions of making.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/tongva-knowledge/portola-route-detail.png",
+        imageCaption:
+          "Detail of a map of Gaspar de Portol\u00e1\u2019s route from San Diego to San Luis Obispo in 1769, projected on a modern map of Southern California \u2014 the route passes directly through the San Gabriel Valley.",
+        imageDate: "Reproduction of an 18th-century route",
+        imageInstitution: "Digital Public Library of America",
+      },
+      {
+        type: "image",
+        imagePath: "/images/tongva-knowledge/portola-portrait.png",
+        imageCaption:
+          "Carved portrait of Gaspar de Portol\u00e1, commander of the Spanish expedition that established Alta California in 1769.",
+        imageInstitution: "Digital Public Library of America",
+      },
+
+      { type: "heading", content: "Sources for This Section" },
+      {
+        type: "text",
+        content:
+          "Bernice Eastman Johnston and Allen Welts, The Gabrielino Indians at the Time of the Portol\u00e1 Expedition (1962), Southwest Museum \u2014 the reconstructed settlement map this section discusses; reproductions are available via Wikimedia Commons.",
+      },
+      {
+        type: "text",
+        content:
+          "Fray Juan Crespi, missionary explorer on the Pacific coast, 1769\u20131774 \u2014 edited by Herbert Eugene Bolton (University of California Press), the companion expedition diary to Portol\u00e1\u2019s own.",
+        inlineExternalLink: {
+          word:
+            "Fray Juan Crespi, missionary explorer on the Pacific coast, 1769\u20131774",
+          href: "https://archive.org/details/frayjuancrespimi00cres",
+          ariaLabel:
+            "Open Bolton\u2019s edition of Fray Juan Crespi, missionary explorer on the Pacific coast, 1769\u20131774",
+        },
+      },
+
       { type: "heading", content: "What Remains Unconsulted" },
       {
         type: "text",
