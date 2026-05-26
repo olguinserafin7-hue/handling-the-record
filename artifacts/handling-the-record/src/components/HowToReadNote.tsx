@@ -80,21 +80,11 @@ export default function HowToReadNote() {
             This website comes out of ten weeks of archival research into
             Altadena, Christmas Tree Lane, and the people the record barely
             held. We entered the archive through one question — why did
-            these trees survive, and who planted them? — and found ourselves
-            moving through boxes, folders, photographs, maps, silences, and
-            partial traces.
-          </p>
-        </div>
-      </div>
-
-      {/* Beat 1 — three related paths */}
-      <div style={beatWrap}>
-        <div style={beatColumn}>
-          <p style={serifBody}>
-            This story moves along three related paths. The main thread
-            follows Christmas Tree Lane backward: from the surviving deodars,
-            to Woodbury's vision, to the seed network, to the workers the
-            archive barely recorded.
+            these trees survive, and who planted them? — and followed
+            Christmas Tree Lane backward: from the surviving deodars, to
+            Woodbury's vision, to the seed network, to the workers the
+            archive barely recorded. Along the way, we moved through boxes,
+            folders, photographs, maps, silences, and partial traces.
           </p>
         </div>
       </div>
