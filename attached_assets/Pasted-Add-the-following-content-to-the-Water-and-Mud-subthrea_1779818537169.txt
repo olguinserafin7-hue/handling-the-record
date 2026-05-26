@@ -1,0 +1,85 @@
+Add the following content to the “Water and Mud” subthread page.
+
+TARGET PAGE:
+/subthreads/water-and-mud
+
+Do not add this full text to the main homepage. Only add or update the dedicated Water and Mud subthread page, and keep the homepage limited to a short inline link or Subthreads index entry.
+
+SUBTHREAD TITLE:
+Water and Mud
+
+DECK:
+Altadena is also a story of water: the streams that made subdivision possible, the irrigation that sustained the deodars, and the debris flows that follow when fire strips the mountains bare.
+
+CONTENT STRUCTURE:
+Organize the page into three clear sections:
+
+1. Water Is Not a Backdrop
+Use this text, cleaned and polished:
+
+Water in the San Gabriel foothills is not a backdrop. It is a force: produced abundantly in winter, withheld almost entirely in summer, and released all at once when fire has stripped the slopes of the vegetation that would otherwise slow it down.
+
+2. Channels, Irrigation, and Capital
+Use this text:
+
+Benjamin Eaton arrived in the 1860s and was the first to channel the streams of Eaton Canyon, Millard Canyon, and the Arroyo Seco, cutting them from their natural courses to make the alluvial fan farmable and to supply the ranches that preceded subdivision. Water made the land legible to capital. Without Eaton’s infrastructure, the Woodbury brothers could not have sustained their seedlings through the first dry season. Without irrigation channels, there would be no Christmas Tree Lane. Altadena is also a story of water.
+
+ARCHIVE ITEMS FOR THIS SECTION:
+- View of people sitting on boulders next to a creek among oak trees in Eaton Canyon — 1880–1900 — Huntington Digital Library.
+- Harry Vroman — Photograph of Switzer Falls in Bear Canyon, near Altadena, California — 1911–1914 — Autry Museum of the American West’s Collections Online.
+- Ribbon Rock Falls, Rubio Canyon — [s.d.] — Seaver Center for Western History Research, Los Angeles County Museum of Natural History.
+- EXTERNAL LINK: Daniel Medina — The Other River That Defined L.A.: The San Gabriel River in the 20th Century — 2014 — PBS SoCal.
+
+3. After Fire, Water Returns as Mud
+Use this text:
+
+But water in these mountains is not only a resource to be channeled. It is also a consequence: of fire, of stripped slopes, of a watershed altered by a century of land use decisions. Fire and water in the San Gabriel foothills do not work separately. When fire scars the watershed and removes vegetation, the first heavy rain sends everything downhill at once.
+
+In January 1934, following the Brown Mountain fire, a wall of debris moved through La Crescenta and Montrose — twenty feet high, indifferent to property lines. The debris basins built afterward are still above Altadena. In the photographs from the 1930s and 1940s, they appear functional and unglamorous: wide concrete mouths open to the slope, waiting for what comes down.
+
+ARCHIVE ITEMS FOR THIS SECTION:
+- Lincoln debris basin, Altadena — 1936 — University of California, Los Angeles Special Collections.
+- Altadena Project No. 9625 — 1975 — Los Angeles County Digital Collections.
+- Harold A. Parker — Devil’s Gate Dam, La Cañada, Altadena and Pasadena — Pasadena Digital History.
+- Fire survey, Eaton Wash Dam — 1954 — University of Southern California Digital Library.
+- “Altadena has good supply of water but users are urged not to waste it, state company officers” — 1929 — Pasadena Digital History.
+- Storm damage, cave-in menace, Altadena — 1958 — University of Southern California Digital Library.
+- “Water service not a given” — 2007 — Pasadena Digital History.
+
+VISUAL / LAYOUT:
+Use the same editorial subthread format as the other subthreads:
+- full-width hero image if available
+- warm ivory background
+- serif title and body text
+- small uppercase labels
+- quiet captions
+- thin rules
+- no app-style cards
+- no bright blue links
+
+Use uploaded water/canyon/debris-basin images if available.
+For maps, documents, and archival images, use object-fit: contain so the image is readable.
+For landscape/canyon images, object-fit: cover is acceptable if the crop is strong.
+
+LINK STYLE:
+External links should be quiet and editorial:
+- no raw URLs in the body text
+- no default blue
+- subtle dotted underline on hover
+- open external links in a new tab with target="_blank" and rel="noopener noreferrer"
+
+SUBTHREAD INDEX:
+Add or update “Water and Mud” in the Subthreads index page.
+
+Index summary:
+Altadena’s deodars depended on irrigation, but in the San Gabriel foothills, water also returns after fire as mud, debris, and force.
+
+RETURN BEHAVIOR:
+Keep the “Return to main thread” link at the top and bottom of the page.
+When returning, bring the reader back to the place where they entered the subthread, not the top of the homepage.
+
+IMPORTANT:
+Do not overwrite other subthreads.
+Do not add this as a large homepage portal unless I explicitly ask.
+Do not show “Hugo’s subthread” as a public label.
+Use “Water and Mud” as the public-facing title.

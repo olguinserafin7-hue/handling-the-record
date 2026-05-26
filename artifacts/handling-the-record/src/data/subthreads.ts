@@ -834,12 +834,147 @@ export const subthreads: Subthread[] = [
     id: "water-and-mud",
     slug: "water-and-mud",
     title: "Water and Mud",
+    subtitle:
+      "Altadena is also a story of water: the streams that made subdivision possible, the irrigation that sustained the deodars, and the debris flows that follow when fire strips the mountains bare.",
     threadLabel: "Subthread —",
     category: "Landscape",
-    status: "in-preparation",
     summary:
-      "Hydrology, debris flows, and the alluvial fan that made — and periodically unmade — settlement at the base of the San Gabriels.",
-    sections: [],
+      "Altadena's deodars depended on irrigation, but in the San Gabriel foothills, water also returns after fire as mud, debris, and force.",
+    openingImage:
+      "/images/water-and-mud/eaton-canyon-pasadena-stereograph.png",
+    openingImageCaption: "Eaton's Canyon, Pasadena",
+    openingImageInstitution:
+      "Huntington Digital Library — c. 1880–1900",
+    portalImage: "/images/water-and-mud/ribbon-rock-falls-rubio-canyon.png",
+    sections: [
+      {
+        type: "heading",
+        content: "Water Is Not a Backdrop",
+      },
+      {
+        type: "text",
+        content:
+          "Water in the San Gabriel foothills is not a backdrop. It is a force: produced abundantly in winter, withheld almost entirely in summer, and released all at once when fire has stripped the slopes of the vegetation that would otherwise slow it down.",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/water-and-mud/eaton-canyon-pasadena-stereograph.png",
+        imageCaption:
+          "View of people sitting on boulders next to a creek among oak trees in Eaton Canyon.",
+        imageDate: "1880–1900",
+        imageInstitution: "Huntington Digital Library",
+      },
+      {
+        type: "heading",
+        content: "Channels, Irrigation, and Capital",
+      },
+      {
+        type: "text",
+        content:
+          "Benjamin Eaton arrived in the 1860s and was the first to channel the streams of Eaton Canyon, Millard Canyon, and the Arroyo Seco, cutting them from their natural courses to make the alluvial fan farmable and to supply the ranches that preceded subdivision. Water made the land legible to capital. Without Eaton's infrastructure, the Woodbury brothers could not have sustained their seedlings through the first dry season. Without irrigation channels, there would be no Christmas Tree Lane.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/switzer-falls-bear-canyon-1911.png",
+        imageAuthor: "Harry Vroman",
+        imageCaption:
+          "Switzer Falls in Bear Canyon, near Altadena, California.",
+        imageDate: "1911–1914",
+        imageInstitution:
+          "Autry Museum of the American West's Collections Online",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/ribbon-rock-falls-rubio-canyon.png",
+        imageCaption: "Ribbon Rock Falls, Rubio Canyon.",
+        imageDate: "n.d.",
+        imageInstitution:
+          "Seaver Center for Western History Research, Los Angeles County Museum of Natural History",
+      },
+      {
+        type: "text",
+        content:
+          "Daniel Medina's PBS SoCal essay, The Other River That Defined L.A., traces how the San Gabriel River was channelized through the twentieth century — a parallel, larger-scale story to the smaller streams Eaton diverted in Altadena.",
+        inlineExternalLink: {
+          word: "The Other River That Defined L.A.",
+          href: "https://www.pbssocal.org/shows/departures/the-other-river-that-defined-l-a-the-san-gabriel-river-in-the-20th-century",
+          ariaLabel:
+            "Open Daniel Medina's PBS SoCal essay: The Other River That Defined L.A.",
+        },
+      },
+      {
+        type: "heading",
+        content: "After Fire, Water Returns as Mud",
+      },
+      {
+        type: "text",
+        content:
+          "But water in these mountains is not only a resource to be channeled. It is also a consequence: of fire, of stripped slopes, of a watershed altered by a century of land use decisions. Fire and water in the San Gabriel foothills do not work separately. When fire scars the watershed and removes vegetation, the first heavy rain sends everything downhill at once.",
+      },
+      {
+        type: "text",
+        content:
+          "In January 1934, following the Brown Mountain fire, a wall of debris moved through La Crescenta and Montrose — twenty feet high, indifferent to property lines. The debris basins built afterward are still above Altadena. In the photographs from the 1930s and 1940s, they appear functional and unglamorous: wide concrete mouths open to the slope, waiting for what comes down.",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/lincoln-debris-basin-1936.png",
+        imageCaption: "Lincoln debris basin, Altadena.",
+        imageDate: "1936",
+        imageInstitution:
+          "University of California, Los Angeles Special Collections",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/devils-gate-dam-parker.png",
+        imageAuthor: "Harold A. Parker",
+        imageCaption:
+          "Devil's Gate Dam, La Cañada, Altadena and Pasadena.",
+        imageInstitution: "Pasadena Digital History",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/water-and-mud/eaton-wash-dam-fire-survey-1954.png",
+        imageCaption: "Fire survey, Eaton Wash Dam.",
+        imageDate: "1954",
+        imageInstitution:
+          "University of Southern California Digital Library",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/altadena-project-9625-1975.png",
+        imageCaption: "Altadena Project No. 9625.",
+        imageDate: "1975",
+        imageInstitution: "Los Angeles County Digital Collections",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/water-and-mud/altadena-good-supply-water-1929.png",
+        imageCaption:
+          "\u201CAltadena has good supply of water but users are urged not to waste it, state company officers.\u201D",
+        imageDate: "1929",
+        imageInstitution: "Pasadena Digital History",
+      },
+      {
+        type: "image",
+        imagePath: "/images/water-and-mud/storm-damage-altadena-1958.png",
+        imageCaption: "Storm damage, cave-in menace, Altadena.",
+        imageDate: "1958",
+        imageInstitution:
+          "University of Southern California Digital Library",
+      },
+      {
+        type: "image",
+        imagePath:
+          "/images/water-and-mud/water-service-not-a-given-2007.png",
+        imageCaption: "\u201CWater service not a given.\u201D",
+        imageDate: "2007",
+        imageInstitution: "Pasadena Digital History",
+      },
+    ],
   },
   {
     id: "tongva-knowledge",
