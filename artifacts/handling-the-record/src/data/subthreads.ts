@@ -594,59 +594,7 @@ export const subthreads: Subthread[] = [
     ],
   },
 
-  // ── 4. Plants That Were There First ──────────────────────────────────────
-  {
-    id: "plants-that-were-there-first",
-    slug: "plants-that-were-there-first",
-    title: "Plants That Were There First",
-    subtitle: "Native ecology, Tongva plant knowledge, and what was displaced.",
-    threadLabel: "Subthread D",
-    category: "Landscape",
-    summary:
-      "The deodar was one introduced species in a landscape being transformed from its indigenous ecology. Some of what was displaced is still recoverable.",
-    openingImage: "/images/deodar-himalaya/herbarium-janaki-1999.jpg",
-    openingImageCaption: "Cedrus deodara herbarium specimen",
-    openingImageAuthor: "Janaki Ammal",
-    openingImageDate: "1999",
-    openingImageInstitution: "Botanical Research Laboratory, Jammu & Kashmir",
-    portalImage: "/images/deodar-himalaya/herbarium-janaki-1999.jpg",
-    sections: [
-      {
-        type: "text",
-        content:
-          "The deodar cedars on Santa Rosa Avenue are not native to California. They are native to the western Himalaya, introduced through British colonial botanical networks and planted in Altadena by a California developer in 1885. The deodar is an introduced species — but so are most of the plants that now make up Altadena's landscape.",
-      },
-      {
-        type: "text",
-        content:
-          "Before the deodars, before the agricultural ranches, before the water infrastructure of the 1870s, the San Gabriel foothills supported a plant community that bore no resemblance to what is there now. Coastal sage scrub on south-facing slopes. Chaparral on the steeper terrain. Oak woodland along the canyon bottoms and seasonal streams. Native bunchgrasses in the valley floor.",
-      },
-      {
-        type: "archive-note",
-        archiveStatus: "partial",
-        archiveNote:
-          "Botanical survey records from the 1880s and 1890s document the changing vegetation of the San Gabriel foothills as agriculture expanded. These records are thorough about what was being planted and largely silent about what was being displaced.",
-      },
-      {
-        type: "text",
-        content:
-          "The Tongva people had plant knowledge accumulated over thousands of years in this landscape. Specific plants — white sage, black sage, toyon, lemonade berry, California buckwheat — were used for food, medicine, fiber, and ceremony. This knowledge was embedded in specific places: this spring, this slope, this canyon bottom. It was not abstract. It was locational.",
-      },
-      {
-        type: "pull-quote",
-        quote:
-          "The botanical introduction of the deodar was one gesture in a much larger project of transformation — a landscape reshaped from its indigenous ecology into an economy.",
-        attribution: "Project research note",
-      },
-      {
-        type: "text",
-        content:
-          "Some native plants persisted through the transformation. California oaks — Quercus agrifolia in particular — survived in some canyon locations. Native bunchgrasses and sage scrub persisted on less-cultivated slopes. After the Eaton Fire of 2025, some native species that had been suppressed for decades were among the first to resprout from root systems that had survived underground.\n\nThere is a restoration ecology movement in the San Gabriel foothills working to recover some of what was lost. This is slow, partial, and contested work. What 'native' means after 150 years of introduced species is not a simple question.",
-      },
-    ],
-  },
-
-  // ── 5. The Black Community and the Archive's Silence ─────────────────────
+  // ── 4. The Black Community and the Archive's Silence ─────────────────────
   {
     id: "black-community-archive-silence",
     slug: "black-community-archive-silence",

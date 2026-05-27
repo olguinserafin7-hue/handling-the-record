@@ -9,7 +9,6 @@ const INDEX_ORDER = [
   "land-and-claims",
   "water-and-mud",
   "tongva-knowledge",
-  "plants-that-were-there-first",
   "imaginaries-and-utopias",
   "the-work-of-looking",
   "black-community-archive-silence",
