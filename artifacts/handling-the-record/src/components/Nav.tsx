@@ -140,7 +140,7 @@ const logoStyle: React.CSSProperties = {
   height: "100%",
   lineHeight: 1,
   fontFamily: "'Cormorant Garamond', Georgia, serif",
-  fontSize: "clamp(1.0625rem, 2.2vw, 1.4rem)",
+  fontSize: "0.92rem",
   fontStyle: "italic",
   letterSpacing: "0.01em",
   color: "#e8e0d0",
@@ -154,7 +154,7 @@ const navListStyle: React.CSSProperties = {
   display: "flex",
   alignItems: "center",
   height: "100%",
-  gap: "clamp(1.1rem, 2.2vw, 2rem)",
+  gap: "clamp(1.5rem, 2.8vw, 3rem)",
 };
 
 const linkStyle: React.CSSProperties = {
@@ -163,7 +163,8 @@ const linkStyle: React.CSSProperties = {
   height: "100%",
   margin: 0,
   padding: 0,
-  fontSize: "clamp(1.0625rem, 2.2vw, 1.4rem)",
+  fontSize: "clamp(0.72rem, 0.78vw, 0.85rem)",
+  letterSpacing: "0.22em",
   color: "rgba(216, 209, 196, 0.72)",
   textDecoration: "none",
   cursor: "pointer",
