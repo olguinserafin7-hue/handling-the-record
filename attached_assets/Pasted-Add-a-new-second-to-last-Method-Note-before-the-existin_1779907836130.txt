@@ -1,0 +1,86 @@
+Add a new second-to-last Method Note before the existing “The Archive Is Unfinished” Method Note.
+
+PLACEMENT:
+Place this new Method Note immediately before the existing final Method Note:
+
+The Archive Is Unfinished
+From our shared notebook
+
+Keep the existing final Method Note unchanged.
+
+NEW METHOD NOTE:
+
+Label:
+METHOD NOTE
+
+Notebook label:
+From Serafin’s archive notebook
+
+Title:
+What Stayed With You
+
+Body:
+By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.
+
+ARCHIVE MOVE:
+Before leaving the archive, gather the terms that stayed with you. A clue is another kind of trace: partial, indirect, waiting to be completed.
+
+Button / link:
+Open Clues from the Record →
+
+Link target:
+/clues-from-the-record
+
+WHAT WE NOTICED:
+The words a reader remembers are part of the record the project leaves behind.
+
+CREATE THE LINKED PAGE:
+Create a quiet crossword / clue page titled:
+
+Clues from the Record
+
+Deck:
+A small puzzle of names, places, and absences gathered from the archive.
+
+Intro:
+This is not a test. It is a way of noticing what the record has asked you to remember. Each clue points back to a person, place, plant, document, or absence that shaped the story.
+
+If a full crossword grid is too complex, create a clue-answer interaction instead:
+- show clue
+- text input
+- check answer
+- reveal answer
+- short explanation after reveal
+
+Suggested terms:
+DEODAR
+ALTADENA
+WOODBURY
+HOAG
+SPHINX
+HUNTINGTON
+REDLINING
+LAKE
+LABOR
+ABSENCE
+POPPY
+TONGVA
+EATON
+ARCHIVE
+THREAD
+
+STYLE:
+Keep it quiet and archival:
+- warm ivory background
+- serif title
+- small uppercase labels
+- thin rules
+- no bright game colors
+- no cartoon styling
+- no NYT imitation
+- no heavy shadows
+
+IMPORTANT:
+Do not put the whole crossword inside the final “The Archive Is Unfinished” Method Note.
+Keep that final note focused on contribution and the unfinished archive.
+The crossword should come right before it, as the reader’s last reflective pause before the final invitation.

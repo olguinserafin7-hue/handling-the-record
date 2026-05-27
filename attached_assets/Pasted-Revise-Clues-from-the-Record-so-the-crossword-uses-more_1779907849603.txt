@@ -1,0 +1,104 @@
+Revise “Clues from the Record” so the crossword uses more theoretical and methodological terms from our project, not only literal names from the website.
+
+GOAL:
+The puzzle should feel like an archival/theoretical memory exercise, not a simple trivia quiz. It should draw from the project’s framework: with and against the archive, legibility, embodied knowledge, residues, distributed archives, gaps, omissions, positionality, and participatory archival practice.
+
+KEEP THE TITLE:
+Clues from the Record
+
+REVISE INTRO:
+This is not a test. It is a way of noticing what the record has asked you to remember. Some clues point to names and places; others point to the methods we used to read with and against the archive.
+
+USE THESE ANSWERS AND CLUES:
+
+1. LEGIBILITY
+Clue: What archives govern: what can be said, known, and remembered.
+
+2. REPERTOIRE
+Clue: Embodied knowledge that lives outside written records.
+
+3. RESIDUE
+Clue: A minor trace that persists because it was never meant to be preserved.
+
+4. COUNTERMEMORY
+Clue: Memory built from what institutions discarded.
+
+5. DISTRIBUTED
+Clue: How archives exist across many institutions, places, and systems rather than one single repository.
+
+6. EMBODIED
+Clue: A kind of knowledge carried through presence, memory, touch, movement, and practice.
+
+7. SPATIAL
+Clue: The archive understood through sites, maps, routes, and physical locations.
+
+8. MATERIALS
+Clue: The documents, maps, images, folders, and objects handled in research.
+
+9. ABSENCE
+Clue: Not empty space, but evidence of what the archive was not built to hold.
+
+10. OMISSION
+Clue: What the record leaves out, sometimes structurally.
+
+11. FABULATION
+Clue: A method for working with archival gaps without pretending to fully recover what is lost.
+
+12. POSITIONALITY
+Clue: The need to acknowledge where we stand as visitors, students, and researchers.
+
+13. TRACE
+Clue: A partial piece of evidence that points toward something larger.
+
+14. THREAD
+Clue: A path pulled from the main story into a deeper one.
+
+15. DEODAR
+Clue: The tree that begins the story and carries it backward.
+
+16. SPHINX
+Clue: Nearby ranch whose journals offered a partial trace of Chinese labor.
+
+17. HOAG
+Clue: The foreman whose name survived while the laborers’ names did not.
+
+DESIGN:
+Keep the puzzle quiet and archival:
+- warm ivory background
+- serif title
+- small uppercase labels
+- thin rules
+- no bright game colors
+- no cartoon styling
+- no NYT imitation
+- no heavy shadows
+
+FUNCTION:
+If a full crossword grid is difficult, use a clue-answer interface:
+- clue
+- answer input
+- check answer
+- reveal answer
+- short explanation after reveal
+
+AFTER REVEAL EXPLANATIONS:
+Add short explanations for the theoretical terms.
+
+Examples:
+LEGIBILITY:
+The archive does not simply store knowledge. It helps decide what becomes readable as knowledge.
+
+ABSENCE:
+The missing names of the laborers became one of the project’s central forms of evidence.
+
+REPERTOIRE:
+Some histories survive through practice, memory, movement, and oral transmission rather than documents.
+
+FABULATION:
+Fabulation names a careful method for approaching gaps without pretending the archive can fully repair them.
+
+IMPORTANT:
+Do not make the puzzle feel like homework.
+Do not call it a quiz.
+Do not make it too playful.
+It should feel like a quiet archival memory exercise before the final “The Archive Is Unfinished” note.

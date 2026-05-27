@@ -1,9 +1,12 @@
+import { Link } from "wouter";
+
 export interface MethodInterludeData {
   title: string;
   body: string;
   fromNotebook: string;
   archiveMove: string;
   whatWeNoticed: string;
+  cta?: { label: string; href: string };
   label?: string;
   layout?: "A" | "B";
   image?: string;
@@ -17,6 +20,7 @@ export default function MethodInterlude({
   fromNotebook,
   archiveMove,
   whatWeNoticed,
+  cta,
   label = "Method Note",
   layout = "A",
   image,
@@ -84,6 +88,7 @@ export default function MethodInterlude({
           fromNotebook={fromNotebook}
           archiveMove={archiveMove}
           whatWeNoticed={whatWeNoticed}
+          cta={cta}
           withLeftRule={!isB}
         />
       </div>
@@ -98,6 +103,7 @@ function TextColumn({
   fromNotebook,
   archiveMove,
   whatWeNoticed,
+  cta,
   withLeftRule,
 }: {
   label: string;
@@ -106,6 +112,7 @@ function TextColumn({
   fromNotebook: string;
   archiveMove: string;
   whatWeNoticed: string;
+  cta?: { label: string; href: string };
   withLeftRule: boolean;
 }) {
   const sectionLabel: React.CSSProperties = {
@@ -175,7 +182,30 @@ function TextColumn({
         <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>{body}</p>
 
         <p style={sectionLabel}>Archive Move</p>
-        <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>{archiveMove}</p>
+        <p style={{ ...serifBody, margin: cta ? "0 0 1.4rem" : "0 0 2.5rem" }}>
+          {archiveMove}
+        </p>
+
+        {cta && (
+          <p style={{ margin: "0 0 2.5rem" }}>
+            <Link
+              href={cta.href}
+              style={{
+                fontFamily: "'IBM Plex Sans', sans-serif",
+                fontSize: "0.78rem",
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                color: "hsl(0 55% 42%)",
+                textDecoration: "underline",
+                textDecorationThickness: "1px",
+                textUnderlineOffset: "0.3em",
+                textDecorationColor: "hsl(0 55% 42% / 0.45)",
+              }}
+            >
+              {cta.label}
+            </Link>
+          </p>
+        )}
 
         <p style={sectionLabel}>What We Noticed</p>
         <p
