@@ -376,28 +376,27 @@ p.body-copy + p.body-copy {
 }
 .linked-story-beat .inline-thread-link,
 .inline-thread-link {
-  display: inline-block;
-  margin: 0 0.35em;
-  font-family: var(--font-sans);
-  font-style: normal;
-  font-size: 0.72em;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  color: #9d3b32;
+  color: rgba(255, 248, 232, 0.96);
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: italic;
+  letter-spacing: inherit;
+  text-transform: none;
   text-decoration: underline;
+  text-decoration-style: dotted;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-  text-decoration-color: currentColor;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(255, 248, 232, 0.45);
   cursor: pointer;
-  vertical-align: baseline;
+  transition: opacity 180ms ease, text-decoration-color 180ms ease;
 }
 .linked-story-beat .inline-thread-link:hover,
 .linked-story-beat .inline-thread-link:focus-visible,
 .inline-thread-link:hover,
 .inline-thread-link:focus-visible {
-  opacity: 0.82;
+  opacity: 1;
+  text-decoration-color: rgba(255, 248, 232, 0.95);
 }
 
 .pdf-gallery {
