@@ -1,0 +1,60 @@
+Update the main thread image assignments.
+
+IMAGE 1:
+Use the uploaded blue/cyanotype image:
+
+“Fair Oaks Ranch — Chinese man before adobe house. Cyanotype reproduction from the Crank papers; the original print is dated 1894 with notes added in 1936. — c. 1894”
+
+ASSIGN TO:
+Main Thread 08
+
+This should be the main image / hero background for the section currently labeled:
+
+08 — The Closest Traces
+
+Caption / credit:
+Fair Oaks Ranch — Chinese man before adobe house. Cyanotype reproduction from the Crank papers; original print dated 1894, with notes added in 1936.
+
+Use this image because Thread 08 is about the closest visual traces of Chinese agricultural laborers in the San Gabriel foothills.
+
+IMAGE 2:
+Use the uploaded black-and-white Christmas Tree Lane night image:
+
+“Altadena_s CTL - SPNB Collection - c 19302”
+
+ASSIGN TO:
+Main Thread 07
+
+This should be the main image / hero background for the section currently labeled:
+
+07 — What the Archive Keeps
+
+Caption / credit:
+Christmas Tree Lane, Altadena — Security Pacific National Bank Collection — c. 1930.
+
+Use this image because Thread 07 is about what the archive preserved: Christmas Tree Lane as image, spectacle, civic memory, and visual record.
+
+IMAGE TREATMENT:
+For both images:
+- full-bleed section image / background image
+- object-fit: cover
+- preserve the important subject matter
+- add a subtle dark overlay only as needed for text legibility
+- keep captions small, quiet, and in the lower-right or beneath the image depending on the existing layout
+- do not crop out the person in the Fair Oaks Ranch image
+- do not crop out the light trails / illuminated deodars in the Christmas Tree Lane image
+
+IMPORTANT:
+Do not reorder the main threads.
+Do not change the written content.
+Do not rename the thread titles.
+Do not change subthread links.
+Only replace the image assignments:
+
+Main Thread 07 = Christmas Tree Lane night image  
+Main Thread 08 = Fair Oaks Ranch cyanotype image
+
+FINAL CHECK:
+After the update:
+- 07 should show the black-and-white Christmas Tree Lane night image.
+- 08 should show the blue Fair Oaks Ranch cyanotype image.

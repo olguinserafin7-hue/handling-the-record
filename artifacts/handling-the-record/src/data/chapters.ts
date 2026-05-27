@@ -328,10 +328,11 @@ const archiveChapter: Chapter = {
   chapterLabel: "06 — What the Archive Keeps",
   title: "What the Archive Keeps",
   theme: "dark-sticky",
-  image: "/images/christmas-tree-lane/ctl-1931-usc.webp",
+  image: "/images/archive-keeps/ctl-spnb-night.png",
   imageAlt:
-    "Christmas Tree Lane at dusk, c. 1931 — two illuminated deodars frame the road, white incandescent bulbs glowing in the canopy above an empty street.",
-  imageCredit: "USC Libraries — c. 1931",
+    "Christmas Tree Lane, Altadena at night — two illuminated deodars glow above the road as long-exposure light trails curve through the dark.",
+  imageCredit:
+    "Christmas Tree Lane, Altadena — Security Pacific National Bank Collection — c. 1930.",
   overlayOpacity: 0.35,
   beats: [
     {
@@ -442,12 +443,12 @@ const closest: Chapter = {
   chapterLabel: "08 — The Closest Traces",
   title: "The Closest Traces",
   theme: "dark-sticky",
-  image: "/images/christmas-tree-lane/ctl-spnb-1929.jpg",
+  image: "/images/fair-oaks/fair-oaks-chinese-cyanotype.png",
   imageAlt:
-    "Christmas Tree Lane, 1929 — two illuminated deodars rise out of the dark, light trails from passing cars curving along the road in long exposure.",
+    "Fair Oaks Ranch cyanotype — a Chinese man stands before an adobe house under a large oak tree, blue-toned reproduction from the Crank papers.",
   imageCredit:
-    "Security Pacific National Bank Collection — Los Angeles Public Library, 1929",
-  overlayOpacity: 0.45,
+    "Fair Oaks Ranch — Chinese man before adobe house. Cyanotype reproduction from the Crank papers; original print dated 1894, with notes added in 1936.",
+  overlayOpacity: 0.35,
   beats: [
     {
       id: "closest-1",
