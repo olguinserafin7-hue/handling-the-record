@@ -1,7 +1,9 @@
 export interface MethodInterludeData {
   title: string;
   body: string;
-  question: string;
+  fromNotebook: string;
+  archiveMove: string;
+  whatWeNoticed: string;
   label?: string;
   layout?: "A" | "B";
   image?: string;
@@ -12,7 +14,9 @@ export interface MethodInterludeData {
 export default function MethodInterlude({
   title,
   body,
-  question,
+  fromNotebook,
+  archiveMove,
+  whatWeNoticed,
   label = "Method Note",
   layout = "A",
   image,
@@ -77,7 +81,9 @@ export default function MethodInterlude({
           label={label}
           title={title}
           body={body}
-          question={question}
+          fromNotebook={fromNotebook}
+          archiveMove={archiveMove}
+          whatWeNoticed={whatWeNoticed}
           withLeftRule={!isB}
         />
       </div>
@@ -89,15 +95,36 @@ function TextColumn({
   label,
   title,
   body,
-  question,
+  fromNotebook,
+  archiveMove,
+  whatWeNoticed,
   withLeftRule,
 }: {
   label: string;
   title: string;
   body: string;
-  question: string;
+  fromNotebook: string;
+  archiveMove: string;
+  whatWeNoticed: string;
   withLeftRule: boolean;
 }) {
+  const sectionLabel: React.CSSProperties = {
+    fontFamily: "'IBM Plex Sans', sans-serif",
+    fontSize: "0.72rem",
+    letterSpacing: "0.24em",
+    textTransform: "uppercase",
+    color: "hsl(0 55% 42%)",
+    margin: "0 0 0.75rem",
+  };
+
+  const serifBody: React.CSSProperties = {
+    fontFamily: "'Cormorant Garamond', Georgia, serif",
+    fontSize: "clamp(1.05rem, 1.55vw, 1.2rem)",
+    lineHeight: 1.78,
+    color: "hsl(30 10% 22%)",
+    margin: 0,
+  };
+
   return (
     <div
       style={{
@@ -112,24 +139,25 @@ function TextColumn({
         <div
           style={{
             width: "1px",
-            minHeight: "260px",
+            minHeight: "320px",
             alignSelf: "stretch",
             background: "hsl(30 10% 18% / 0.18)",
           }}
         />
       )}
       <div style={{ paddingTop: withLeftRule ? "0.5rem" : 0 }}>
+        <p style={sectionLabel}>{label}</p>
         <p
           style={{
-            fontFamily: "'IBM Plex Sans', sans-serif",
-            fontSize: "0.72rem",
-            letterSpacing: "0.24em",
-            textTransform: "uppercase",
-            color: "hsl(0 55% 42%)",
-            margin: "0 0 1.8rem",
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
+            fontStyle: "italic",
+            fontSize: "clamp(0.95rem, 1.1vw, 1.05rem)",
+            color: "hsl(30 10% 38%)",
+            margin: "0 0 1.6rem",
+            letterSpacing: "0.005em",
           }}
         >
-          {label}
+          {fromNotebook}
         </p>
         <h3
           style={{
@@ -144,28 +172,23 @@ function TextColumn({
         >
           {title}
         </h3>
-        <p
-          style={{
-            fontFamily: "'Cormorant Garamond', Georgia, serif",
-            fontSize: "clamp(1.05rem, 1.55vw, 1.2rem)",
-            lineHeight: 1.78,
-            color: "hsl(30 10% 22%)",
-            margin: "0 0 2.5rem",
-          }}
-        >
-          {body}
-        </p>
+        <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>{body}</p>
+
+        <p style={sectionLabel}>Archive Move</p>
+        <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>{archiveMove}</p>
+
+        <p style={sectionLabel}>What We Noticed</p>
         <p
           style={{
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontStyle: "italic",
-            fontSize: "clamp(1.1rem, 1.8vw, 1.3rem)",
-            lineHeight: 1.55,
+            fontSize: "clamp(1.1rem, 1.65vw, 1.25rem)",
+            lineHeight: 1.6,
             color: "hsl(30 10% 18%)",
             margin: 0,
           }}
         >
-          {question}
+          {whatWeNoticed}
         </p>
       </div>
     </div>

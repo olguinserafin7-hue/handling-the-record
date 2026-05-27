@@ -107,10 +107,10 @@ export default function HowToReadNote() {
         <div style={beatColumn}>
           <p style={serifBody}>
             When a <span style={inlineLabel}>Method Note</span> appears, the
-            story turns toward process — how the record was handled, how a
-            question became boxes, folders, labels, partial traces, and
-            absences, and what it felt like to search through an archive
-            that was both generous and incomplete.
+            story pauses with one of our archive notebooks. Each note shares
+            something one of us encountered in the research, then offers an{" "}
+            <span style={inlineLabel}>Archive Move</span>: a small way for
+            you to look, search, question, or handle the record yourself.
           </p>
         </div>
       </div>

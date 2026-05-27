@@ -1,3 +1,5 @@
+import type { MethodInterludeData } from "../components/MethodInterlude";
+
 export type ArchiveStatus = "ghost" | "confirmed" | "partial" | "field-note";
 
 export interface InlineThreadLink {
@@ -48,19 +50,7 @@ export type StoryItem =
   | { kind: "portal"; slug: string }
   | { kind: "pullThread"; slug: string }
   | { kind: "howToRead" }
-  | {
-      kind: "interlude";
-      data: {
-        title: string;
-        body: string;
-        question: string;
-        label?: string;
-        layout?: "A" | "B";
-        image?: string;
-        imageAlt?: string;
-        imageCaption?: string;
-      };
-    };
+  | { kind: "interlude"; data: MethodInterludeData };
 
 // ── Chapters ─────────────────────────────────────────────────────────────────
 
@@ -571,65 +561,91 @@ export const storyItems: StoryItem[] = [
   // ACT I — THE STREET AND THE TREE
   { kind: "howToRead" },
   { kind: "chapter", data: ctl },
-  { kind: "chapter", data: deodar },
   {
     kind: "interlude",
     data: {
       layout: "A",
       title: "Start Somewhere Small",
-      body: "This is how the project began: not with certainty, but with a question that would not leave us alone. Archival research often begins with something small — a street, a tree, a name, a photograph, a place you pass without fully understanding.",
-      question:
-        "What place, object, name, or story in your own community would you want to follow?",
+      fromNotebook: "From Serafin's archive notebook",
+      body: "This project began with a small question, not a finished argument. Christmas Tree Lane was familiar enough to notice and strange enough to keep asking about: why did these trees survive, and who planted them?",
+      archiveMove:
+        "Choose one ordinary thing in your own neighborhood — a street, tree, sign, building, or name — and ask what record might exist for it.",
+      whatWeNoticed:
+        "A small question can open onto land, labor, memory, and absence.",
     },
   },
+  { kind: "chapter", data: deodar },
 
   // ACT II — FOLLOWING THE THREAD BACKWARD
   { kind: "chapter", data: imagined },
+  {
+    kind: "interlude",
+    data: {
+      layout: "A",
+      title: "Follow a Thread",
+      fromNotebook: "From Isabel's archive notebook",
+      body: "Some sources did not answer the original question directly. They opened sideways. Zane Grey, Octavia Butler, and Martine Syms showed us that Altadena was not only recorded; it was also imagined, rewritten, and projected into other futures.",
+      archiveMove:
+        "When a source surprises you, do not treat it as a distraction immediately. Ask what new thread it opens and whether that thread changes the story you thought you were telling.",
+      whatWeNoticed:
+        "Following a thread can reveal how a place is made through fiction, image, memory, and projection.",
+    },
+  },
   { kind: "pullThread", slug: "imagined-altadenas" },
   { kind: "chapter", data: seeds },
+  {
+    kind: "interlude",
+    data: {
+      layout: "A",
+      title: "Read the Land Record",
+      fromNotebook: "From Evan's archive notebook",
+      body: "Maps, deeds, surveys, auction notices, and property records can look neutral. But they often reveal how land was made legible to ownership while prior claims, labor, and displacement were pushed out of view.",
+      archiveMove:
+        "Find one map, deed, sale notice, or property record. Ask what it names, what it measures, what it sells, and who disappears inside its categories.",
+      whatWeNoticed:
+        "The land record often preserves ownership more clearly than presence.",
+    },
+  },
   { kind: "pullThread", slug: "land-and-claims" },
 
   // ACT III — THE ARCHIVE AT WORK
   { kind: "chapter", data: mansion },
   { kind: "chapter", data: archiveChapter },
-  { kind: "pullThread", slug: "black-community-archive-silence" },
   {
     kind: "interlude",
     data: {
       layout: "A",
-      title: "Handling the Record",
-      body: "The archive did not appear as a single story. It appeared as boxes, folders, labels, names, dates, and absences. To see the gap, we had to handle the record itself — to feel its weight, to read its labels, to encounter what it had been built to keep.",
-      question:
-        "What changes when history is encountered as a physical object?",
+      title: "What the Archives Make Visible",
+      fromNotebook: "From Hugo's archive notebook",
+      body: "At the Altadena Historical Society, much of what appeared quickly was about land and ownership: ranches, owners, families, interiors, and property. The Chinese workers were almost nowhere. The archives did not feel empty. They felt full of certain things, and silent about others.",
+      archiveMove:
+        "Before asking only what you found, ask what was easy to find. Then ask what took longer, what appeared once, and what never appeared at all.",
+      whatWeNoticed:
+        "Absence is not always blank. Sometimes it has the shape of what an archive was built to keep.",
     },
   },
+  { kind: "pullThread", slug: "black-community-archive-silence" },
 
   // ACT IV — THE PARTIAL TRACES
   { kind: "chapter", data: sphinx },
-  { kind: "chapter", data: closest },
   {
     kind: "interlude",
     data: {
       layout: "A",
-      title: "When Nothing Appears",
-      body: "Sometimes the search returned nothing. No names. No photographs. No wage records. But absence was not empty; it became evidence of what the archive had not been built to hold.",
-      question: "What happens when the missing term produces no result?",
+      title: "Handle the Record",
+      fromNotebook: "From Sarahy's archive notebook",
+      body: "At the Huntington, the Sphinx Ranch journals were not just information. They were physical objects: rough paper, difficult handwriting, fragile pages, and traces that had survived without becoming easy to read.",
+      archiveMove:
+        "When you encounter a document, record more than its content. Notice the paper, handwriting, folder title, box label, damage, restrictions, and the difficulty of reading it.",
+      whatWeNoticed:
+        "Handling the record changed the question. The archive was no longer only a source; it was part of the story.",
     },
   },
+  { kind: "chapter", data: closest },
   { kind: "pullThread", slug: "the-work-of-looking" },
 
   // ACT V — THE LABOR GAP AT THE HINGE
   { kind: "chapter", data: planting },
-  {
-    kind: "interlude",
-    data: {
-      layout: "A",
-      title: "What the Archive Makes Visible",
-      body: "The gap did not appear all at once. It appeared through what the archive made easy to find: landowners, maps, families, houses, ceremonies, and photographs. The absence of the laborers was not an oversight to correct; it was the shape the archive had been built to take.",
-      question:
-        "What does this archive make easy to find? What does it make difficult to find?",
-    },
-  },
 
   // ACT VI — THE UNFINISHED ARCHIVE
   { kind: "chapter", data: trees },
@@ -639,8 +655,12 @@ export const storyItems: StoryItem[] = [
     data: {
       layout: "A",
       title: "The Archive Is Unfinished",
-      body: "This project began with a tree and a question. It led us to more questions than answers. The archive remains unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
-      question: "Your question is as valid as ours was. What record could you add?",
+      fromNotebook: "From our shared notebook",
+      body: "Our project began with a tree and a question. It led us to more questions than answers. The archives remain unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
+      archiveMove:
+        "Ask what record you might add: a photograph, a memory, a name, a correction, a story, or a question someone else should follow.",
+      whatWeNoticed:
+        "An unfinished archive is not a failure. It is an invitation.",
     },
   },
 ];

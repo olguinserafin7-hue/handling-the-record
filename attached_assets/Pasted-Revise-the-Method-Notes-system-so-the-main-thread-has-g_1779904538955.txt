@@ -1,0 +1,168 @@
+Revise the Method Notes system so the main thread has guided, personal archive pauses rather than generic “guided tasks.”
+
+CURRENT ISSUE:
+The current Method Notes are good, but they can feel abstract. A suggestion was made to call them “Guided Tasks,” but that sounds too much like homework. I want the interaction to feel more like an invitation to handle the record with us.
+
+GOAL:
+Keep the label “Method Note,” but add a guided layer inside each Method Note called “Archive Move.”
+
+STRUCTURE FOR EACH METHOD NOTE:
+METHOD NOTE
+From [group member]’s archive notebook
+
+[Title]
+
+[Short personal experience from the archive: what this person encountered, noticed, struggled with, or followed.]
+
+ARCHIVE MOVE
+[A small invitation for the reader to try the same way of looking.]
+
+WHAT WE NOTICED
+[One sentence connecting that method back to our project.]
+
+STYLE:
+Keep these as full-screen or near-full-screen breaks in the main thread.
+They should feel like quiet 100vh pauses, not cards.
+Use the same warm ivory background, serif text, thin left rule, and small uppercase labels.
+No app-like boxes.
+No bright buttons.
+No “assignment” language.
+
+LANGUAGE:
+Use:
+- Method Note
+- Archive Move
+- What We Noticed
+- From [Name]’s archive notebook
+
+Do not use:
+- Guided Task
+- Activity
+- Assignment
+- Worksheet
+- Exercise
+
+METHOD NOTE PLACEMENT AND CONTENT:
+
+1. After 01 — A Street We Did Not Know
+METHOD NOTE TITLE:
+Start Somewhere Small
+
+LABEL:
+From Serafin’s archive notebook
+
+BODY:
+This project began with a small question, not a finished argument. Christmas Tree Lane was familiar enough to notice and strange enough to keep asking about: why did these trees survive, and who planted them?
+
+ARCHIVE MOVE:
+Choose one ordinary thing in your own neighborhood — a street, tree, sign, building, or name — and ask what record might exist for it.
+
+WHAT WE NOTICED:
+A small question can open onto land, labor, memory, and absence.
+
+2. After 03 — A Vision to Transpose
+METHOD NOTE TITLE:
+Follow a Thread
+
+LABEL:
+From Isabel’s archive notebook
+
+BODY:
+Some sources did not answer the original question directly. They opened sideways. Zane Grey, Octavia Butler, and Martine Syms showed us that Altadena was not only recorded; it was also imagined, rewritten, and projected into other futures.
+
+ARCHIVE MOVE:
+When a source surprises you, do not treat it as a distraction immediately. Ask what new thread it opens and whether that thread changes the story you thought you were telling.
+
+WHAT WE NOTICED:
+Following a thread can reveal how a place is made through fiction, image, memory, and projection.
+
+3. After 04 — The Seeds Arrive or 05 — A Driveway to Nowhere
+METHOD NOTE TITLE:
+Read the Land Record
+
+LABEL:
+From Evan’s archive notebook
+
+BODY:
+Maps, deeds, surveys, auction notices, and property records can look neutral. But they often reveal how land was made legible to ownership while prior claims, labor, and displacement were pushed out of view.
+
+ARCHIVE MOVE:
+Find one map, deed, sale notice, or property record. Ask what it names, what it measures, what it sells, and who disappears inside its categories.
+
+WHAT WE NOTICED:
+The land record often preserves ownership more clearly than presence.
+
+4. After 06 — What the Archive Keeps
+METHOD NOTE TITLE:
+What the Archives Make Visible
+
+LABEL:
+From Hugo’s archive notebook
+
+BODY:
+At the Altadena Historical Society, much of what appeared quickly was about land and ownership: ranches, owners, families, interiors, and property. The Chinese workers were almost nowhere. The archives did not feel empty. They felt full of certain things, and silent about others.
+
+ARCHIVE MOVE:
+Before asking only what you found, ask what was easy to find. Then ask what took longer, what appeared once, and what never appeared at all.
+
+WHAT WE NOTICED:
+Absence is not always blank. Sometimes it has the shape of what an archive was built to keep.
+
+5. After 07 — A Nearby Trace
+METHOD NOTE TITLE:
+Handle the Record
+
+LABEL:
+From Sarahy’s archive notebook
+
+BODY:
+At the Huntington, the Sphinx Ranch journals were not just information. They were physical objects: rough paper, difficult handwriting, fragile pages, and traces that had survived without becoming easy to read.
+
+ARCHIVE MOVE:
+When you encounter a document, record more than its content. Notice the paper, handwriting, folder title, box label, damage, restrictions, and the difficulty of reading it.
+
+WHAT WE NOTICED:
+Handling the record changed the question. The archive was no longer only a source; it was part of the story.
+
+6. Near 11 — The Archive Is Unfinished
+METHOD NOTE TITLE:
+The Archive Is Unfinished
+
+LABEL:
+From our shared notebook
+
+BODY:
+Our project began with a tree and a question. It led us to more questions than answers. The archives remain unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.
+
+ARCHIVE MOVE:
+Ask what record you might add: a photograph, a memory, a name, a correction, a story, or a question someone else should follow.
+
+WHAT WE NOTICED:
+An unfinished archive is not a failure. It is an invitation.
+
+THE WORK OF LOOKING SUBTHREAD:
+Keep the practical “How to enter an archive” guide in The Work of Looking subthread, not as the main method-note format.
+
+That subthread can include:
+- Find and research an archive
+- Read the finding aid
+- Prepare for the reading room
+- Handle materials carefully
+- Ask for help
+- Expect the process to take time
+- How to cite materials
+- How to preserve materials
+- How to read against the archive
+
+MAIN THREAD INTRO UPDATE:
+Revise the 00 intro explanation to say:
+
+When a Method Note appears, the story pauses with one of our archive notebooks. Each note shares something one of us encountered in the research, then offers an Archive Move: a small way for you to look, search, question, or handle the record yourself.
+
+IMPORTANT:
+Do not rename Method Notes to Guided Tasks.
+Do not make the notes feel like homework.
+Do not put the entire practical archive guide into the main thread.
+Keep the main thread as the story.
+Keep subthreads as deeper paths.
+Keep Method Notes as personal, guided, reflective pauses.
