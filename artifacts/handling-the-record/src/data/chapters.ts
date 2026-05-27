@@ -654,6 +654,7 @@ export const storyItems: StoryItem[] = [
     kind: "interlude",
     data: {
       layout: "A",
+      anchorId: "what-stayed-with-you",
       title: "What Stayed With You",
       fromNotebook: "From Serafin's archive notebook",
       body: "By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.",
@@ -671,6 +672,7 @@ export const storyItems: StoryItem[] = [
     kind: "interlude",
     data: {
       layout: "A",
+      anchorId: "archive-unfinished",
       title: "The Archive Is Unfinished",
       fromNotebook: "From our shared notebook",
       body: "Our project began with a tree and a question. It led us to more questions than answers. The archives remain unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",

@@ -7,6 +7,7 @@ export interface MethodInterludeData {
   archiveMove: string;
   whatWeNoticed: string;
   cta?: { label: string; href: string };
+  anchorId?: string;
   label?: string;
   layout?: "A" | "B";
   image?: string;
@@ -21,6 +22,7 @@ export default function MethodInterlude({
   archiveMove,
   whatWeNoticed,
   cta,
+  anchorId,
   label = "Method Note",
   layout = "A",
   image,
@@ -31,6 +33,7 @@ export default function MethodInterlude({
 
   return (
     <section
+      id={anchorId}
       style={{
         background: "hsl(40 30% 94%)",
         minHeight: "100svh",

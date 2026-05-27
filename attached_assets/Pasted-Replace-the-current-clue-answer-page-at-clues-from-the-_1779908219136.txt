@@ -1,0 +1,145 @@
+Replace the current clue-answer page at /clues-from-the-record with an actual interactive crossword grid.
+
+TARGET PAGE:
+/clues-from-the-record
+
+CURRENT ISSUE:
+The page currently works like a clue-answer list. I want it to function as a real crossword: visible grid, blank squares, numbered starts, across/down clues, typed answers, check/reveal behavior.
+
+GOAL:
+Create a quiet, archival crossword called “Clues from the Record.” It should feel like a serious memory exercise, not a cartoon game or NYT imitation.
+
+PAGE TITLE:
+Clues from the Record
+
+DECK:
+A small puzzle of names, places, methods, and absences gathered from the archive.
+
+INTRO:
+This is not a test. It is a way of noticing what the record has asked you to remember. Some clues point to names and places; others point to the methods we used to read with and against the archive.
+
+STYLE:
+Keep the existing site style:
+- warm ivory background
+- Cormorant Garamond / serif for title and intro
+- IBM Plex Mono or existing label font for clue numbers and labels
+- thin charcoal rules
+- no bright game colors
+- no default blue links
+- no cartoon styling
+- no NYT imitation
+- no heavy shadows
+
+INTERACTION:
+Build a real crossword component:
+- 21 x 21 grid
+- black/empty squares are transparent or warm ivory background
+- active cells get a quiet outline
+- correct letters may get a very subtle warm tint after “Check”
+- wrong letters should not flash bright red; use a quiet muted mark
+- allow typing letters into cells
+- auto-advance to next cell
+- backspace moves backward
+- arrow keys move between cells
+- click a clue to highlight its answer in the grid
+- click a cell to select its across/down answer
+- buttons: Check, Reveal, Clear
+
+IMPORTANT:
+Do not display answers until Reveal is clicked.
+Do not make the page feel like a quiz.
+Do not call it “quiz.”
+Call it an archival puzzle or memory exercise.
+
+USE THIS FIXED CROSSWORD LAYOUT:
+Coordinates are zero-indexed.
+Grid size is 21 rows x 21 columns.
+Direction:
+A = across
+D = down
+
+WORDS / PLACEMENTS:
+[
+  { answer: "FABULATION", row: 0, col: 14, dir: "D", clue: "A method for working with archival gaps without pretending to fully recover what is lost." },
+  { answer: "REPERTOIRE", row: 2, col: 3, dir: "A", clue: "Embodied knowledge that lives outside written records." },
+  { answer: "POSITIONALITY", row: 2, col: 5, dir: "D", clue: "The need to acknowledge where we stand as visitors, students, and researchers." },
+  { answer: "TRACE", row: 4, col: 12, dir: "D", clue: "A partial piece of evidence that points toward something larger." },
+  { answer: "MATERIALS", row: 5, col: 8, dir: "A", clue: "The documents, maps, images, folders, and objects handled in research." },
+  { answer: "LEGIBILITY", row: 7, col: 9, dir: "D", clue: "What archives govern: what can be said, known, and remembered." },
+  { answer: "COUNTERMEMORY", row: 8, col: 4, dir: "A", clue: "Memory built from what institutions discarded." },
+  { answer: "SPATIAL", row: 10, col: 0, dir: "A", clue: "The archive understood through sites, maps, routes, and physical locations." },
+  { answer: "SPHINX", row: 10, col: 0, dir: "D", clue: "Nearby ranch whose journals offered a partial trace of Chinese labor." },
+  { answer: "ABSENCE", row: 10, col: 2, dir: "D", clue: "Not empty space, but evidence of what the archive was not built to hold." },
+  { answer: "DISTRIBUTED", row: 12, col: 4, dir: "A", clue: "How archives exist across many institutions, places, and systems rather than one single repository." },
+  { answer: "THREAD", row: 12, col: 7, dir: "D", clue: "A path pulled from the main story into a deeper one." },
+  { answer: "EMBODIED", row: 12, col: 13, dir: "D", clue: "A kind of knowledge carried through presence, memory, touch, movement, and practice." },
+  { answer: "RESIDUE", row: 14, col: 16, dir: "D", clue: "A minor trace that persists because it was never meant to be preserved." },
+  { answer: "DEODAR", row: 15, col: 15, dir: "A", clue: "The Himalayan cedar that begins the story and carries it backward." },
+  { answer: "HOAG", row: 16, col: 11, dir: "D", clue: "The foreman whose name survived while the laborers’ names did not." },
+  { answer: "OMISSION", row: 17, col: 11, dir: "A", clue: "What the record leaves out, sometimes structurally." }
+]
+
+GRID BEHAVIOR:
+Generate the visible grid from the placements above.
+Cells not occupied by a word should appear as empty/non-playable squares.
+Intersecting letters should be shared by both words.
+Display small clue numbers in cells where a word begins.
+Auto-generate numbering based on reading order: top-to-bottom, left-to-right.
+
+CLUE PANEL:
+Split clues into:
+ACROSS
+DOWN
+
+Each clue should show:
+number. clue text
+
+Clicking a clue should:
+- select that word
+- highlight its cells
+- set typing direction to that word’s direction
+
+AFTER REVEAL EXPLANATIONS:
+When a user reveals an answer, show a short italic explanation below that clue.
+
+Use these explanations:
+LEGIBILITY:
+The archive does not simply store knowledge. It helps decide what becomes readable as knowledge.
+
+REPERTOIRE:
+Some histories survive through practice, memory, movement, and oral transmission rather than documents.
+
+RESIDUE:
+Residues are minor traces: fragments that remain even when institutions did not intend to preserve them.
+
+COUNTERMEMORY:
+Countermemory is built from what dominant records neglect, discard, or fail to recognize.
+
+FABULATION:
+Fabulation names a careful way of approaching gaps without pretending the archive can fully repair them.
+
+ABSENCE:
+The missing names of the laborers became one of the project’s central forms of evidence.
+
+POSITIONALITY:
+The project had to acknowledge that we were visitors reading a place we did not own.
+
+THREAD:
+A thread is a route through the project: a way to pull one story from another without closing the archive.
+
+RETURN NAVIGATION:
+At the bottom of the crossword page, add:
+- Return to main thread
+- Continue to The Archive Is Unfinished
+
+Return to main thread should bring the reader back to the Method Note before the final “The Archive Is Unfinished” section, not the top of the page.
+
+MOBILE:
+On small screens:
+- allow horizontal scroll for the crossword grid if necessary
+- keep cells at least 28px
+- place clues below the grid
+- keep buttons large enough to tap
+
+FINAL EFFECT:
+The crossword should feel like a quiet archival memory exercise. It should test attention gently through theory, method, and key traces from the project, without becoming school-like or gimmicky.
