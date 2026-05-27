@@ -91,7 +91,7 @@ const ctl: Chapter = {
       id: "ctl-3",
       type: "quote",
       align: "left",
-      headline: "The head of the Christmas Tree Lane Association said simply: \"The trees didn't burn and it's not clear why.\"",
+      headline: "The trees didn't burn and it's not clear why.",
     },
     {
       id: "ctl-4",
