@@ -440,9 +440,11 @@ export default function CluesFromTheRecordPage() {
               margin: 0,
             }}
           >
-            This is not a test. It is a way of noticing what the record has asked
-            you to remember. Some clues point to names and places; others point
-            to the methods we used to read with and against the archive.
+            Each clue is a small trace. Some point to names and places; others
+            point to the methods we used to read with and against the archive.
+            As you move through the puzzle, gather what stayed with you:
+            fragments, absences, materials, and the words that helped organize
+            the record.
           </p>
         </header>
 
