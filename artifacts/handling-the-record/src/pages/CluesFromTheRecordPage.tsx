@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import { useLocation } from "wouter";
+import { markReturnToMain } from "../lib/scrollRestore";
 
 type Dir = "A" | "D";
 
@@ -267,7 +269,13 @@ export default function CluesFromTheRecordPage() {
     setRevealed((prev) => new Set(prev).add(activeWord));
   }
 
-  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+  const [, setLocation] = useLocation();
+
+  function returnToMainThread(e: React.MouseEvent) {
+    e.preventDefault();
+    markReturnToMain();
+    setLocation("/");
+  }
 
   return (
     <div
@@ -555,17 +563,10 @@ export default function CluesFromTheRecordPage() {
             marginTop: "clamp(4rem, 8svh, 6rem)",
             paddingTop: "2rem",
             borderTop: "1px solid hsl(30 10% 78%)",
-            display: "flex",
-            justifyContent: "space-between",
-            gap: "1.5rem",
-            flexWrap: "wrap",
           }}
         >
-          <a href={`${base}/#what-stayed-with-you`} style={navLinkStyle}>
+          <a href="/" onClick={returnToMainThread} style={navLinkStyle}>
             ← Return to main thread
-          </a>
-          <a href={`${base}/#archive-unfinished`} style={navLinkStyle}>
-            Continue to The Archive Is Unfinished →
           </a>
         </nav>
       </article>

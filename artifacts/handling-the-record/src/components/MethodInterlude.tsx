@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { saveMainThreadPosition } from "../lib/scrollRestore";
 
 export interface MethodInterludeData {
   title: string;
@@ -92,6 +93,7 @@ export default function MethodInterlude({
           archiveMove={archiveMove}
           whatWeNoticed={whatWeNoticed}
           cta={cta}
+          anchorId={anchorId}
           withLeftRule={!isB}
         />
       </div>
@@ -107,6 +109,7 @@ function TextColumn({
   archiveMove,
   whatWeNoticed,
   cta,
+  anchorId,
   withLeftRule,
 }: {
   label: string;
@@ -116,6 +119,7 @@ function TextColumn({
   archiveMove: string;
   whatWeNoticed: string;
   cta?: { label: string; href: string };
+  anchorId?: string;
   withLeftRule: boolean;
 }) {
   const sectionLabel: React.CSSProperties = {
@@ -193,6 +197,9 @@ function TextColumn({
           <p style={{ margin: "0 0 2.5rem" }}>
             <Link
               href={cta.href}
+              onClick={() =>
+                saveMainThreadPosition(anchorId ?? "main-story")
+              }
               style={{
                 fontFamily: "'IBM Plex Sans', sans-serif",
                 fontSize: "0.78rem",

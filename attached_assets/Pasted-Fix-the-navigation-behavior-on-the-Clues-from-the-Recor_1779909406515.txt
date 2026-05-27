@@ -1,0 +1,59 @@
+Fix the navigation behavior on the “Clues from the Record” page.
+
+TARGET PAGE:
+/clues-from-the-record
+
+CURRENT ISSUE:
+At the bottom of the page, “Return to Main Thread” sends the reader to the top of the main page. It should return them to the exact place where they entered the crossword from.
+
+Also remove the bottom-right link:
+“Continue to The Archive Is Unfinished →”
+
+GOAL:
+The crossword should behave like a temporary method-note detour. The reader enters from the main thread, completes or views the puzzle, then returns to the same scroll position in the main thread.
+
+CHANGE 1 — RETURN TO MAIN THREAD:
+Update the “Return to Main Thread” link so it restores the saved main-thread scroll position.
+
+Use the existing return-to-main behavior if already implemented for subthreads.
+
+If needed, implement this pattern:
+
+When the user clicks “Open Clues from the Record” from the Method Note:
+- save the current main-thread scroll position in sessionStorage or localStorage
+- save an anchor/id for that Method Note if available
+
+Example:
+sessionStorage.setItem("mainThreadReturnY", String(window.scrollY));
+sessionStorage.setItem("mainThreadReturnAnchor", "method-note-clues");
+
+On /clues-from-the-record, when “Return to Main Thread” is clicked:
+- navigate to "/"
+- after the page loads, scroll back to the saved Y position or saved anchor
+- do not scroll to top
+
+If the app already has a helper such as saveMainThreadPosition(), markReturnToMain(), or restoreMainThreadPosition(), use that instead of duplicating logic.
+
+CHANGE 2 — REMOVE BOTTOM RIGHT LINK:
+Delete the bottom-right link:
+“Continue to The Archive Is Unfinished →”
+
+Do not replace it with anything.
+
+BOTTOM NAV SHOULD ONLY SHOW:
+← Return to Main Thread
+
+Style it as it currently appears:
+- small uppercase label
+- quiet underline/rule
+- no button styling
+- no blue link
+
+IMPORTANT:
+Do not remove the crossword.
+Do not change the crossword clues or functionality.
+Do not change the page title or intro text.
+Only fix the return behavior and remove the bottom-right continue link.
+
+FINAL EFFECT:
+The reader can enter the crossword from the Method Note, explore it, and return exactly where they left off in the main thread.
