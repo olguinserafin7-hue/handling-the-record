@@ -374,20 +374,30 @@ p.body-copy + p.body-copy {
   letter-spacing: -0.025em;
   max-width: 950px;
 }
-.linked-story-beat .inline-thread-link {
-  color: inherit;
-  font-style: italic;
-  text-decoration: none;
+.linked-story-beat .inline-thread-link,
+.inline-thread-link {
+  display: inline-block;
+  margin: 0 0.35em;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.72em;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #9d3b32;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  text-decoration-color: currentColor;
   cursor: pointer;
+  vertical-align: baseline;
 }
 .linked-story-beat .inline-thread-link:hover,
-.linked-story-beat .inline-thread-link:focus-visible {
+.linked-story-beat .inline-thread-link:focus-visible,
+.inline-thread-link:hover,
+.inline-thread-link:focus-visible {
   opacity: 0.82;
-  text-decoration: underline;
-  text-decoration-style: dotted;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
-  text-decoration-color: currentColor;
 }
 
 .pdf-gallery {
