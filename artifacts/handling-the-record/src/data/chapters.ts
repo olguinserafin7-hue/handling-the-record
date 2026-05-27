@@ -657,7 +657,7 @@ export const storyItems: StoryItem[] = [
       layout: "A",
       anchorId: "what-stayed-with-you",
       title: "What the Archive Leaves With You",
-      fromNotebook: "From Serafin's and our shared archive notebook",
+      fromNotebook: "From our shared archive notebook",
       body: "By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.\n\nBut the archive remains unfinished. Records live outside institutions too — in families, memories, photographs, letters, stories, corrections, and questions someone else might know how to follow.",
       archiveMove:
         "Before leaving the archive, gather the terms that stayed with you. A clue is another kind of trace: partial, indirect, waiting to be completed.",
