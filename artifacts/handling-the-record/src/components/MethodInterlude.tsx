@@ -6,6 +6,7 @@ export interface MethodInterludeData {
   body: string;
   fromNotebook: string;
   archiveMove: string;
+  secondaryArchiveMove?: string;
   whatWeNoticed: string;
   cta?: { label: string; href: string };
   anchorId?: string;
@@ -21,6 +22,7 @@ export default function MethodInterlude({
   body,
   fromNotebook,
   archiveMove,
+  secondaryArchiveMove,
   whatWeNoticed,
   cta,
   anchorId,
@@ -91,6 +93,7 @@ export default function MethodInterlude({
           body={body}
           fromNotebook={fromNotebook}
           archiveMove={archiveMove}
+          secondaryArchiveMove={secondaryArchiveMove}
           whatWeNoticed={whatWeNoticed}
           cta={cta}
           anchorId={anchorId}
@@ -107,6 +110,7 @@ function TextColumn({
   body,
   fromNotebook,
   archiveMove,
+  secondaryArchiveMove,
   whatWeNoticed,
   cta,
   anchorId,
@@ -117,6 +121,7 @@ function TextColumn({
   body: string;
   fromNotebook: string;
   archiveMove: string;
+  secondaryArchiveMove?: string;
   whatWeNoticed: string;
   cta?: { label: string; href: string };
   anchorId?: string;
@@ -186,7 +191,17 @@ function TextColumn({
         >
           {title}
         </h3>
-        <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>{body}</p>
+        {body.split(/\n\n+/).map((para, i, arr) => (
+          <p
+            key={i}
+            style={{
+              ...serifBody,
+              margin: i === arr.length - 1 ? "0 0 2.5rem" : "0 0 1.2rem",
+            }}
+          >
+            {para}
+          </p>
+        ))}
 
         <p style={sectionLabel}>Archive Move</p>
         <p style={{ ...serifBody, margin: cta ? "0 0 1.4rem" : "0 0 2.5rem" }}>
@@ -214,6 +229,12 @@ function TextColumn({
             >
               {cta.label}
             </Link>
+          </p>
+        )}
+
+        {secondaryArchiveMove && (
+          <p style={{ ...serifBody, margin: "0 0 2.5rem" }}>
+            {secondaryArchiveMove}
           </p>
         )}
 

@@ -1,0 +1,64 @@
+Combine the two final Method Notes into one stronger closing Method Note.
+
+TARGET:
+Remove the separate Method Notes:
+
+1. “What Stayed With You”
+2. “The Archive Is Unfinished”
+
+Replace them with one combined final Method Note placed near the end of the main thread, before the final contribution / archive unfinished section.
+
+NEW METHOD NOTE:
+
+Label:
+METHOD NOTE
+
+Notebook label:
+From Serafin’s and our shared archive notebook
+
+Title:
+What the Archive Leaves With You
+
+Body:
+By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.
+
+But the archive remains unfinished. Records live outside institutions too — in families, memories, photographs, letters, stories, corrections, and questions someone else might know how to follow.
+
+Archive Move:
+Before leaving the archive, gather the terms that stayed with you. A clue is another kind of trace: partial, indirect, waiting to be completed.
+
+Primary link:
+Open Clues from the Record →
+
+Link target:
+/clues-from-the-record
+
+Secondary Archive Move:
+Then ask what record you might add: a photograph, a memory, a name, a correction, a story, or a question someone else should follow.
+
+What We Noticed:
+The words a reader remembers, and the records a reader might add, are both part of what the project leaves behind.
+
+STYLE:
+Keep this as one full-screen or near-full-screen Method Note.
+Use the existing Method Note styling:
+- warm ivory background
+- thin left rule
+- serif title/body
+- small uppercase labels
+- quiet link styling
+- no app-like card
+- no heavy shadows
+
+CROSSWORD:
+Keep the existing /clues-from-the-record crossword.
+The link “Open Clues from the Record →” should open the crossword.
+
+RETURN BEHAVIOR:
+When the reader returns from the crossword, return them to this combined Method Note, not the top of the main page.
+
+IMPORTANT:
+Do not keep the old two separate Method Notes.
+Do not duplicate “Archive Is Unfinished” language elsewhere unless it is in the final contribution section.
+Do not make the crossword feel like a quiz.
+Do not call it a task or assignment.

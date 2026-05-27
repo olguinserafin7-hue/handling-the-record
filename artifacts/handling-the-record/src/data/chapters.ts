@@ -656,29 +656,17 @@ export const storyItems: StoryItem[] = [
     data: {
       layout: "A",
       anchorId: "what-stayed-with-you",
-      title: "What Stayed With You",
-      fromNotebook: "From Serafin's archive notebook",
-      body: "By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.",
+      title: "What the Archive Leaves With You",
+      fromNotebook: "From Serafin's and our shared archive notebook",
+      body: "By this point, the record has moved through trees, maps, seeds, names, absences, journals, photographs, fire, and return. Some words begin to repeat because they hold the structure of the story: deodar, Woodbury, Hoag, Sphinx Ranch, Lake Avenue, redlining, labor, absence.\n\nBut the archive remains unfinished. Records live outside institutions too — in families, memories, photographs, letters, stories, corrections, and questions someone else might know how to follow.",
       archiveMove:
         "Before leaving the archive, gather the terms that stayed with you. A clue is another kind of trace: partial, indirect, waiting to be completed.",
       cta: {
         label: "Open Clues from the Record →",
         href: "/clues-from-the-record",
       },
-      whatWeNoticed:
-        "The words a reader remembers are part of the record the project leaves behind.",
-    },
-  },
-  {
-    kind: "interlude",
-    data: {
-      layout: "A",
-      anchorId: "archive-unfinished",
-      title: "The Archive Is Unfinished",
-      fromNotebook: "From our shared notebook",
-      body: "Our project began with a tree and a question. It led us to more questions than answers. The archives remain unfinished because records live outside institutions too — in families, memories, photographs, letters, and stories.",
-      archiveMove:
-        "Ask what record you might add: a photograph, a memory, a name, a correction, a story, or a question someone else should follow.",
+      secondaryArchiveMove:
+        "Then ask what record you might add: a photograph, a memory, a name, a correction, a story, or a question someone else should follow.",
       whatWeNoticed:
         "An unfinished archive is not a failure. It is an invitation.",
     },
