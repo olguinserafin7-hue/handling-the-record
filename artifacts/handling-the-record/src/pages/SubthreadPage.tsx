@@ -245,21 +245,31 @@ function Section({ section }: { section: SubthreadSection }) {
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
-                width: "clamp(96px, 14vw, 140px)",
+                maxWidth: "clamp(120px, 18vw, 180px)",
               }}
             >
-              <img
-                src={cover.src}
-                alt={cover.title}
-                loading="lazy"
+              <div
                 style={{
-                  display: "block",
-                  width: "100%",
-                  height: "auto",
-                  filter: "grayscale(35%) contrast(0.94)",
-                  boxShadow: "0 2px 10px rgba(40, 30, 20, 0.18)",
+                  height: "clamp(170px, 24vw, 240px)",
+                  display: "flex",
+                  alignItems: "flex-end",
+                  justifyContent: "center",
                 }}
-              />
+              >
+                <img
+                  src={cover.src}
+                  alt={cover.title}
+                  loading="lazy"
+                  style={{
+                    display: "block",
+                    height: "100%",
+                    width: "auto",
+                    objectFit: "contain",
+                    filter: "grayscale(35%) contrast(0.94)",
+                    boxShadow: "0 2px 10px rgba(40, 30, 20, 0.18)",
+                  }}
+                />
+              </div>
               <figcaption
                 className="caption"
                 style={{
