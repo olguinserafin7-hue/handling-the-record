@@ -84,7 +84,12 @@ export function restoreMainThreadPosition(): () => void {
   const target = savedYStr ? Number(savedYStr) : NaN;
   const hasY = Number.isFinite(target) && target > 0;
   const start = performance.now();
-  const TIMEOUT_MS = 8000;
+  // Once exact-Y restoration has been waiting this long (lazy images above
+  // the target are still loading and shifting layout), stop waiting and land
+  // on the saved section anchor instead — close enough, and far quicker.
+  const FAST_ANCHOR_MS = 600;
+  // Hard cap so the page is never hidden for an extended time.
+  const TIMEOUT_MS = 2500;
   const root = document.documentElement;
 
   // Begin restoration: disable smooth-scroll + hide paint immediately.
@@ -121,6 +126,17 @@ export function restoreMainThreadPosition(): () => void {
     if (hasY && reachedTarget && landed) {
       finish();
       return;
+    }
+    // Exact-Y is still blocked (document not tall enough / images loading).
+    // After a short grace period, accept the section anchor and reveal now
+    // rather than keeping the reader on a hidden page.
+    if (elapsed > FAST_ANCHOR_MS && savedSection) {
+      const el = document.getElementById(savedSection);
+      if (el) {
+        el.scrollIntoView({ behavior: "auto", block: "start" });
+        finish();
+        return;
+      }
     }
     if (elapsed > TIMEOUT_MS) {
       if (!landed) fallbackToSection();
